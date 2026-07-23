@@ -9,3 +9,6 @@ __pycache__/
 
 # configuration file (contains sensitive info)
 .env
+
+# dynamic folders (unnessary files)
+coglex/dynamic
