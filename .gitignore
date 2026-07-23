@@ -11,4 +11,4 @@ __pycache__/
 .env
 
 # dynamic folders (unnessary files)
-coglex/dynamic
+coglex/dynamic/
