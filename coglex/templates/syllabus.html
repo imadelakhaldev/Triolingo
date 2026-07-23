@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+{% set locale = localize(authentication) %}
+{% set lang = locale %}
+{% set dir = 'rtl' if locale.split('-')[0] in ['ar', 'ur'] else 'ltr' %}
+<html data-bs-theme="auto" lang="{{ lang }}" dir="{{ dir }}">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Triolingo Web</title>
+    <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body class="d-flex flex-column">
+    <header class="bg-body border-bottom p-4 sticky-top">
+        <div class="container mw-28rem p-0">
+            <div class="row gx-3 justify-content-center align-items-center">
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.curriculum', level=stage._id) }}"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-chevron-left chevron m-0">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                            <path d="M15 6l-6 6l6 6"></path>
+                        </svg></a></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.platform') }}"><span class="avatar avatar-md" style="background: url('/static/img/app-icon-platform.png') center / cover no-repeat;"></span></a></div>
+                <div class="col text-truncate"><span class="text-primary d-block">Triolingo</span><span class="text-body-secondary">{{ _('Learn Languages', localize(authentication)) }}</span></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.settings') }}"><span class="avatar" style="background: url('https://flagicons.lipis.dev/flags/1x1/{{ authentication.target[-2:].lower() }}.svg') center / cover no-repeat;"></span></a></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.account') }}"><span class="avatar" style="background: url('{{ authentication.picture }}') center / cover no-repeat;"><span class="badge bg-success"></span></span></a></div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-fill">
+        <div class="container d-flex flex-column h-100 mw-28rem p-0">
+            <div class="flex-grow-1">
+                <div id="lesson-list" class="list-group list-group-flush">
+                    <div class="list-group-item p-4">
+                        <div class="row gx-3 row-cols-2 text-center">
+                            <div class="col">
+                                <p class="text-body-secondary mb-2">{{ _('Credits', localize(authentication)) }}</p>
+                                <div class="d-flex justify-content-center align-items-baseline mb-2">
+                                    {% set m = ((transactions | sum(attribute='cost')) / 51500) | round(0, 'floor') | int %}
+                                    <div class="h1 m-0 {% if m < 5 %}text-danger{% else %}text-success{% endif %}">
+                                        <span>{{ m // 60 }}{{ _('h', localize(authentication)) }} {{ m % 60 }}{{ _('m', localize(authentication)) }}</span>
+                                    </div>
+                                </div>
+                                <p class="text-body-secondary m-0">{{ _('Estimated remaining time balance.', localize(authentication)) }}</p>
+                            </div>
+                            <div class="col">
+                                <p class="text-body-secondary mb-2">{{ _('Experience', localize(authentication)) }}</p>
+                                <div class="d-flex justify-content-center align-items-baseline mb-2">
+                                    <div class="h1 m-0 text-primary"><span>{{ sessions | sum(attribute='experience') }}</span></div>
+                                </div>
+                                <p class="text-body-secondary m-0">{{ _('Earned experience from lessons.', localize(authentication)) }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    {% set current_class = (sessions | last).class if sessions else classes[0]._id %}
+                    {% set ns = namespace(classes=[]) %}
+
+                    {% for session in sessions %}
+                        {% if session.unit == unit._id and session.class not in ns.classes %}
+                            {% set ns.classes = ns.classes + [session.class] %}
+                        {% endif %}
+                    {% endfor %}
+
+                    {% set completed_classes = ns.classes | length %}
+                    {% set unit_percentage = ((completed_classes / unit.count) * 100) | round | int if unit.count else 0 %}
+                    <div class="list-group-item p-4">
+                        <div class="row gx-3 align-items-center">
+                            <div class="col-auto"><a class="btn btn-sm shadow-none rounded-circle h-32px w-32px {% if not previous %} disabled{% endif %}" role="button" {% if previous %}href="{{ url_for('_platform.syllabus', level=stage._id, unit=previous._id) }}"{% endif %}><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-chevron-left chevron m-0">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                        <path d="M15 6l-6 6l6 6"></path>
+                                    </svg></a></div>
+                            <div class="col">
+                                <div class="row gx-3 justify-content-center align-items-end">
+                                    <div class="col text-truncate text-center"><span class="text-body-secondary">{{ _(unit.label, localize(authentication)) }} ({{ unit_percentage }}%)</span><span class="d-block">{{ _(unit.caption, localize(authentication)) }}</span></div>
+                                </div>
+                            </div>
+                            <div class="col-auto"><a class="btn btn-sm shadow-none rounded-circle h-32px w-32px {% if not next %} disabled{% endif %}" role="button" {% if next %}href="{{ url_for('_platform.syllabus', level=stage._id, unit=next._id) }}"{% endif %}><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-chevron-right chevron m-0">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                        <path d="M9 6l6 6l-6 6"></path>
+                                    </svg></a></div>
+                        </div><span class="text-center text-secondary d-block mt-3">{{ _(unit.brief, localize(authentication)) }}</span>
+                    </div>
+                    {% for lesson in classes %}
+
+                    {% set ns = namespace(session=None) %}
+
+                    {% for session in sessions %}
+                        {% if session.class == lesson._id %}
+                            {% set ns.session = session %}
+                        {% endif %}
+                    {% endfor %}
+
+                    <div class="list-group-item p-4">
+
+                        <div class="row gx-3 justify-content-center align-items-end cursor-pointer"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#lesson-{{ loop.index }}">
+
+                            <div class="col-auto">
+                                <span class="avatar">
+                                    {{ lesson.emoji }}
+                                    <span class="badge{% if ns.session %} bg-primary{% endif %}"></span>
+                                </span>
+                            </div>
+
+                            <div class="col text-truncate">
+                                <span class="d-block">{{ _(lesson.label, localize(authentication)) }}</span>
+                                <span class="text-secondary">{{ _(lesson.caption, localize(authentication)) }}</span>
+                            </div>
+
+                            <div class="col-auto">
+                                {% if ns.session %}
+                                    <span class="text-secondary">{{ ns.session.completion }}%</span>
+                                {% else %}
+                                    <span class="text-secondary">{{ lesson.time }} {{ _('min', localize(authentication)) }}</span>
+                                {% endif %}
+                            </div>
+
+                        </div>
+
+                        <div id="lesson-{{ loop.index }}"
+                            class="mt-4 collapse {% if lesson._id == current_class %} show{% endif %}"
+                            data-bs-parent="#lesson-list">
+
+                            <span class="text-secondary d-block mb-3">
+                                {{ _(lesson.brief, localize(authentication)) }}
+                            </span>
+
+                            <a class="btn btn-primary w-100 py-2 shadow-none gap-2"
+                            href="{{ url_for('_platform.ongoing', level=stage._id, unit=unit._id, lesson=lesson._id) }}">
+                                {{ _('Start Lesson', localize(authentication)) }}
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-body border-top p-4 position-sticky bottom-0">
+        <div class="container mw-28rem p-0">
+            <div class="row g-0 justify-content-center align-items-center">
+                <div class="col"><a class="btn w-100 py-2 shadow-none gap-2" role="button" href="{{ url_for('_platform.payment') }}" target="_blank"><img class="icon icon-tabler m-0" src="/static/img/icons/icon-stripe.webp"><span>{{ _('Pay using Stripe', localize(authentication)) }}</span></a></div>
+            </div>
+        </div>
+    </footer>
+    <script src="/static/js/jquery.min.js"></script>
+    <script src="/static/bootstrap/js/bootstrap.min.js"></script>
+    <script src="/static/js/bs-init.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script src="/static/js/theme.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+{% set locale = localize(authentication) %}
+{% set lang = locale %}
+{% set dir = 'rtl' if locale.split('-')[0] in ['ar', 'ur'] else 'ltr' %}
+<html data-bs-theme="auto" lang="{{ lang }}" dir="{{ dir }}">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Triolingo Web</title>
+    <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body class="d-flex flex-column">
+    <div id="main-div" class="d-flex flex-column h-100">
+        <header class="bg-body border-bottom p-4 sticky-top">
+            <div class="container mw-28rem p-0">
+                <div class="row gx-3 justify-content-center align-items-center">
+                    <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.syllabus', level=stage._id, unit=unit._id) }}"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-chevron-left chevron m-0">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M15 6l-6 6l6 6"></path>
+                            </svg></a></div>
+                    <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.platform') }}"><span class="avatar avatar-md" style="background: url('/static/img/app-icon-platform.png') center / cover no-repeat;"></span></a></div>
+                    <div class="col text-truncate"><span class="text-primary d-block">Triolingo</span><span class="text-body-secondary">{{ _('Learn Languages', localize(authentication)) }}</span></div>
+                    <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.settings') }}"><span class="avatar" style="background: url('https://flagicons.lipis.dev/flags/1x1/{{ authentication.target[-2:].lower() }}.svg') center / cover no-repeat;"></span></a></div>
+                    <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.account') }}"><span class="avatar" style="background: url('{{ authentication.picture }}') center / cover no-repeat;"><span class="badge bg-success"></span></span></a></div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-fill p-4">
+            <div class="container d-flex flex-column h-100 mw-28rem p-0">
+                <div class="text-center d-flex flex-column justify-content-center align-items-center flex-grow-1"><span class="fw-normal status status-warning mb-4" id="status-span"><span>{{ _('Connecting', localize(authentication)) }}</span><span class="d-none">{{ _('Connected', localize(authentication)) }}</span><span class="d-none">{{ _('Disconnected', localize(authentication)) }}</span></span>
+                    <section><span class="text-body-secondary d-block mb-2">{{ _('Discussing on:', localize(authentication)) }}</span>
+                        <h3 class="m-0">{{ _class.emoji }} {{ _(_class.label, localize(authentication)) }}</h3>
+                    </section><span class="avatar avatar-lg rounded-circle my-6" style="background: url(&quot;/static/img/avatars/1-Angela.png&quot;) center / cover no-repeat, #FADBC5;--tblr-avatar-size: 8rem;"><span class="badge">💭</span></span>
+                    <section>
+                        <h3 class="mb-2">{{ _('Sarah', localize(authentication)) }}</h3><span class="text-body-secondary" id="timer-span">{{ "%02d:00"|format(_class.time) }}</span>
+                    </section>
+                </div>
+            </div>
+        </main>
+        <footer class="bg-body p-4 position-sticky bottom-0">
+            <div class="container mw-28rem p-0">
+                <div class="row gx-3 justify-content-center align-items-center">
+                    <div class="col-auto"><button class="btn rounded-circle w-52px h-52px" id="mute-btn" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-microphone-off m-0">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M3 3l18 18"></path>
+                                <path d="M9 5a3 3 0 0 1 6 0v5a3 3 0 0 1 -.13 .874m-2 2a3 3 0 0 1 -3.87 -2.872v-1"></path>
+                                <path d="M5 10a7 7 0 0 0 10.846 5.85m2 -2a6.967 6.967 0 0 0 1.152 -3.85"></path>
+                                <path d="M8 21l8 0"></path>
+                                <path d="M12 17l0 4"></path>
+                             </svg></button></div>
+                    <div class="col-auto"><a class="btn btn-danger rounded-circle w-52px h-52px" role="button" href="{{ url_for('_platform.syllabus', level=stage._id, unit=unit._id) }}"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-phone-off m-0">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M3 21l18 -18"></path>
+                                <path d="M5.831 14.161a15.946 15.946 0 0 1 -2.831 -8.161a2 2 0 0 1 2 -2h4l2 5l-2.5 1.5c.108 .22 .223 .435 .345 .645m1.751 2.277c.843 .84 1.822 1.544 2.904 2.078l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a15.963 15.963 0 0 1 -10.344 -4.657"></path>
+                            </svg></a></div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div id="aftercall-div" class="d-flex flex-column h-100 d-none">
+        <main class="flex-fill p-4">
+            <div class="container d-flex flex-column h-100 mw-28rem p-0">
+                <div class="text-center d-flex flex-column justify-content-center flex-grow-1 gap-4">
+                    <section id="failure-section">
+                        <picture>
+                            <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f927/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f927/512.gif" alt="🤧" width="74" height="74">
+                        </picture><span class="d-block mt-4">{{ _('I am not satisfied with your performance today, but mistakes are just data after all.', localize(authentication)) }}</span>
+                    </section>
+                    <section id="success-section" class="d-none">
+                        <picture>
+                            <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f973/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f973/512.gif" alt="🥳" width="74" height="74">
+                        </picture><span class="d-block mt-4">{{ _('Oh my gosh, you are literally a language genius, your brain muscles are flexing.', localize(authentication)) }}</span>
+                    </section>
+                </div>
+                <div class="row gx-3 row-cols-2 text-center">
+                    <div class="col">
+                        <p class="text-body-secondary mb-2">{{ _('Experience', localize(authentication)) }}</p>
+                        <div class="d-flex justify-content-center align-items-baseline mb-2">
+                            <div id="experience-span" class="h1 m-0 text-primary"><span>-</span></div>
+                        </div>
+                        <p class="text-body-secondary m-0">{{ _('Experience earned from this lesson.', localize(authentication)) }}</p>
+                    </div>
+                    <div class="col">
+                        <p class="text-body-secondary mb-2">{{ _('Completion', localize(authentication)) }}</p>
+                        <div class="d-flex justify-content-center align-items-baseline mb-2">
+                            <div id="completion-span" class="h1 m-0 text-danger"><span>-%</span></div>
+                        </div>
+                        <p class="text-body-secondary m-0">{{ _('Lesson percentage performance score.', localize(authentication)) }}</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="bg-body border-top p-4 position-sticky bottom-0">
+            <div class="container mw-28rem p-0">
+                <div class="row g-0 justify-content-center align-items-center">
+                    <div class="col"><a class="btn btn-secondary w-100 py-2 shadow-none gap-2" role="button" id="continue-btn" href="{{ url_for('_platform.syllabus', level=stage._id, unit=unit._id) }}"><span>{{ _('Continue', localize(authentication)) }}</span></a></div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="toast-container position-fixed top-0 start-0 w-100 d-flex justify-content-center p-4">
+        <div class="toast fade shadow-none border-0 bg-body hide" role="alert" data-bs-delay="" id="alert-toast">
+            <div class="alert alert-primary alert-important m-0 rounded-0 rounded-top" role="alert"><span class="content">{{ _('Input is required to proceed', localize(authentication)) }}</span></div>
+            <div class="progress progress-sm rounded-0 rounded-bottom">
+                <div class="progress-bar bg-gray-300" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width: 100%;"><span class="visually-hidden">100%</span></div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/jquery.min.js"></script>
+    <script src="/static/bootstrap/js/bootstrap.min.js"></script>
+    <script src="/static/js/bs-init.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script src="/static/js/ongoing.js"></script>
+    <script src="/static/js/theme.js"></script>
+    <script src="/static/js/toasts.js"></script>
+</body>
+
+</html>

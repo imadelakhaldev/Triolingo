@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+{% set locale = localize(authentication) %}
+{% set lang = locale %}
+{% set dir = 'rtl' if locale.split('-')[0] in ['ar', 'ur'] else 'ltr' %}
+<html data-bs-theme="auto" lang="{{ lang }}" dir="{{ dir }}">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Triolingo Web</title>
+    <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body class="d-flex flex-column">
+    <header class="bg-body border-bottom p-4 sticky-top">
+        <div class="container mw-28rem p-0">
+            <div class="row gx-3 justify-content-center align-items-center">
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.platform') }}"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-chevron-left chevron m-0">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                            <path d="M15 6l-6 6l6 6"></path>
+                        </svg></a></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.platform') }}"><span class="avatar avatar-md" style="background: url('/static/img/app-icon-platform.png') center / cover no-repeat;"></span></a></div>
+                <div class="col text-truncate"><span class="text-primary d-block">Triolingo</span><span class="text-body-secondary">{{ _('Learn Languages', localize(authentication)) }}</span></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.settings') }}"><span class="avatar" style="background: url('https://flagicons.lipis.dev/flags/1x1/{{ authentication.target[-2:].lower() }}.svg') center / cover no-repeat;"></span></a></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.account') }}"><span class="avatar" style="background: url('{{ authentication.picture }}') center / cover no-repeat;"><span class="badge bg-success"></span></span></a></div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-fill p-4">
+        <div class="container d-flex flex-column h-100 mw-28rem p-0">
+            <div class="d-flex flex-column gap-4 flex-grow-1">
+                <section class="text-center"><span class="avatar avatar-lg rounded-circle mb-3" style="background: url('{{ authentication.picture }}') center / cover no-repeat;--tblr-avatar-size: 6rem;"></span><span class="text-body-secondary d-block mb-1">{{ authentication._inserted.strftime("%d/%m/%Y") }}</span>
+                    <h3 class="m-0">{{ authentication.name }}</h3>
+                </section>
+                <section>
+                    <div class="row gx-3 row-cols-2 text-center">
+                        <div class="col">
+                            <p class="text-body-secondary mb-2">{{ _('Experience', localize(authentication)) }}</p>
+                            <div class="d-flex justify-content-center align-items-baseline mb-2">
+                                <div class="h1 m-0 text-primary"><span>{{ sessions | sum(attribute='experience') }}</span></div>
+                            </div>
+                            <p class="text-body-secondary m-0">{{ _('Earned experience from lessons.', localize(authentication)) }}</p>
+                        </div>
+                        <div class="col">
+                            <p class="text-body-secondary mb-2">{{ _('Completion', localize(authentication)) }}</p>
+                            <div class="d-flex justify-content-center align-items-baseline mb-2">
+                                {% set completion = (((sessions | sum(attribute='completion')) / (sessions | length)) | round | int) if sessions else 0 %}
+                                <div class="h1 m-0 {% if completion < 50 %}text-danger{% else %}text-success{% endif %}"><span><strong>{{ completion }}%</strong></span></div>
+                            </div>
+                            <p class="text-body-secondary m-0">{{ _('Average lesson completion rate.', localize(authentication)) }}</p>
+                        </div>
+                    </div>
+                </section>
+                <form id="main-form" class="d-flex flex-column gap-4" action="{{ url_for('_platform.account') }}" method="post" novalidate="">
+                    <section><label class="form-label">{{ _('Profile Settings', localize(authentication)) }}</label><span class="text-body-secondary d-block mb-3">{{ _('Your name helps personalize lessons and teacher interactions.', localize(authentication)) }}</span>
+                        <div class="form-floating"><input class="form-control form-control shadow-none" type="text" name="name" value="{{ authentication.name }}" required=""><label>{{ _('Name', localize(authentication)) }}</label></div>
+                    </section>
+                    <section><label class="form-label">{{ _('Maturity Settings', localize(authentication)) }}</label><span class="text-body-secondary d-block mb-3">{{ _('Adjust content preferences based on age appropriateness.', localize(authentication)) }}</span>
+                        <div class="form-floating"><input class="form-control form-control shadow-none" type="number" name="age" {% if authentication.age %} value="{{ authentication.age }}" {% endif %} min="3" max="116" required=""><label>{{ _('Age', localize(authentication)) }}</label></div>
+                    </section>
+                    <section><label class="form-label">{{ _('Region Settings', localize(authentication)) }}</label><span class="text-body-secondary d-block mb-3">{{ _('Choose your region for global achievements and leaderboards.', localize(authentication)) }}</span>
+                        <div class="form-floating"><select class="form-control shadow-none" name="origin" required="">
+                                <option value="AFG" {% if authentication.origin == "AFG" %}selected{% endif %}>🇦🇫 {{ _('Afghanistan', localize(authentication)) }}</option>
+                                <option value="ALB" {% if authentication.origin == "ALB" %}selected{% endif %}>🇦🇱 {{ _('Albania', localize(authentication)) }}</option>
+                                <option value="DZA" {% if authentication.origin == "DZA" %}selected{% endif %}>🇩🇿 {{ _('Algeria', localize(authentication)) }}</option>
+                                <option value="AND" {% if authentication.origin == "AND" %}selected{% endif %}>🇦🇩 {{ _('Andorra', localize(authentication)) }}</option>
+                                <option value="AGO" {% if authentication.origin == "AGO" %}selected{% endif %}>🇦🇴 {{ _('Angola', localize(authentication)) }}</option>
+                                <option value="ATG" {% if authentication.origin == "ATG" %}selected{% endif %}>🇦🇬 {{ _('Antigua and Barbuda', localize(authentication)) }}</option>
+                                <option value="ARG" {% if authentication.origin == "ARG" %}selected{% endif %}>🇦🇷 {{ _('Argentina', localize(authentication)) }}</option>
+                                <option value="ARM" {% if authentication.origin == "ARM" %}selected{% endif %}>🇦🇲 {{ _('Armenia', localize(authentication)) }}</option>
+                                <option value="AUS" {% if authentication.origin == "AUS" %}selected{% endif %}>🇦🇺 {{ _('Australia', localize(authentication)) }}</option>
+                                <option value="AUT" {% if authentication.origin == "AUT" %}selected{% endif %}>🇦🇹 {{ _('Austria', localize(authentication)) }}</option>
+                                <option value="AZE" {% if authentication.origin == "AZE" %}selected{% endif %}>🇦🇿 {{ _('Azerbaijan', localize(authentication)) }}</option>
+                                <option value="BHS" {% if authentication.origin == "BHS" %}selected{% endif %}>🇧🇸 {{ _('Bahamas', localize(authentication)) }}</option>
+                                <option value="BHR" {% if authentication.origin == "BHR" %}selected{% endif %}>🇧🇭 {{ _('Bahrain', localize(authentication)) }}</option>
+                                <option value="BGD" {% if authentication.origin == "BGD" %}selected{% endif %}>🇧🇩 {{ _('Bangladesh', localize(authentication)) }}</option>
+                                <option value="BRB" {% if authentication.origin == "BRB" %}selected{% endif %}>🇧🇧 {{ _('Barbados', localize(authentication)) }}</option>
+                                <option value="BLR" {% if authentication.origin == "BLR" %}selected{% endif %}>🇧🇾 {{ _('Belarus', localize(authentication)) }}</option>
+                                <option value="BEL" {% if authentication.origin == "BEL" %}selected{% endif %}>🇧🇪 {{ _('Belgium', localize(authentication)) }}</option>
+                                <option value="BLZ" {% if authentication.origin == "BLZ" %}selected{% endif %}>🇧🇿 {{ _('Belize', localize(authentication)) }}</option>
+                                <option value="BEN" {% if authentication.origin == "BEN" %}selected{% endif %}>🇧🇯 {{ _('Benin', localize(authentication)) }}</option>
+                                <option value="BTN" {% if authentication.origin == "BTN" %}selected{% endif %}>🇧🇹 {{ _('Bhutan', localize(authentication)) }}</option>
+                                <option value="BOL" {% if authentication.origin == "BOL" %}selected{% endif %}>🇧🇴 {{ _('Bolivia', localize(authentication)) }}</option>
+                                <option value="BIH" {% if authentication.origin == "BIH" %}selected{% endif %}>🇧🇦 {{ _('Bosnia and Herzegovina', localize(authentication)) }}</option>
+                                <option value="BWA" {% if authentication.origin == "BWA" %}selected{% endif %}>🇧🇼 {{ _('Botswana', localize(authentication)) }}</option>
+                                <option value="BRA" {% if authentication.origin == "BRA" %}selected{% endif %}>🇧🇷 {{ _('Brazil', localize(authentication)) }}</option>
+                                <option value="BRN" {% if authentication.origin == "BRN" %}selected{% endif %}>🇧🇳 {{ _('Brunei', localize(authentication)) }}</option>
+                                <option value="BGR" {% if authentication.origin == "BGR" %}selected{% endif %}>🇧🇬 {{ _('Bulgaria', localize(authentication)) }}</option>
+                                <option value="BFA" {% if authentication.origin == "BFA" %}selected{% endif %}>🇧🇫 {{ _('Burkina Faso', localize(authentication)) }}</option>
+                                <option value="BDI" {% if authentication.origin == "BDI" %}selected{% endif %}>🇧🇮 {{ _('Burundi', localize(authentication)) }}</option>
+                                <option value="CPV" {% if authentication.origin == "CPV" %}selected{% endif %}>🇨🇻 {{ _('Cabo Verde', localize(authentication)) }}</option>
+                                <option value="KHM" {% if authentication.origin == "KHM" %}selected{% endif %}>🇰🇭 {{ _('Cambodia', localize(authentication)) }}</option>
+                                <option value="CMR" {% if authentication.origin == "CMR" %}selected{% endif %}>🇨🇲 {{ _('Cameroon', localize(authentication)) }}</option>
+                                <option value="CAN" {% if authentication.origin == "CAN" %}selected{% endif %}>🇨🇦 {{ _('Canada', localize(authentication)) }}</option>
+                                <option value="CAF" {% if authentication.origin == "CAF" %}selected{% endif %}>🇨🇫 {{ _('Central African Republic', localize(authentication)) }}</option>
+                                <option value="TCD" {% if authentication.origin == "TCD" %}selected{% endif %}>🇹🇩 {{ _('Chad', localize(authentication)) }}</option>
+                                <option value="CHL" {% if authentication.origin == "CHL" %}selected{% endif %}>🇨🇱 {{ _('Chile', localize(authentication)) }}</option>
+                                <option value="CHN" {% if authentication.origin == "CHN" %}selected{% endif %}>🇨🇳 {{ _('China', localize(authentication)) }}</option>
+                                <option value="COL" {% if authentication.origin == "COL" %}selected{% endif %}>🇨🇴 {{ _('Colombia', localize(authentication)) }}</option>
+                                <option value="COM" {% if authentication.origin == "COM" %}selected{% endif %}>🇰🇲 {{ _('Comoros', localize(authentication)) }}</option>
+                                <option value="COG" {% if authentication.origin == "COG" %}selected{% endif %}>🇨🇬 {{ _('Congo (Congo-Brazzaville)', localize(authentication)) }}</option>
+                                <option value="COD" {% if authentication.origin == "COD" %}selected{% endif %}>🇨🇩 {{ _('Congo (DRC)', localize(authentication)) }}</option>
+                                <option value="CRI" {% if authentication.origin == "CRI" %}selected{% endif %}>🇨🇷 {{ _('Costa Rica', localize(authentication)) }}</option>
+                                <option value="HRV" {% if authentication.origin == "HRV" %}selected{% endif %}>🇭🇷 {{ _('Croatia', localize(authentication)) }}</option>
+                                <option value="CUB" {% if authentication.origin == "CUB" %}selected{% endif %}>🇨🇺 {{ _('Cuba', localize(authentication)) }}</option>
+                                <option value="CYP" {% if authentication.origin == "CYP" %}selected{% endif %}>🇨🇾 {{ _('Cyprus', localize(authentication)) }}</option>
+                                <option value="CZE" {% if authentication.origin == "CZE" %}selected{% endif %}>🇨🇿 {{ _('Czechia (Czech Republic)', localize(authentication)) }}</option>
+                                <option value="DNK" {% if authentication.origin == "DNK" %}selected{% endif %}>🇩🇰 {{ _('Denmark', localize(authentication)) }}</option>
+                                <option value="DJI" {% if authentication.origin == "DJI" %}selected{% endif %}>🇩🇯 {{ _('Djibouti', localize(authentication)) }}</option>
+                                <option value="DMA" {% if authentication.origin == "DMA" %}selected{% endif %}>🇩🇲 {{ _('Dominica', localize(authentication)) }}</option>
+                                <option value="DOM" {% if authentication.origin == "DOM" %}selected{% endif %}>🇩🇴 {{ _('Dominican Republic', localize(authentication)) }}</option>
+                                <option value="ECU" {% if authentication.origin == "ECU" %}selected{% endif %}>🇪🇨 {{ _('Ecuador', localize(authentication)) }}</option>
+                                <option value="EGY" {% if authentication.origin == "EGY" %}selected{% endif %}>🇪🇬 {{ _('Egypt', localize(authentication)) }}</option>
+                                <option value="SLV" {% if authentication.origin == "SLV" %}selected{% endif %}>🇸🇻 {{ _('El Salvador', localize(authentication)) }}</option>
+                                <option value="GNQ" {% if authentication.origin == "GNQ" %}selected{% endif %}>🇬🇶 {{ _('Equatorial Guinea', localize(authentication)) }}</option>
+                                <option value="ERI" {% if authentication.origin == "ERI" %}selected{% endif %}>🇪🇷 {{ _('Eritrea', localize(authentication)) }}</option>
+                                <option value="EST" {% if authentication.origin == "EST" %}selected{% endif %}>🇪🇪 {{ _('Estonia', localize(authentication)) }}</option>
+                                <option value="SWZ" {% if authentication.origin == "SWZ" %}selected{% endif %}>🇸🇿 {{ _('Eswatini (Swaziland)', localize(authentication)) }}</option>
+                                <option value="ETH" {% if authentication.origin == "ETH" %}selected{% endif %}>🇪🇹 {{ _('Ethiopia', localize(authentication)) }}</option>
+                                <option value="FJI" {% if authentication.origin == "FJI" %}selected{% endif %}>🇫🇯 {{ _('Fiji', localize(authentication)) }}</option>
+                                <option value="FIN" {% if authentication.origin == "FIN" %}selected{% endif %}>🇫🇮 {{ _('Finland', localize(authentication)) }}</option>
+                                <option value="FRA" {% if authentication.origin == "FRA" %}selected{% endif %}>🇫🇷 {{ _('France', localize(authentication)) }}</option>
+                                <option value="GAB" {% if authentication.origin == "GAB" %}selected{% endif %}>🇬🇦 {{ _('Gabon', localize(authentication)) }}</option>
+                                <option value="GMB" {% if authentication.origin == "GMB" %}selected{% endif %}>🇬🇲 {{ _('Gambia', localize(authentication)) }}</option>
+                                <option value="GEO" {% if authentication.origin == "GEO" %}selected{% endif %}>🇬🇪 {{ _('Georgia', localize(authentication)) }}</option>
+                                <option value="DEU" {% if authentication.origin == "DEU" %}selected{% endif %}>🇩🇪 {{ _('Germany', localize(authentication)) }}</option>
+                                <option value="GHA" {% if authentication.origin == "GHA" %}selected{% endif %}>🇬🇭 {{ _('Ghana', localize(authentication)) }}</option>
+                                <option value="GRC" {% if authentication.origin == "GRC" %}selected{% endif %}>🇬🇷 {{ _('Greece', localize(authentication)) }}</option>
+                                <option value="GRD" {% if authentication.origin == "GRD" %}selected{% endif %}>🇬🇩 {{ _('Grenada', localize(authentication)) }}</option>
+                                <option value="GTM" {% if authentication.origin == "GTM" %}selected{% endif %}>🇬🇹 {{ _('Guatemala', localize(authentication)) }}</option>
+                                <option value="GIN" {% if authentication.origin == "GIN" %}selected{% endif %}>🇬🇮 {{ _('Guinea', localize(authentication)) }}</option>
+                                <option value="GNB" {% if authentication.origin == "GNB" %}selected{% endif %}>🇬🇼 {{ _('Guinea-Bissau', localize(authentication)) }}</option>
+                                <option value="GUY" {% if authentication.origin == "GUY" %}selected{% endif %}>🇬🇾 {{ _('Guyana', localize(authentication)) }}</option>
+                                <option value="HTI" {% if authentication.origin == "HTI" %}selected{% endif %}>🇭🇹 {{ _('Haiti', localize(authentication)) }}</option>
+                                <option value="HND" {% if authentication.origin == "HND" %}selected{% endif %}>🇭🇳 {{ _('Honduras', localize(authentication)) }}</option>
+                                <option value="HUN" {% if authentication.origin == "HUN" %}selected{% endif %}>🇭🇺 {{ _('Hungary', localize(authentication)) }}</option>
+                                <option value="ISL" {% if authentication.origin == "ISL" %}selected{% endif %}>🇮🇸 {{ _('Iceland', localize(authentication)) }}</option>
+                                <option value="IND" {% if authentication.origin == "IND" %}selected{% endif %}>🇮🇳 {{ _('India', localize(authentication)) }}</option>
+                                <option value="IDN" {% if authentication.origin == "IDN" %}selected{% endif %}>🇮🇩 {{ _('Indonesia', localize(authentication)) }}</option>
+                                <option value="IRN" {% if authentication.origin == "IRN" %}selected{% endif %}>🇮🇷 {{ _('Iran', localize(authentication)) }}</option>
+                                <option value="IRQ" {% if authentication.origin == "IRQ" %}selected{% endif %}>🇮🇶 {{ _('Iraq', localize(authentication)) }}</option>
+                                <option value="IRL" {% if authentication.origin == "IRL" %}selected{% endif %}>🇮🇪 {{ _('Ireland', localize(authentication)) }}</option>
+                                <option value="ITA" {% if authentication.origin == "ITA" %}selected{% endif %}>🇮🇹 {{ _('Italy', localize(authentication)) }}</option>
+                                <option value="CIV" {% if authentication.origin == "CIV" %}selected{% endif %}>🇨🇮 {{ _('Ivory Coast (Côte d\'Ivoire)', localize(authentication)) }}</option>
+                                <option value="JAM" {% if authentication.origin == "JAM" %}selected{% endif %}>🇯🇲 {{ _('Jamaica', localize(authentication)) }}</option>
+                                <option value="JPN" {% if authentication.origin == "JPN" %}selected{% endif %}>🇯🇵 {{ _('Japan', localize(authentication)) }}</option>
+                                <option value="JOR" {% if authentication.origin == "JOR" %}selected{% endif %}>🇯🇴 {{ _('Jordan', localize(authentication)) }}</option>
+                                <option value="KAZ" {% if authentication.origin == "KAZ" %}selected{% endif %}>🇰🇿 {{ _('Kazakhstan', localize(authentication)) }}</option>
+                                <option value="KEN" {% if authentication.origin == "KEN" %}selected{% endif %}>🇰🇪 {{ _('Kenya', localize(authentication)) }}</option>
+                                <option value="KIR" {% if authentication.origin == "KIR" %}selected{% endif %}>🇰🇮 {{ _('Kiribati', localize(authentication)) }}</option>
+                                <option value="KWT" {% if authentication.origin == "KWT" %}selected{% endif %}>🇰🇼 {{ _('Kuwait', localize(authentication)) }}</option>
+                                <option value="KGZ" {% if authentication.origin == "KGZ" %}selected{% endif %}>🇰🇬 {{ _('Kyrgyzstan', localize(authentication)) }}</option>
+                                <option value="LAO" {% if authentication.origin == "LAO" %}selected{% endif %}>🇱🇦 {{ _('Laos', localize(authentication)) }}</option>
+                                <option value="LVA" {% if authentication.origin == "LVA" %}selected{% endif %}>🇱🇻 {{ _('Latvia', localize(authentication)) }}</option>
+                                <option value="LBN" {% if authentication.origin == "LBN" %}selected{% endif %}>🇱🇧 {{ _('Lebanon', localize(authentication)) }}</option>
+                                <option value="LSO" {% if authentication.origin == "LSO" %}selected{% endif %}>🇱🇸 {{ _('Lesotho', localize(authentication)) }}</option>
+                                <option value="LBR" {% if authentication.origin == "LBR" %}selected{% endif %}>🇱🇷 {{ _('Liberia', localize(authentication)) }}</option>
+                                <option value="LBY" {% if authentication.origin == "LBY" %}selected{% endif %}>🇱🇾 {{ _('Libya', localize(authentication)) }}</option>
+                                <option value="LIE" {% if authentication.origin == "LIE" %}selected{% endif %}>🇱🇮 {{ _('Liechtenstein', localize(authentication)) }}</option>
+                                <option value="LTU" {% if authentication.origin == "LTU" %}selected{% endif %}>🇱🇹 {{ _('Lithuania', localize(authentication)) }}</option>
+                                <option value="LUX" {% if authentication.origin == "LUX" %}selected{% endif %}>🇱🇺 {{ _('Luxembourg', localize(authentication)) }}</option>
+                                <option value="MDG" {% if authentication.origin == "MDG" %}selected{% endif %}>🇲🇬 {{ _('Madagascar', localize(authentication)) }}</option>
+                                <option value="MWI" {% if authentication.origin == "MWI" %}selected{% endif %}>🇲🇼 {{ _('Malawi', localize(authentication)) }}</option>
+                                <option value="MYS" {% if authentication.origin == "MYS" %}selected{% endif %}>🇲🇾 {{ _('Malaysia', localize(authentication)) }}</option>
+                                <option value="MDV" {% if authentication.origin == "MDV" %}selected{% endif %}>🇲🇻 {{ _('Maldives', localize(authentication)) }}</option>
+                                <option value="MLI" {% if authentication.origin == "MLI" %}selected{% endif %}>🇲🇱 {{ _('Mali', localize(authentication)) }}</option>
+                                <option value="MLT" {% if authentication.origin == "MLT" %}selected{% endif %}>🇲🇹 {{ _('Malta', localize(authentication)) }}</option>
+                                <option value="MHL" {% if authentication.origin == "MHL" %}selected{% endif %}>🇲🇭 {{ _('Marshall Islands', localize(authentication)) }}</option>
+                                <option value="MRT" {% if authentication.origin == "MRT" %}selected{% endif %}>🇲🇷 {{ _('Mauritania', localize(authentication)) }}</option>
+                                <option value="MUS" {% if authentication.origin == "MUS" %}selected{% endif %}>🇲🇺 {{ _('Mauritius', localize(authentication)) }}</option>
+                                <option value="MEX" {% if authentication.origin == "MEX" %}selected{% endif %}>🇲🇽 {{ _('Mexico', localize(authentication)) }}</option>
+                                <option value="FSM" {% if authentication.origin == "FSM" %}selected{% endif %}>🇫🇲 {{ _('Micronesia', localize(authentication)) }}</option>
+                                <option value="MDA" {% if authentication.origin == "MDA" %}selected{% endif %}>🇲🇩 {{ _('Moldova', localize(authentication)) }}</option>
+                                <option value="MCO" {% if authentication.origin == "MCO" %}selected{% endif %}>🇲🇨 {{ _('Monaco', localize(authentication)) }}</option>
+                                <option value="MNG" {% if authentication.origin == "MNG" %}selected{% endif %}>🇲🇳 {{ _('Mongolia', localize(authentication)) }}</option>
+                                <option value="MNE" {% if authentication.origin == "MNE" %}selected{% endif %}>🇲🇪 {{ _('Montenegro', localize(authentication)) }}</option>
+                                <option value="MAR" {% if authentication.origin == "MAR" %}selected{% endif %}>🇲🇦 {{ _('Morocco', localize(authentication)) }}</option>
+                                <option value="MOZ" {% if authentication.origin == "MOZ" %}selected{% endif %}>🇲🇿 {{ _('Mozambique', localize(authentication)) }}</option>
+                                <option value="MMR" {% if authentication.origin == "MMR" %}selected{% endif %}>🇲🇲 {{ _('Myanmar (Burma)', localize(authentication)) }}</option>
+                                <option value="NAM" {% if authentication.origin == "NAM" %}selected{% endif %}>🇳🇦 {{ _('Namibia', localize(authentication)) }}</option>
+                                <option value="NRU" {% if authentication.origin == "NRU" %}selected{% endif %}>🇳🇷 {{ _('Nauru', localize(authentication)) }}</option>
+                                <option value="NPL" {% if authentication.origin == "NPL" %}selected{% endif %}>🇳🇵 {{ _('Nepal', localize(authentication)) }}</option>
+                                <option value="NLD" {% if authentication.origin == "NLD" %}selected{% endif %}>🇳🇱 {{ _('Netherlands', localize(authentication)) }}</option>
+                                <option value="NZL" {% if authentication.origin == "NZL" %}selected{% endif %}>🇳🇿 {{ _('New Zealand', localize(authentication)) }}</option>
+                                <option value="NIC" {% if authentication.origin == "NIC" %}selected{% endif %}>🇳🇮 {{ _('Nicaragua', localize(authentication)) }}</option>
+                                <option value="NER" {% if authentication.origin == "NER" %}selected{% endif %}>🇳🇪 {{ _('Niger', localize(authentication)) }}</option>
+                                <option value="NGA" {% if authentication.origin == "NGA" %}selected{% endif %}>🇳🇬 {{ _('Nigeria', localize(authentication)) }}</option>
+                                <option value="PRK" {% if authentication.origin == "PRK" %}selected{% endif %}>🇰🇵 {{ _('North Korea', localize(authentication)) }}</option>
+                                <option value="MKD" {% if authentication.origin == "MKD" %}selected{% endif %}>🇲🇰 {{ _('North Macedonia', localize(authentication)) }}</option>
+                                <option value="NOR" {% if authentication.origin == "NOR" %}selected{% endif %}>🇳🇴 {{ _('Norway', localize(authentication)) }}</option>
+                                <option value="OMN" {% if authentication.origin == "OMN" %}selected{% endif %}>🇴🇲 {{ _('Oman', localize(authentication)) }}</option>
+                                <option value="PAK" {% if authentication.origin == "PAK" %}selected{% endif %}>🇵🇰 {{ _('Pakistan', localize(authentication)) }}</option>
+                                <option value="PLW" {% if authentication.origin == "PLW" %}selected{% endif %}>🇵🇼 {{ _('Palau', localize(authentication)) }}</option>
+                                <option value="PSE" {% if authentication.origin == "PSE" %}selected{% endif %}>🇵🇸 {{ _('Palestine', localize(authentication)) }}</option>
+                                <option value="PAN" {% if authentication.origin == "PAN" %}selected{% endif %}>🇵🇦 {{ _('Panama', localize(authentication)) }}</option>
+                                <option value="PNG" {% if authentication.origin == "PNG" %}selected{% endif %}>🇵🇬 {{ _('Papua New Guinea', localize(authentication)) }}</option>
+                                <option value="PRY" {% if authentication.origin == "PRY" %}selected{% endif %}>🇵🇾 {{ _('Paraguay', localize(authentication)) }}</option>
+                                <option value="PER" {% if authentication.origin == "PER" %}selected{% endif %}>🇵🇪 {{ _('Peru', localize(authentication)) }}</option>
+                                <option value="PHL" {% if authentication.origin == "PHL" %}selected{% endif %}>🇵🇭 {{ _('Philippines', localize(authentication)) }}</option>
+                                <option value="POL" {% if authentication.origin == "POL" %}selected{% endif %}>🇵🇱 {{ _('Poland', localize(authentication)) }}</option>
+                                <option value="PRT" {% if authentication.origin == "PRT" %}selected{% endif %}>🇵🇹 {{ _('Portugal', localize(authentication)) }}</option>
+                                <option value="QAT" {% if authentication.origin == "QAT" %}selected{% endif %}>🇶🇦 {{ _('Qatar', localize(authentication)) }}</option>
+                                <option value="ROU" {% if authentication.origin == "ROU" %}selected{% endif %}>🇷🇴 {{ _('Romania', localize(authentication)) }}</option>
+                                <option value="RUS" {% if authentication.origin == "RUS" %}selected{% endif %}>🇷🇺 {{ _('Russia', localize(authentication)) }}</option>
+                                <option value="RWA" {% if authentication.origin == "RWA" %}selected{% endif %}>🇷🇼 {{ _('Rwanda', localize(authentication)) }}</option>
+                                <option value="KNA" {% if authentication.origin == "KNA" %}selected{% endif %}>🇰🇳 {{ _('Saint Kitts and Nevis', localize(authentication)) }}</option>
+                                <option value="LCA" {% if authentication.origin == "LCA" %}selected{% endif %}>🇱🇨 {{ _('Saint Lucia', localize(authentication)) }}</option>
+                                <option value="VCT" {% if authentication.origin == "VCT" %}selected{% endif %}>🇻🇨 {{ _('Saint Vincent and the Grenadines', localize(authentication)) }}</option>
+                                <option value="WSM" {% if authentication.origin == "WSM" %}selected{% endif %}>🇼🇸 {{ _('Samoa', localize(authentication)) }}</option>
+                                <option value="SMR" {% if authentication.origin == "SMR" %}selected{% endif %}>🇸🇲 {{ _('San Marino', localize(authentication)) }}</option>
+                                <option value="STP" {% if authentication.origin == "STP" %}selected{% endif %}>🇸🇹 {{ _('Sao Tome and Principe', localize(authentication)) }}</option>
+                                <option value="SAU" {% if authentication.origin == "SAU" %}selected{% endif %}>🇸🇦 {{ _('Saudi Arabia', localize(authentication)) }}</option>
+                                <option value="SEN" {% if authentication.origin == "SEN" %}selected{% endif %}>🇸🇳 {{ _('Senegal', localize(authentication)) }}</option>
+                                <option value="SRB" {% if authentication.origin == "SRB" %}selected{% endif %}>🇷🇸 {{ _('Serbia', localize(authentication)) }}</option>
+                                <option value="SYC" {% if authentication.origin == "SYC" %}selected{% endif %}>🇸🇨 {{ _('Seychelles', localize(authentication)) }}</option>
+                                <option value="SLE" {% if authentication.origin == "SLE" %}selected{% endif %}>🇸🇱 {{ _('Sierra Leone', localize(authentication)) }}</option>
+                                <option value="SGP" {% if authentication.origin == "SGP" %}selected{% endif %}>🇸🇬 {{ _('Singapore', localize(authentication)) }}</option>
+                                <option value="SVK" {% if authentication.origin == "SVK" %}selected{% endif %}>🇸🇰 {{ _('Slovakia', localize(authentication)) }}</option>
+                                <option value="SVN" {% if authentication.origin == "SVN" %}selected{% endif %}>🇸🇮 {{ _('Slovenia', localize(authentication)) }}</option>
+                                <option value="SLB" {% if authentication.origin == "SLB" %}selected{% endif %}>🇸🇧 {{ _('Solomon Islands', localize(authentication)) }}</option>
+                                <option value="SOM" {% if authentication.origin == "SOM" %}selected{% endif %}>🇸🇴 {{ _('Somalia', localize(authentication)) }}</option>
+                                <option value="ZAF" {% if authentication.origin == "ZAF" %}selected{% endif %}>🇿🇦 {{ _('South Africa', localize(authentication)) }}</option>
+                                <option value="KOR" {% if authentication.origin == "KOR" %}selected{% endif %}>🇰🇷 {{ _('South Korea', localize(authentication)) }}</option>
+                                <option value="SSD" {% if authentication.origin == "SSD" %}selected{% endif %}>🇸🇸 {{ _('South Sudan', localize(authentication)) }}</option>
+                                <option value="ESP" {% if authentication.origin == "ESP" %}selected{% endif %}>🇪🇸 {{ _('Spain', localize(authentication)) }}</option>
+                                <option value="LKA" {% if authentication.origin == "LKA" %}selected{% endif %}>🇱🇰 {{ _('Sri Lanka', localize(authentication)) }}</option>
+                                <option value="SDN" {% if authentication.origin == "SDN" %}selected{% endif %}>🇸🇩 {{ _('Sudan', localize(authentication)) }}</option>
+                                <option value="SUR" {% if authentication.origin == "SUR" %}selected{% endif %}>🇸🇷 {{ _('Suriname', localize(authentication)) }}</option>
+                                <option value="SWE" {% if authentication.origin == "SWE" %}selected{% endif %}>🇸🇪 {{ _('Sweden', localize(authentication)) }}</option>
+                                <option value="CHE" {% if authentication.origin == "CHE" %}selected{% endif %}>🇨🇭 {{ _('Switzerland', localize(authentication)) }}</option>
+                                <option value="SYR" {% if authentication.origin == "SYR" %}selected{% endif %}>🇸🇾 {{ _('Syria', localize(authentication)) }}</option>
+                                <option value="TWN" {% if authentication.origin == "TWN" %}selected{% endif %}>🇹🇼 {{ _('Taiwan', localize(authentication)) }}</option>
+                                <option value="TJK" {% if authentication.origin == "TJK" %}selected{% endif %}>🇹🇯 {{ _('Tajikistan', localize(authentication)) }}</option>
+                                <option value="TZA" {% if authentication.origin == "TZA" %}selected{% endif %}>🇹🇿 {{ _('Tanzania', localize(authentication)) }}</option>
+                                <option value="THA" {% if authentication.origin == "THA" %}selected{% endif %}>🇹🇭 {{ _('Thailand', localize(authentication)) }}</option>
+                                <option value="TLS" {% if authentication.origin == "TLS" %}selected{% endif %}>🇹🇱 {{ _('Timor-Leste', localize(authentication)) }}</option>
+                                <option value="TGO" {% if authentication.origin == "TGO" %}selected{% endif %}>🇹🇬 {{ _('Togo', localize(authentication)) }}</option>
+                                <option value="TON" {% if authentication.origin == "TON" %}selected{% endif %}>🇹🇴 {{ _('Tonga', localize(authentication)) }}</option>
+                                <option value="TTO" {% if authentication.origin == "TTO" %}selected{% endif %}>🇹🇹 {{ _('Trinidad and Tobago', localize(authentication)) }}</option>
+                                <option value="TUN" {% if authentication.origin == "TUN" %}selected{% endif %}>🇹🇳 {{ _('Tunisia', localize(authentication)) }}</option>
+                                <option value="TUR" {% if authentication.origin == "TUR" %}selected{% endif %}>🇹🇷 {{ _('Turkey (Türkiye)', localize(authentication)) }}</option>
+                                <option value="TKM" {% if authentication.origin == "TKM" %}selected{% endif %}>🇹🇲 {{ _('Turkmenistan', localize(authentication)) }}</option>
+                                <option value="TUV" {% if authentication.origin == "TUV" %}selected{% endif %}>🇹🇻 {{ _('Tuvalu', localize(authentication)) }}</option>
+                                <option value="UGA" {% if authentication.origin == "UGA" %}selected{% endif %}>🇺🇬 {{ _('Uganda', localize(authentication)) }}</option>
+                                <option value="UKR" {% if authentication.origin == "UKR" %}selected{% endif %}>🇺🇦 {{ _('Ukraine', localize(authentication)) }}</option>
+                                <option value="ARE" {% if authentication.origin == "ARE" %}selected{% endif %}>🇦🇪 {{ _('United Arab Emirates', localize(authentication)) }}</option>
+                                <option value="GBR" {% if authentication.origin == "GBR" %}selected{% endif %}>🇬🇧 {{ _('United Kingdom', localize(authentication)) }}</option>
+                                <option value="USA" {% if authentication.origin == "USA" %}selected{% endif %}>🇺🇸 {{ _('United States of America', localize(authentication)) }}</option>
+                                <option value="URY" {% if authentication.origin == "URY" %}selected{% endif %}>🇺🇾 {{ _('Uruguay', localize(authentication)) }}</option>
+                                <option value="UZB" {% if authentication.origin == "UZB" %}selected{% endif %}>🇺🇿 {{ _('Uzbekistan', localize(authentication)) }}</option>
+                                <option value="VUT" {% if authentication.origin == "VUT" %}selected{% endif %}>🇻🇺 {{ _('Vanuatu', localize(authentication)) }}</option>
+                                <option value="VAT" {% if authentication.origin == "VAT" %}selected{% endif %}>🇻🇦 {{ _('Vatican City', localize(authentication)) }}</option>
+                                <option value="VEN" {% if authentication.origin == "VEN" %}selected{% endif %}>🇻🇪 {{ _('Venezuela', localize(authentication)) }}</option>
+                                <option value="VNM" {% if authentication.origin == "VNM" %}selected{% endif %}>🇻🇳 {{ _('Vietnam', localize(authentication)) }}</option>
+                                <option value="YEM" {% if authentication.origin == "YEM" %}selected{% endif %}>🇾🇪 {{ _('Yemen', localize(authentication)) }}</option>
+                                <option value="ZMB" {% if authentication.origin == "ZMB" %}selected{% endif %}>🇿🇲 {{ _('Zambia', localize(authentication)) }}</option>
+                                <option value="ZWE" {% if authentication.origin == "ZWE" %}selected{% endif %}>🇿🇼 {{ _('Zimbabwe', localize(authentication)) }}</option>
+                            </select><label>{{ _('Country', localize(authentication)) }}</label></div>
+                    </section>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-body border-top p-4 position-sticky bottom-0">
+        <div class="container mw-28rem p-0">
+            <div class="row g-0 justify-content-center align-items-center">
+                <div class="col"><button class="btn w-100 py-2 shadow-none gap-2" type="submit" form="main-form"><span>{{ _('Confirm', localize(authentication)) }}</span></button></div>
+            </div>
+        </div>
+    </footer>
+    <script src="/static/js/jquery.min.js"></script>
+    <script src="/static/bootstrap/js/bootstrap.min.js"></script>
+    <script src="/static/js/bs-init.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script src="/static/js/theme.js"></script>
+    <script src="/static/js/forms.js"></script>
+</body>
+
+</html>

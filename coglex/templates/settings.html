@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+{% set locale = localize(authentication) %}
+{% set lang = locale %}
+{% set dir = 'rtl' if locale.split('-')[0] in ['ar', 'ur'] else 'ltr' %}
+<html data-bs-theme="auto" lang="{{ lang }}" dir="{{ dir }}">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Triolingo Web</title>
+    <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body class="d-flex flex-column">
+    <header class="bg-body border-bottom p-4 sticky-top">
+        <div class="container mw-28rem p-0">
+            <div class="row gx-3 justify-content-center align-items-center">
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.platform') }}"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-chevron-left chevron m-0">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                            <path d="M15 6l-6 6l6 6"></path>
+                        </svg></a></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.platform') }}"><span class="avatar avatar-md" style="background: url('/static/img/app-icon-platform.png') center / cover no-repeat;"></span></a></div>
+                <div class="col text-truncate"><span class="text-primary d-block">Triolingo</span><span class="text-body-secondary">{{ _('Learn Languages', localize(authentication)) }}</span></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.settings') }}"><span class="avatar" style="background: url('https://flagicons.lipis.dev/flags/1x1/{{ authentication.target[-2:].lower() }}.svg') center / cover no-repeat;"></span></a></div>
+                <div class="col-auto"><a class="text-decoration-none text-reset" href="{{ url_for('_platform.account') }}"><span class="avatar" style="background: url('{{ authentication.picture }}') center / cover no-repeat;"><span class="badge bg-success"></span></span></a></div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-fill p-4">
+        <div class="container d-flex flex-column h-100 mw-28rem p-0">
+            <div class="d-flex flex-column gap-4 flex-grow-1">
+                <form id="main-form" class="d-flex flex-column gap-4" action="{{ url_for('_platform.settings') }}" method="post" novalidate="">
+                    <section><label class="form-label">{{ _('Base Settings', localize(authentication)) }}</label><span class="text-body-secondary d-block mb-3">{{ _('Personalizes your lessons, early tutors speak your native language.', localize(authentication)) }}</span>
+                        <div class="form-floating"><select class="form-control shadow-none" name="native" required="">
+                                <option value="en-US" {% if authentication.native == "en-US" %}selected{% endif %}>🇺🇸 {{ _('English (United States)', localize(authentication)) }}</option>
+                                <option value="en-GB" {% if authentication.native == "en-GB" %}selected{% endif %}>🇬🇧 {{ _('English (United Kingdom)', localize(authentication)) }}</option>
+                                <option value="en-CA" {% if authentication.native == "en-CA" %}selected{% endif %}>🇨🇦 {{ _('English (Canada)', localize(authentication)) }}</option>
+                                <option value="en-AU" {% if authentication.native == "en-AU" %}selected{% endif %}>🇦🇺 {{ _('English (Australia)', localize(authentication)) }}</option>
+                                <option value="es-ES" {% if authentication.native == "es-ES" %}selected{% endif %}>🇪🇸 {{ _('Spanish (Spain)', localize(authentication)) }}</option>
+                                <option value="es-MX" {% if authentication.native == "es-MX" %}selected{% endif %}>🇲🇽 {{ _('Spanish (Mexico)', localize(authentication)) }}</option>
+                                <option value="es-AR" {% if authentication.native == "es-AR" %}selected{% endif %}>🇦🇷 {{ _('Spanish (Argentina)', localize(authentication)) }}</option>
+                                <option value="fr-FR" {% if authentication.native == "fr-FR" %}selected{% endif %}>🇫🇷 {{ _('French (France)', localize(authentication)) }}</option>
+                                <option value="fr-CA" {% if authentication.native == "fr-CA" %}selected{% endif %}>🇨🇦 {{ _('French (Canada)', localize(authentication)) }}</option>
+                                <option value="de-DE" {% if authentication.native == "de-DE" %}selected{% endif %}>🇩🇪 {{ _('German (Germany)', localize(authentication)) }}</option>
+                                <option value="pt-PT" {% if authentication.native == "pt-PT" %}selected{% endif %}>🇵🇹 {{ _('Portuguese (Portugal)', localize(authentication)) }}</option>
+                                <option value="pt-BR" {% if authentication.native == "pt-BR" %}selected{% endif %}>🇧🇷 {{ _('Portuguese (Brazil)', localize(authentication)) }}</option>
+                                <option value="it-IT" {% if authentication.native == "it-IT" %}selected{% endif %}>🇮🇹 {{ _('Italian (Italy)', localize(authentication)) }}</option>
+                                <option value="nl-NL" {% if authentication.native == "nl-NL" %}selected{% endif %}>🇳🇱 {{ _('Dutch (Netherlands)', localize(authentication)) }}</option>
+                                <option value="nl-BE" {% if authentication.native == "nl-BE" %}selected{% endif %}>🇧🇪 {{ _('Dutch (Belgium)', localize(authentication)) }}</option>
+                                <option value="ru-RU" {% if authentication.native == "ru-RU" %}selected{% endif %}>🇷🇺 {{ _('Russian (Russia)', localize(authentication)) }}</option>
+                                <option value="ar-SA" {% if authentication.native == "ar-SA" %}selected{% endif %}>🇸🇦 {{ _('Arabic (Saudi Arabia)', localize(authentication)) }}</option>
+                                <option value="ar-AE" {% if authentication.native == "ar-AE" %}selected{% endif %}>🇦🇪 {{ _('Arabic (United Arab Emirates)', localize(authentication)) }}</option>
+                                <option value="ar-EG" {% if authentication.native == "ar-EG" %}selected{% endif %}>🇪🇬 {{ _('Arabic (Egypt)', localize(authentication)) }}</option>
+                                <option value="ar-MA" {% if authentication.native == "ar-MA" %}selected{% endif %}>🇲🇦 {{ _('Arabic (Morocco)', localize(authentication)) }}</option>
+                                <option value="tr-TR" {% if authentication.native == "tr-TR" %}selected{% endif %}>🇹🇷 {{ _('Turkish (Turkey)', localize(authentication)) }}</option>
+                                <option value="hi-IN" {% if authentication.native == "hi-IN" %}selected{% endif %}>🇮🇳 {{ _('Hindi (India)', localize(authentication)) }}</option>
+                                <option value="bn-BD" {% if authentication.native == "bn-BD" %}selected{% endif %}>🇧🇩 {{ _('Bengali (Bangladesh)', localize(authentication)) }}</option>
+                                <option value="bn-IN" {% if authentication.native == "bn-IN" %}selected{% endif %}>🇮🇳 {{ _('Bengali (India)', localize(authentication)) }}</option>
+                                <option value="ur-PK" {% if authentication.native == "ur-PK" %}selected{% endif %}>🇵🇰 {{ _('Urdu (Pakistan)', localize(authentication)) }}</option>
+                                <option value="ur-IN" {% if authentication.native == "ur-IN" %}selected{% endif %}>🇮🇳 {{ _('Urdu (India)', localize(authentication)) }}</option>
+                                <option value="ta-IN" {% if authentication.native == "ta-IN" %}selected{% endif %}>🇮🇳 {{ _('Tamil (India)', localize(authentication)) }}</option>
+                                <option value="ta-LK" {% if authentication.native == "ta-LK" %}selected{% endif %}>🇱🇰 {{ _('Tamil (Sri Lanka)', localize(authentication)) }}</option>
+                                <option value="te-IN" {% if authentication.native == "te-IN" %}selected{% endif %}>🇮🇳 {{ _('Telugu (India)', localize(authentication)) }}</option>
+                                <option value="zh-CN" {% if authentication.native == "zh-CN" %}selected{% endif %}>🇨🇳 {{ _('Chinese (Simplified (China))', localize(authentication)) }}</option>
+                                <option value="zh-TW" {% if authentication.native == "zh-TW" %}selected{% endif %}>🇹🇼 {{ _('Chinese (Traditional (Taiwan))', localize(authentication)) }}</option>
+                                <option value="zh-HK" {% if authentication.native == "zh-HK" %}selected{% endif %}>🇭🇰 {{ _('Chinese (Hong Kong)', localize(authentication)) }}</option>
+                                <option value="ja-JP" {% if authentication.native == "ja-JP" %}selected{% endif %}>🇯🇵 {{ _('Japanese (Japan)', localize(authentication)) }}</option>
+                                <option value="ko-KR" {% if authentication.native == "ko-KR" %}selected{% endif %}>🇰🇷 {{ _('Korean (South Korea)', localize(authentication)) }}</option>
+                                <option value="id-ID" {% if authentication.native == "id-ID" %}selected{% endif %}>🇮🇩 {{ _('Indonesian (Indonesia)', localize(authentication)) }}</option>
+                                <option value="vi-VN" {% if authentication.native == "vi-VN" %}selected{% endif %}>🇻🇳 {{ _('Vietnamese (Vietnam)', localize(authentication)) }}</option>
+                                <option value="th-TH" {% if authentication.native == "th-TH" %}selected{% endif %}>🇹🇭 {{ _('Thai (Thailand)', localize(authentication)) }}</option>
+                                <option value="ms-MY" {% if authentication.native == "ms-MY" %}selected{% endif %}>🇲🇾 {{ _('Malay (Malaysia)', localize(authentication)) }}</option>
+                                <option value="ms-SG" {% if authentication.native == "ms-SG" %}selected{% endif %}>🇸🇬 {{ _('Malay (Singapore)', localize(authentication)) }}</option>
+                                <option value="pl-PL" {% if authentication.native == "pl-PL" %}selected{% endif %}>🇵🇱 {{ _('Polish (Poland)', localize(authentication)) }}</option>
+                                <option value="uk-UA" {% if authentication.native == "uk-UA" %}selected{% endif %}>🇺🇦 {{ _('Ukrainian (Ukraine)', localize(authentication)) }}</option>
+                                <option value="fil-PH" {% if authentication.native == "fil-PH" %}selected{% endif %}>🇵🇭 {{ _('Filipino (Philippines)', localize(authentication)) }}</option>
+                            </select><label>{{ _('Native', localize(authentication)) }}</label></div>
+                    </section>
+                    <section><label class="form-label">{{ _('Learning Settings', localize(authentication)) }}</label><span class="text-body-secondary d-block mb-3">{{ _('Your active target language for lessons, tutors, and progress.', localize(authentication)) }}</span>
+                        <div class="form-floating"><select class="form-control shadow-none" name="target" required="">
+                                <option value="en-US" {% if authentication.target == "en-US" %}selected{% endif %}>🇺🇸 {{ _('English (United States)', localize(authentication)) }}</option>
+                                <option value="en-GB" {% if authentication.target == "en-GB" %}selected{% endif %}>🇬🇧 {{ _('English (United Kingdom)', localize(authentication)) }}</option>
+                                <option value="en-CA" {% if authentication.target == "en-CA" %}selected{% endif %}>🇨🇦 {{ _('English (Canada)', localize(authentication)) }}</option>
+                                <option value="en-AU" {% if authentication.target == "en-AU" %}selected{% endif %}>🇦🇺 {{ _('English (Australia)', localize(authentication)) }}</option>
+                                <option value="es-ES" {% if authentication.target == "es-ES" %}selected{% endif %}>🇪🇸 {{ _('Spanish (Spain)', localize(authentication)) }}</option>
+                                <option value="es-MX" {% if authentication.target == "es-MX" %}selected{% endif %}>🇲🇽 {{ _('Spanish (Mexico)', localize(authentication)) }}</option>
+                                <option value="es-AR" {% if authentication.target == "es-AR" %}selected{% endif %}>🇦🇷 {{ _('Spanish (Argentina)', localize(authentication)) }}</option>
+                                <option value="fr-FR" {% if authentication.target == "fr-FR" %}selected{% endif %}>🇫🇷 {{ _('French (France)', localize(authentication)) }}</option>
+                                <option value="fr-CA" {% if authentication.target == "fr-CA" %}selected{% endif %}>🇨🇦 {{ _('French (Canada)', localize(authentication)) }}</option>
+                                <option value="de-DE" {% if authentication.target == "de-DE" %}selected{% endif %}>🇩🇪 {{ _('German (Germany)', localize(authentication)) }}</option>
+                                <option value="pt-PT" {% if authentication.target == "pt-PT" %}selected{% endif %}>🇵🇹 {{ _('Portuguese (Portugal)', localize(authentication)) }}</option>
+                                <option value="pt-BR" {% if authentication.target == "pt-BR" %}selected{% endif %}>🇧🇷 {{ _('Portuguese (Brazil)', localize(authentication)) }}</option>
+                                <option value="it-IT" {% if authentication.target == "it-IT" %}selected{% endif %}>🇮🇹 {{ _('Italian (Italy)', localize(authentication)) }}</option>
+                                <option value="nl-NL" {% if authentication.target == "nl-NL" %}selected{% endif %}>🇳🇱 {{ _('Dutch (Netherlands)', localize(authentication)) }}</option>
+                                <option value="nl-BE" {% if authentication.target == "nl-BE" %}selected{% endif %}>🇧🇪 {{ _('Dutch (Belgium)', localize(authentication)) }}</option>
+                                <option value="ru-RU" {% if authentication.target == "ru-RU" %}selected{% endif %}>🇷🇺 {{ _('Russian (Russia)', localize(authentication)) }}</option>
+                                <option value="ar-SA" {% if authentication.target == "ar-SA" %}selected{% endif %}>🇸🇦 {{ _('Arabic (Saudi Arabia)', localize(authentication)) }}</option>
+                                <option value="ar-AE" {% if authentication.target == "ar-AE" %}selected{% endif %}>🇦🇪 {{ _('Arabic (United Arab Emirates)', localize(authentication)) }}</option>
+                                <option value="ar-EG" {% if authentication.target == "ar-EG" %}selected{% endif %}>🇪🇬 {{ _('Arabic (Egypt)', localize(authentication)) }}</option>
+                                <option value="ar-MA" {% if authentication.target == "ar-MA" %}selected{% endif %}>🇲🇦 {{ _('Arabic (Morocco)', localize(authentication)) }}</option>
+                                <option value="tr-TR" {% if authentication.target == "tr-TR" %}selected{% endif %}>🇹🇷 {{ _('Turkish (Turkey)', localize(authentication)) }}</option>
+                                <option value="hi-IN" {% if authentication.target == "hi-IN" %}selected{% endif %}>🇮🇳 {{ _('Hindi (India)', localize(authentication)) }}</option>
+                                <option value="bn-BD" {% if authentication.target == "bn-BD" %}selected{% endif %}>🇧🇩 {{ _('Bengali (Bangladesh)', localize(authentication)) }}</option>
+                                <option value="bn-IN" {% if authentication.target == "bn-IN" %}selected{% endif %}>🇮🇳 {{ _('Bengali (India)', localize(authentication)) }}</option>
+                                <option value="ur-PK" {% if authentication.target == "ur-PK" %}selected{% endif %}>🇵🇰 {{ _('Urdu (Pakistan)', localize(authentication)) }}</option>
+                                <option value="ur-IN" {% if authentication.target == "ur-IN" %}selected{% endif %}>🇮🇳 {{ _('Urdu (India)', localize(authentication)) }}</option>
+                                <option value="ta-IN" {% if authentication.target == "ta-IN" %}selected{% endif %}>🇮🇳 {{ _('Tamil (India)', localize(authentication)) }}</option>
+                                <option value="ta-LK" {% if authentication.target == "ta-LK" %}selected{% endif %}>🇱🇰 {{ _('Tamil (Sri Lanka)', localize(authentication)) }}</option>
+                                <option value="te-IN" {% if authentication.target == "te-IN" %}selected{% endif %}>🇮🇳 {{ _('Telugu (India)', localize(authentication)) }}</option>
+                                <option value="zh-CN" {% if authentication.target == "zh-CN" %}selected{% endif %}>🇨🇳 {{ _('Chinese (Simplified (China))', localize(authentication)) }}</option>
+                                <option value="zh-TW" {% if authentication.target == "zh-TW" %}selected{% endif %}>🇹🇼 {{ _('Chinese (Traditional (Taiwan))', localize(authentication)) }}</option>
+                                <option value="zh-HK" {% if authentication.target == "zh-HK" %}selected{% endif %}>🇭🇰 {{ _('Chinese (Hong Kong)', localize(authentication)) }}</option>
+                                <option value="ja-JP" {% if authentication.target == "ja-JP" %}selected{% endif %}>🇯🇵 {{ _('Japanese (Japan)', localize(authentication)) }}</option>
+                                <option value="ko-KR" {% if authentication.target == "ko-KR" %}selected{% endif %}>🇰🇷 {{ _('Korean (South Korea)', localize(authentication)) }}</option>
+                                <option value="id-ID" {% if authentication.target == "id-ID" %}selected{% endif %}>🇮🇩 {{ _('Indonesian (Indonesia)', localize(authentication)) }}</option>
+                                <option value="vi-VN" {% if authentication.target == "vi-VN" %}selected{% endif %}>🇻🇳 {{ _('Vietnamese (Vietnam)', localize(authentication)) }}</option>
+                                <option value="th-TH" {% if authentication.target == "th-TH" %}selected{% endif %}>🇹🇭 {{ _('Thai (Thailand)', localize(authentication)) }}</option>
+                                <option value="ms-MY" {% if authentication.target == "ms-MY" %}selected{% endif %}>🇲🇾 {{ _('Malay (Malaysia)', localize(authentication)) }}</option>
+                                <option value="ms-SG" {% if authentication.target == "ms-SG" %}selected{% endif %}>🇸🇬 {{ _('Malay (Singapore)', localize(authentication)) }}</option>
+                                <option value="pl-PL" {% if authentication.target == "pl-PL" %}selected{% endif %}>🇵🇱 {{ _('Polish (Poland)', localize(authentication)) }}</option>
+                                <option value="uk-UA" {% if authentication.target == "uk-UA" %}selected{% endif %}>🇺🇦 {{ _('Ukrainian (Ukraine)', localize(authentication)) }}</option>
+                                <option value="fil-PH" {% if authentication.target == "fil-PH" %}selected{% endif %}>🇵🇭 {{ _('Filipino (Philippines)', localize(authentication)) }}</option>
+                            </select><label>{{ _('Target', localize(authentication)) }}</label></div>
+                    </section>
+                    <section><label class="form-label">{{ _('Personalisation Settings', localize(authentication)) }}</label><span class="text-body-secondary d-block mb-3">{{ _('Used to personalize lessons around your interests and preferences.', localize(authentication)) }}</span>
+                        <article class="form-selectgroup form-selectgroup-pills m-0">
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Travel" {% if "Travel" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Travel', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Food & Cooking" {% if "Food & Cooking" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Food & Cooking', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Coffee" {% if "Coffee" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Coffee', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Movies" {% if "Movies" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Movies', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="TV Shows" {% if "TV Shows" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('TV Shows', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Anime" {% if "Anime" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Anime', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Music" {% if "Music" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Music', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Podcasts" {% if "Podcasts" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Podcasts', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Books" {% if "Books" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Books', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Photography" {% if "Photography" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Photography', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Video Games" {% if "Video Games" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Video Games', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Technology" {% if "Technology" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Technology', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Artificial Intelligence" {% if "Artificial Intelligence" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Artificial Intelligence', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Programming" {% if "Programming" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Programming', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Startups" {% if "Startups" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Startups', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Business" {% if "Business" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Business', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Entrepreneurship" {% if "Entrepreneurship" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Entrepreneurship', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Personal Finance" {% if "Personal Finance" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Personal Finance', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Investing" {% if "Investing" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Investing', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Psychology" {% if "Psychology" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Psychology', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="History" {% if "History" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('History', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Science" {% if "Science" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Science', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Space" {% if "Space" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Space', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Politics" {% if "Politics" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Politics', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Languages" {% if "Languages" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Languages', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Different Cultures" {% if "Different Cultures" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Different Cultures', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Current Events" {% if "Current Events" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Current Events', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Fitness" {% if "Fitness" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Fitness', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Running" {% if "Running" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Running', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Yoga" {% if "Yoga" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Yoga', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Mental Health" {% if "Mental Health" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Mental Health', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Football (Soccer)" {% if "Football (Soccer)" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Football (Soccer)', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Basketball" {% if "Basketball" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Basketball', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Tennis" {% if "Tennis" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Tennis', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Hiking" {% if "Hiking" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Hiking', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Fashion" {% if "Fashion" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Fashion', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Shopping" {% if "Shopping" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Shopping', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Home & Interior Design" {% if "Home & Interior Design" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Home & Interior Design', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Cars" {% if "Cars" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Cars', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Pets" {% if "Pets" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Pets', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Gardening" {% if "Gardening" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Gardening', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Art & Design" {% if "Art & Design" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Art & Design', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Writing" {% if "Writing" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Writing', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Productivity" {% if "Productivity" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Productivity', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Self Improvement" {% if "Self Improvement" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Self Improvement', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Relationships" {% if "Relationships" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Relationships', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Parenting" {% if "Parenting" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Parenting', localize(authentication)) }}</span>
+                            </label>
+                            <label class="form-selectgroup-item">
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Sustainability" {% if "Sustainability" in authentication.get('interests', []) %}checked{% endif %}>
+                                <span class="shadow-none form-selectgroup-label">{{ _('Sustainability', localize(authentication)) }}</span>
+                            </label>
+                        </article>
+                        </section>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-body border-top p-4 position-sticky bottom-0">
+        <div class="container mw-28rem p-0">
+            <div class="row g-0 justify-content-center align-items-center">
+                <div class="col"><button class="btn w-100 py-2 shadow-none gap-2" type="submit" form="main-form"><span>{{ _('Confirm', localize(authentication)) }}</span></button></div>
+            </div>
+        </div>
+    </footer>
+    <script src="/static/js/jquery.min.js"></script>
+    <script src="/static/bootstrap/js/bootstrap.min.js"></script>
+    <script src="/static/js/bs-init.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script src="/static/js/theme.js"></script>
+
+</html>
