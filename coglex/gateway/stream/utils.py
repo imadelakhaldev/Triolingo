@@ -26,6 +26,7 @@ GEMINI_KEY   = _config.GEMINI_KEY
 
 # optional conversation configurations
 INIT  = "[ SYSTEM INSTRUCTION: CALL IS CONNECTED, GREET THE PARTICIPANT. ]"
+RESUME = "[ SYSTEM INSTRUCTION: SESSION RESUMING AFTER A BRIEF RECONNECTION DUE TO CONTEXT WINDOW LIMIT. DO NOT RESTART OR GREET AGAIN. CONTINUE THE LESSON EXACTLY WHERE YOU LEFT OFF. ]"
 TOOL  = "[ SYSTEM INSTRUCTION: THE SESSION IS NOW OVER. CALL submit_scores TOOL WITH HONEST CRITICAL SCORES REFLECTING THIS STUDENT'S ACTUAL PERFORMANCE THROUGHOUT THE LESSON. ]"
 EXIT  = "[ SYSTEM INSTRUCTION: CALL IS ENDING, GODDBYE THE PARTICIPANT. ]"
 
@@ -39,8 +40,13 @@ BASE_CONFIG = {
             }
         },
         "thinkingConfig": {
-            "thinkingLevel": "minimal",
+            # for gemini-3.1-flash-live-preview
+            "thinkingLevel": "minimal", # minimal (no thoughts), low, medium, high
             "includeThoughts": True
+
+            # For gemini-2.5-flash-native-audio-preview-12-2025
+            # "thinkingBudget": 0, # -1 (automatic), 0 (no thoughts), 128, 512, 1024, 2048
+            # "includeThoughts": True
         }
     },
     # dynamically injected by the calling route
@@ -174,6 +180,25 @@ async def phase_call(client: Any, system: str, init: str, uid: str, limit: float
 
                         # terminating function, deliberately with no handle
                         return None
+
+                # resumption reminder on reconnection
+                elif GEMINI_HANDLE is not None:
+                    try:
+                        # sending resumption instructions to gemini
+                        await gemini.send(json.dumps({
+                            "realtimeInput": {
+                                "text": RESUME
+                            }
+                        }))
+                    except websockets.exceptions.ConnectionClosed as ex:
+                        try:
+                            # propagate gemini error to client
+                            await client.close(ex.code, ex.reason)
+                        except Exception:
+                            pass
+
+                        # terminating function, deliberately with handle
+                        return GEMINI_HANDLE
 
 
                 # client to gemini loop (event paradigm)
