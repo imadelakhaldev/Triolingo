@@ -17,6 +17,5 @@ service.json
 ssh-key-2026-07-24.key
 ssh-key-2026-07-24.key.pub
 
-
 # dynamic folders (unnessary files)
 coglex/dynamic/
