@@ -16,10 +16,13 @@ import websockets
 # importing firebase storage helper utils
 from coglex.services.storage.utils import _insert
 
+# importing config
+import config as _config
+
 
 # gemini configurations
-GEMINI_MODEL = "gemini-3.1-flash-live-preview"
-GEMINI_KEY   = "AIzaSyA_n6Z3qVC88bHrr1dVKGABJ0xFym1aPHg"
+GEMINI_MODEL = _config.GEMINI_MODEL
+GEMINI_KEY   = _config.GEMINI_KEY
 
 # optional conversation configurations
 INIT  = "[ SYSTEM INSTRUCTION: CALL IS CONNECTED, GREET THE PARTICIPANT. ]"
@@ -113,7 +116,6 @@ async def pure_gemini_connect(model: str, api_key: str, config: dict):
 
 # phase 1: main call session
 async def phase_call(client: Any, system: str, init: str, uid: str, limit: float) -> str | None:
-    print("phase 1")
     # global session handle for the main session
     GEMINI_HANDLE = None
 
@@ -322,7 +324,6 @@ async def phase_call(client: Any, system: str, init: str, uid: str, limit: float
 
 # phase 2: tool session
 async def phase_tool(client: Any, system: str, handle: str, tool: str, uid: str, target: str, level: str, unit: str, lesson: str) -> None:
-    print("phase 2")
     # copying the same base configuration
     config = dict(BASE_CONFIG)
 
@@ -449,7 +450,6 @@ async def phase_tool(client: Any, system: str, handle: str, tool: str, uid: str,
 
 # phase 3: exit session
 async def phase_exit(client: Any, system: str, handle: str, exit: str, uid: str) -> None:
-    print("phase 3")
     # copying the same base configuration
     config = dict(BASE_CONFIG)
 
