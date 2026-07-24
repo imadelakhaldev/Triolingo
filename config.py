@@ -94,7 +94,7 @@ SERVER_SECRET = os.environ.get("SERVER_SECRET")
 SERVER_HOST = "0.0.0.0"
 SERVER_PORT = 5000
 SERVER_DEBUG = True
-SERVER_SESSION_LIFETIME = timedelta(days=8)
+SERVER_SESSION_LIFETIME = timedelta(days=14)
 
 # firebase service account credentials
 FIREBASE_SERVICE = os.environ.get("FIREBASE_SERVICE")
