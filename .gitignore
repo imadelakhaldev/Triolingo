@@ -10,5 +10,8 @@ __pycache__/
 # configuration file (contains sensitive info)
 .env
 
+# firebase service account (contains sensitive info)
+service.json
+
 # dynamic folders (unnessary files)
 coglex/dynamic/
