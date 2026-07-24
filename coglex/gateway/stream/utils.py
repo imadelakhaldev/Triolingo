@@ -116,6 +116,19 @@ async def pure_gemini_connect(model: str, api_key: str, config: dict):
 
 # phase 1: main call session
 async def phase_call(client: Any, system: str, init: str, uid: str, limit: float) -> str | None:
+    """
+    runs the main conversation loop for the duration of the call
+    
+    args:
+        client: websocket client
+        system: system prompt
+        init: initial message
+        uid: user id
+        limit: time limit
+    
+    returns:
+        gemini session handle
+    """
     # global session handle for the main session
     GEMINI_HANDLE = None
 
@@ -324,6 +337,23 @@ async def phase_call(client: Any, system: str, init: str, uid: str, limit: float
 
 # phase 2: tool session
 async def phase_tool(client: Any, system: str, handle: str, tool: str, uid: str, target: str, level: str, unit: str, lesson: str) -> None:
+    """
+    runs the tool submission loop after the main conversation
+    
+    args:
+        client: websocket client
+        system: system prompt
+        handle: gemini session handle
+        tool: tool to call
+        uid: user id
+        target: target collection
+        level: level
+        unit: unit
+        lesson: lesson
+    
+    returns:
+        None
+    """
     # copying the same base configuration
     config = dict(BASE_CONFIG)
 
@@ -450,6 +480,19 @@ async def phase_tool(client: Any, system: str, handle: str, tool: str, uid: str,
 
 # phase 3: exit session
 async def phase_exit(client: Any, system: str, handle: str, exit: str, uid: str) -> None:
+    """
+    runs the exit conversation after the tool submission
+    
+    args:
+        client: websocket client
+        system: system prompt
+        handle: gemini session handle
+        exit: exit message
+        uid: user id
+    
+    returns:
+        None
+    """
     # copying the same base configuration
     config = dict(BASE_CONFIG)
 
@@ -563,6 +606,22 @@ async def phase_exit(client: Any, system: str, handle: str, exit: str, uid: str)
 
 # main relay function
 async def relay(client: Any, system: str, uid: str, target: str, level: str, unit: str, lesson: str, limit: float = None):
+    """
+    runs the entire call session, coordinating the three phases
+    
+    args:
+        client: websocket client
+        system: system prompt
+        uid: user id
+        target: target collection
+        level: level
+        unit: unit
+        lesson: lesson
+        limit: time limit
+    
+    returns:
+        None
+    """
     # caluclate timeout deadline if limit is set
     limit = time.monotonic() + (limit * 60) if limit else None
 

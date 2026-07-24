@@ -31,6 +31,10 @@ _stream = Blueprint("_stream", config.APP_IMPORT)
 @_stream.websocket("/stream/<level>/<unit>/<lesson>/")
 @authenticated()
 async def bidirectional(level: str, unit: str, lesson: str):
+    """
+    the websocket route serves as a proxy for the Gemini live audio
+    service, relaying audio streams between the browser and Gemini
+    """
     # find user document in Customers collection using uid from g.authentication
     authentication = _find("Clients", key=g.authentication["uid"])
 

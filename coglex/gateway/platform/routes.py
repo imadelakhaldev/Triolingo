@@ -1,3 +1,10 @@
+"""
+this module serves as the main web interface for the platform, 
+users can register, login, access their dashboard, 
+learn languages, and manage their profile and transactions
+"""
+
+
 # example firebase client dict
 # {
 #     "_id": "BVz4AYiqHQYhMLu0MiaSGOivMaX2",
@@ -106,6 +113,9 @@ async def init():
 @_platform.route("/registration/<token>", methods=["GET"])
 @_platform.route("/registration/<token>/", methods=["GET"])
 async def registration(token: str = None):
+    """
+    initial user registration route
+    """
     # if user is logged in, redirect to platform
     if request.cookies.get("Authorization"):
         # redirect to main page
@@ -189,6 +199,9 @@ async def registration(token: str = None):
 @_platform.route("/platform/", methods=["GET"])
 @authenticated()
 async def platform():
+    """
+    main platform dashboard route
+    """
     # retrieving user's document from database
     authentication = _find("Clients", g.authentication["uid"])
 
@@ -243,6 +256,9 @@ async def platform():
 @_platform.route("/platform/<level>/", methods=["GET"])
 @authenticated()
 async def curriculum(level: str):
+    """
+    user curriculum route
+    """
     # retrieving user's document from database
     authentication = _find("Clients", g.authentication["uid"])
 
@@ -322,6 +338,9 @@ async def curriculum(level: str):
 @_platform.route("/platform/<level>/<unit>/", methods=["GET"])
 @authenticated()
 async def syllabus(level: str, unit: str):
+    """
+    user syllabus route
+    """
     # retrieving user's document from database
     authentication = _find("Clients", g.authentication["uid"])
 
@@ -408,6 +427,9 @@ async def syllabus(level: str, unit: str):
 @_platform.route("/platform/<level>/<unit>/<lesson>/", methods=["GET"])
 @authenticated()
 async def ongoing(level: str, unit: str, lesson: str):
+    """
+    user's ongoing lesson route
+    """
     # retrieving user's document from database
     authentication = _find("Clients", g.authentication["uid"])
 
@@ -472,6 +494,9 @@ async def ongoing(level: str, unit: str, lesson: str):
 @_platform.route("/account/", methods=["GET", "POST"])
 @authenticated()
 async def account():
+    """
+    user account route
+    """
     # retrieving user's document from database
     authentication = _find("Clients", g.authentication["uid"])
 
@@ -549,6 +574,9 @@ async def account():
 @_platform.route("/settings/", methods=["GET", "POST"])
 @authenticated()
 async def settings():
+    """
+    user settings route
+    """
     # retrieving user's document from database
     authentication = _find("Clients", g.authentication["uid"])
 
@@ -602,6 +630,9 @@ async def settings():
 @_platform.route("/stripe/", methods=["GET"])
 @authenticated()
 async def payment():
+    """
+    stripe payment route
+    """
     # retrieving user's document from database
     authentication = _find("Clients", g.authentication["uid"])
 
@@ -662,6 +693,9 @@ async def payment():
 @_platform.route("/stripe/callback", methods=["POST"])
 @_platform.route("/stripe/callback/", methods=["POST"])
 async def callback():
+    """
+    stripe callback route
+    """
     try:
         # constructing the event
         event = stripe.Webhook.construct_event(

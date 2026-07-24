@@ -110,7 +110,7 @@ GEMINI_URL = (
     "/ws/google.ai.generativelanguage.v1beta"
     f".GenerativeService.BidiGenerateContent?key={GEMINI_KEY}"
 )
-GEMINI_MODEL = "gemini-3.1-flash-live-preview"  # "models/gemini-3.1-flash-live-preview" / "models/gemini-2.5-flash-native-audio-preview-12-2025"
+GEMINI_MODEL = "gemini-3.1-flash-live-preview"  # "gemini-3.1-flash-live-preview" / "gemini-2.5-flash-native-audio-preview-12-2025"
 
 # app restriction settings and values
 AVAILABLE_ORIGINS = [
