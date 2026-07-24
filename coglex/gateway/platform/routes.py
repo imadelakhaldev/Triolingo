@@ -248,6 +248,9 @@ async def platform():
         # continue
         pass
 
+    # order sessions by "_inserted" date descending
+    sessions.sort(key=lambda session: session.get("_inserted"), reverse=False)
+
     # render the html template
     return await render_template("platform.html", authentication=authentication, stages=stages, transactions=transactions, sessions=sessions or [])
 
@@ -329,6 +332,9 @@ async def curriculum(level: str):
     except Exception:
         # continue
         pass
+
+    # order sessions by "_insert" date descending
+    sessions.sort(key=lambda session: session.get("_insert"), reverse=False)
 
     # render the html template
     return await render_template("curriculum.html", authentication=authentication, stage=stage, previous=previous, next=next, units=units, transactions=transactions, sessions=sessions or [])
@@ -418,6 +424,9 @@ async def syllabus(level: str, unit: str):
     except Exception:
         # continue
         pass
+
+    # order sessions by "_insert" date ascending
+    sessions.sort(key=lambda session: session.get("_insert"), reverse=False)
 
     # render the html template
     return await render_template("syllabus.html", authentication=authentication, stage=stage, unit=unit, previous=previous, next=next, classes=classes, transactions=transactions, sessions=sessions or [])
