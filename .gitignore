@@ -13,5 +13,10 @@ __pycache__/
 # firebase service account (contains sensitive info)
 service.json
 
+# ssh key
+ssh-key-2026-07-24.key
+ssh-key-2026-07-24.key.pub
+
+
 # dynamic folders (unnessary files)
 coglex/dynamic/
