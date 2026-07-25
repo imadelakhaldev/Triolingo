@@ -98,6 +98,9 @@ _platform = Blueprint("_platform", config.APP_IMPORT)
 # initial route
 @_platform.route("/", methods=["GET"])
 async def init():
+    """
+    initial route redirecting to platform if user is already authenticated
+    """
     # if user is logged in, redirect to platform
     if request.cookies.get("Authorization"):
         # redirect to main page
@@ -250,7 +253,7 @@ async def platform():
 
     # order sessions by "_insert" date ascending
     if sessions:
-        sessions.sort(key=lambda session: session.get("_insert"), reverse=False)
+        sessions.sort(key=lambda session: session.get("_inserted"), reverse=False)
 
     # render the html template
     return await render_template("platform.html", authentication=authentication, stages=stages, transactions=transactions, sessions=sessions or [])
@@ -336,7 +339,7 @@ async def curriculum(level: str):
 
     # order sessions by "_insert" date ascending
     if sessions:
-        sessions.sort(key=lambda session: session.get("_insert"), reverse=False)
+        sessions.sort(key=lambda session: session.get("_inserted"), reverse=False)
 
     # render the html template
     return await render_template("curriculum.html", authentication=authentication, stage=stage, previous=previous, next=next, units=units, transactions=transactions, sessions=sessions or [])
@@ -429,7 +432,7 @@ async def syllabus(level: str, unit: str):
 
     # order sessions by "_insert" date ascending
     if sessions:
-        sessions.sort(key=lambda session: session.get("_insert"), reverse=False)
+        sessions.sort(key=lambda session: session.get("_inserted"), reverse=False)
 
     # render the html template
     return await render_template("syllabus.html", authentication=authentication, stage=stage, unit=unit, previous=previous, next=next, classes=classes, transactions=transactions, sessions=sessions or [])
