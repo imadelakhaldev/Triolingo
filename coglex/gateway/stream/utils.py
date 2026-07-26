@@ -1,4 +1,7 @@
-#!/usr/bin/env python3
+"""
+streaming utilities used for Gemini realtime websocket proxy
+"""
+
 
 # standard imports
 import asyncio
@@ -59,8 +62,8 @@ BASE_CONFIG = {
         "activityHandling": "START_OF_ACTIVITY_INTERRUPTS"
     },
     "contextWindowCompression": {
-        "triggerTokens": 3072,
-        "slidingWindow": {"targetTokens": 1536}
+        "triggerTokens": 6144,
+        "slidingWindow": {"targetTokens": 3072}
     },
     "tools": [{
         "functionDeclarations": [{
@@ -535,6 +538,13 @@ async def phase_exit(client: Any, system: str, handle: str, exit: str, uid: str)
                 await gemini.send(json.dumps({
                     "realtimeInput": {
                         "audioStreamEnd": True
+                    }
+                }))
+
+                # send interrupted to client to make it clear buffer and be ready for after-tool final goodbye audio
+                await client.send(json.dumps({
+                    "serverContent": {
+                        "interrupted": True
                     }
                 }))
 
