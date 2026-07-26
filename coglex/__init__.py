@@ -16,7 +16,7 @@ from functools import wraps
 
 # pip install quart
 # async-native micro server routing, services, templating, and http serving toolkit
-from quart import Quart, request, websocket, g, abort, has_request_context, session
+from quart import Quart, request, websocket, g, abort, has_request_context, redirect, url_for
 
 # pip install firebase-admin
 # firebase admin sdk for server-side authentication and database management
@@ -176,12 +176,12 @@ def authenticated(lifetime: timedelta = config.SERVER_SESSION_LIFETIME):
 
 # custom 401 unauthorized handler to clear the authentication cookie when raised
 @application.errorhandler(401)
-def unauthorized(err: Exception):
+def unauthorized(_: Exception):
     """
     error handler for 401 Unauthorized errors, clears authentication cookie and returns 401 Unauthorized response
     """
-    # copy the error response so the original exception is not modified
-    response = err.get_response()
+    # redirect to home / platform init route
+    response = redirect(url_for("_platform.init"))
 
     # delete the authentication cookie
     response.delete_cookie("Authorization")
