@@ -186,8 +186,8 @@ async def registration(token: str = None):
             "Authorization",
             cookie,
             max_age=config.SERVER_SESSION_LIFETIME.total_seconds(),
-            httponly=False,  # prevents JS theft
-            secure=False,    # HTTPS only in production
+            httponly=True,  # prevents JS theft
+            secure=True,    # HTTPS only in production
             samesite="Lax"  # protects against CSRF
         )
 
