@@ -1,0 +1,20 @@
+{
+    "short_name": "Triolingo",
+    "name": "Triolingo",
+    "icons": [
+        {
+            "src": "/static/img/favicon.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/static/img/app-icon-platform.png",
+            "type": "image/png",
+            "sizes": "1800x1800"
+        }
+    ],
+    "start_url": "/",
+    "background_color": "#0081c5",
+    "theme_color": "#0081c5",
+    "display": "standalone"
+}
