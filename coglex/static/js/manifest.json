@@ -16,5 +16,15 @@
     "start_url": "/",
     "background_color": "#0081c5",
     "theme_color": "#0081c5",
-    "display": "standalone"
+    "display": "standalone",
+    "id": "Triolingo",
+    "description": "Practice languages realtime, speak, learn, and repeat with live voice tutors, start actually speaking a language in 10 days.",
+    "dir": "auto",
+    "orientation": "any",
+    "lang": "en",
+    "categories": [
+        "education",
+        "games",
+        "productivity"
+    ]
 }
