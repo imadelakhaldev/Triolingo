@@ -83,6 +83,7 @@ BABEL_LOCALES = [
 ]
 
 # server configurations and session settings
+# start using hypercorn coglex:application --bind 0.0.0.0:5000
 BASE_URL = "http://127.0.0.1:5000"
 
 # file uploads and storage settings
