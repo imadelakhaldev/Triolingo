@@ -33,6 +33,7 @@
   const statusSpan     = document.getElementById("status-span");
   const timerSpan      = document.getElementById("timer-span");
   const muteBtn        = document.getElementById("mute-btn");
+  const avatarSpan     = document.getElementById("avatar-span");
   const failureSection = document.getElementById("failure-section");
   const successSection = document.getElementById("success-section");
   const experienceSpan = document.getElementById("experience-span");
@@ -57,6 +58,12 @@
   let audioProcessor     = null;
   let activeSources      = [];
   let nextPlayTime       = 0;
+
+  // Avatar pulse
+  let analyser    = null;  // reads actual rendered audio from the output graph
+  let pulseRafId  = null;
+  let smoothedRms = 0;   // exponentially smoothed display value (0–1)
+  let targetRms   = 0;   // instant signal fed from each incoming PCM chunk
 
   const CHUNK_MS           = 40;
   const INPUT_SAMPLE_RATE  = 16000;
@@ -170,11 +177,81 @@
 
   // ─── Audio Capture ────────────────────────────────────────────────────────
 
+  // ─── Avatar Pulse ─────────────────────────────────────────────────────────
+
+  function startPulse() {
+    if (pulseRafId || !avatarSpan) return;
+
+    // Pre-allocate the analyser buffer once for this loop's lifetime
+    const analyserBuf = analyser ? new Uint8Array(analyser.fftSize) : null;
+
+    function tick() {
+      pulseRafId = requestAnimationFrame(tick);
+
+      // ─ Signal 1: AnalyserNode — reflects audio that is ACTUALLY rendering ──
+      let analyserRms = 0;
+      if (analyser && analyserBuf) {
+        analyser.getByteTimeDomainData(analyserBuf);
+        let sum = 0;
+        for (let i = 0; i < analyserBuf.length; i++) {
+          const v = (analyserBuf[i] - 128) / 128;
+          sum += v * v;
+        }
+        analyserRms = Math.sqrt(sum / analyserBuf.length);
+      }
+
+      // ─ Signal 2: targetRms — instant reaction from incoming PCM chunks ────
+      // Decay between chunk arrivals so it doesn't ghost
+      targetRms *= 0.82;
+
+      // Merge: take whichever source is louder each frame
+      const effectiveRms = Math.max(analyserRms, targetRms);
+
+      // Smooth toward effective value
+      smoothedRms += 0.55 * (effectiveRms - smoothedRms);
+
+      // Self-terminate when silent and nothing is queued
+      if (smoothedRms < 0.001 && effectiveRms < 0.001 && activeSources.length === 0) {
+        stopPulse();
+        return;
+      }
+
+      // Map RMS → scale (1.0 – 1.20)
+      const scale = 1 + smoothedRms * 0.20;
+
+      avatarSpan.style.transform = `scale(${scale.toFixed(4)})`;
+    }
+
+    tick();
+  }
+
+  function stopPulse() {
+    if (pulseRafId) {
+      cancelAnimationFrame(pulseRafId);
+      pulseRafId = null;
+    }
+    smoothedRms = 0;
+    targetRms   = 0;
+    if (avatarSpan) {
+      avatarSpan.style.transform = "";
+    }
+  }
+
+  // ─── Audio Capture ────────────────────────────────────────────────────────
+
   async function setupAudio() {
     if (!outputAudioContext) {
       outputAudioContext = new (window.AudioContext || window.webkitAudioContext)(
         { sampleRate: OUTPUT_SAMPLE_RATE }
       );
+
+      // AnalyserNode sits between sources and the speaker.
+      // It reads what the audio engine is ACTUALLY rendering, so the pulse
+      // stays alive for the full buffer duration even after chunks stop arriving.
+      analyser = outputAudioContext.createAnalyser();
+      analyser.fftSize              = 512;  // larger window = smoother amplitude
+      analyser.smoothingTimeConstant = 0;   // we do our own smoothing in JS
+      analyser.connect(outputAudioContext.destination);
     }
     if (outputAudioContext.state === "suspended") await outputAudioContext.resume();
 
@@ -275,9 +352,18 @@
     const buffer = outputAudioContext.createBuffer(1, float32.length, OUTPUT_SAMPLE_RATE);
     buffer.getChannelData(0).set(float32);
 
+    // ── Drive avatar pulse from raw PCM amplitude (before scheduling) ───────
+    // Compute RMS of this chunk directly — no AnalyserNode timing issues.
+    let sumSq = 0;
+    for (let i = 0; i < float32.length; i++) sumSq += float32[i] * float32[i];
+    const chunkRms = Math.sqrt(sumSq / float32.length);
+    if (chunkRms > targetRms) targetRms = chunkRms; // fast-attack: take loudest
+    startPulse(); // idempotent — noop if loop already running
+
     const source = outputAudioContext.createBufferSource();
     source.buffer = buffer;
-    source.connect(outputAudioContext.destination);
+    // Route through the analyser → destination so amplitude is always measurable
+    source.connect(analyser);
 
     const now = outputAudioContext.currentTime;
     if (nextPlayTime < now) nextPlayTime = now;
@@ -295,6 +381,7 @@
     activeSources.forEach((s) => { try { s.stop(); } catch (_) {} });
     activeSources = [];
     if (outputAudioContext) nextPlayTime = outputAudioContext.currentTime;
+    stopPulse();
   }
 
   // ─── WebSocket ────────────────────────────────────────────────────────────
