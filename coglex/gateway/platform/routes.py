@@ -66,9 +66,6 @@ learn languages, and manage their profile and transactions
 # }
 
 
-# standard imports
-import time
-
 # pip install requests
 import requests
 
