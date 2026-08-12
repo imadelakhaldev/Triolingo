@@ -21,5 +21,5 @@ ssh-key-2026-07-24.key.pub
 coglex/dynamic/
 
 # pocketbase database files
-coglex/services/storage/pocketbase/pb_data/
-coglex/services/storage/pocketbase/pb_migrations/
+# coglex/services/storage/pocketbase/pb_data/
+# coglex/services/storage/pocketbase/pb_migrations/
