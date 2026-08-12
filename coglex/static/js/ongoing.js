@@ -2,6 +2,8 @@
  * ongoing.js — Triolingo Realtime Voice Call Handler
  * Connects to the Gemini Live Audio proxy via WebSocket and manages
  * microphone capture, audio playback, UI state, and call lifecycle.
+
+TODO: add speech/transcript visualisation for incoming AI speech
  */
 
 (function () {
