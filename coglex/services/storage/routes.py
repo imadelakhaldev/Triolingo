@@ -5,7 +5,7 @@ in collections, with support for query parameters and document keys
 """
 
 
-# firebase storage dict example:
+# pocketbase storage dict example:
 # {
 #     "_id": "BVz4AYiqHQYhMLu0MiaSGOivMaX2",
 #     **fields
@@ -31,25 +31,6 @@ import config
 _storage = Blueprint("_storage", config.APP_IMPORT)
 
 
-def _parse(path: str):
-    """
-    convert colon-delimited path into a firestore collection path list
-
-    examples:
-      "Levels" -> ["Levels"]
-      "Levels:tjTzwKkOYvANpxSwMAkR:Units" -> ["Levels", "tjTzwKkOYvANpxSwMAkR", "Units"]
-    """
-    # spliting segments on colon
-    segments = [segment for segment in path.split(":") if segment]
-
-    # validating path payload
-    if not segments or len(segments) % 2 == 0:
-        abort(400)
-
-    # returning parsed path segments
-    return segments
-
-
 @_storage.route("/storage/<collection>/<key>", methods=["GET"])
 @_storage.route("/storage/<collection>/<key>/", methods=["GET"])
 @protected()
@@ -63,7 +44,7 @@ async def find_one(collection: str, key: str):
     """
     try:
         # find document matching key
-        req = _find(_parse(collection), key)
+        req = _find(collection, filters=f"id='{key}'")
     except Exception as ex:
         # rethrow exception
         return abort(500, description=str(ex))
@@ -87,11 +68,11 @@ async def find_many(collection: str):
         collection (str): slash-delimited nested collection path
     """
     # safely parse filters from request body
-    filters = (await request.get_json() or {}).get("filters", [])
+    filters = (await request.get_json() or {}).get("filters")
 
     try:
         # find documents matching query
-        req = _find(_parse(collection), filters=filters)
+        req = _find(collection, filters=filters)
     except Exception as ex:
         # rethrow exception
         return abort(500, description=str(ex))
@@ -123,8 +104,9 @@ async def insert_many(collection: str):
 
     try:
         # insert documents
-        req = _insert(_parse(collection), documents)
+        req = _insert(collection, documents)
     except Exception as ex:
+        # rethrow exception
         return abort(500, description=str(ex))
 
     # if record inserted, return success
@@ -151,7 +133,7 @@ async def patch_one(collection: str, key: str):
 
     try:
         # patch document
-        req = _patch(_parse(collection), document, key)
+        req = _patch(collection, index=key, document=document)
     except Exception as ex:
         # rethrow exception
         return abort(500, description=str(ex))
@@ -177,7 +159,7 @@ async def delete_one(collection: str, key: str):
     """
     try:
         # delete document
-        req = _delete(_parse(collection), key)
+        req = _delete(collection, index=key)
     except Exception as ex:
         # rethrow exception
         return abort(500, description=str(ex))

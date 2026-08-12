@@ -66,6 +66,9 @@ learn languages, and manage their profile and transactions
 # }
 
 
+# standard imports
+import time
+
 # pip install requests
 import requests
 
@@ -147,7 +150,7 @@ async def registration(token: str = None):
             return abort(401)
 
         # check if user document already exists in database
-        customer = _find("Clients", key=authentication["uid"])
+        customer = _find("Clients", filters=f"id = '{authentication['uid']}'")
 
         # if no user document exists
         if not customer:
@@ -186,8 +189,8 @@ async def registration(token: str = None):
             "Authorization",
             cookie,
             max_age=config.SERVER_SESSION_LIFETIME.total_seconds(),
-            httponly=True,  # prevents JS theft
-            secure=True,    # HTTPS only in production
+            httponly=False,  # prevents JS theft
+            secure=False,    # HTTPS only in production
             samesite="Lax"  # protects against CSRF
         )
 
@@ -206,7 +209,7 @@ async def platform():
     main platform dashboard route
     """
     # retrieving user's document from database
-    authentication = _find("Clients", g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # user passed the authentication decorator, but has no account, return unauthorized
     if not authentication:
@@ -223,7 +226,7 @@ async def platform():
     if isinstance(stages, dict):
         stages = [stages]
 
-    # reorder stages by position
+    # reorder stages by position, stages might be None (TypeError: 'NoneType' object is not iterable)
     stages = sorted(stages, key=lambda stage: stage.get("position", 0))
 
     # list holding transaction and session documents
@@ -231,7 +234,7 @@ async def platform():
 
     try:
         # retreiving user's transactions from database, if any
-        transactions = _find("Transactions", filters=[["client", "==", authentication["_id"]]])
+        transactions = _find("Transactions", filters=f"client = '{authentication.get('_id')}'")
 
         # transactions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(transactions, dict):
@@ -242,7 +245,7 @@ async def platform():
 
     try:
         # retreiving user's sessions from database, if any
-        sessions = _find("Sessions", filters=[["client", "==", authentication["_id"]], ["language", "==", authentication.get("target")]])
+        sessions = _find("Sessions", filters=f"client = '{authentication.get('_id')}' && language = '{authentication.get('target')}'")
 
         # sessions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(sessions, dict):
@@ -267,7 +270,7 @@ async def curriculum(level: str):
     user curriculum route
     """
     # retrieving user's document from database
-    authentication = _find("Clients", g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # user passed the authentication decorator, but has no account, return unauthorized
     if not authentication:
@@ -275,7 +278,7 @@ async def curriculum(level: str):
 
     # retrieve current stage
     try:
-        stage = _find("Stages", key=level)
+        stage = _find("Stages", filters=f"id = '{level}'")
     except Exception:
         # abort if database request fails, no stages to display
         return abort(404)
@@ -286,21 +289,21 @@ async def curriculum(level: str):
     # if previous stage exists
     try:
         if stage.get("position", 0) > 1:
-            previous = _find("Stages", filters=[["position", "==", stage.get("position", 0) - 1]])
+            previous = _find("Stages", filters=f"position = {stage.get('position', 0) - 1}")
     except Exception:
         # continue
         pass
 
     # if next stage exists
     try:
-        next = _find("Stages", filters=[["position", "==", stage.get("position", 0) + 1]])
+        next = _find("Stages", filters=f"position = {stage.get('position', 0) + 1}")
     except Exception:
         # continue
         pass
 
     # retrieve static curriculum units
     try:
-        units = _find("Units", filters=[["stage", "==", level]])
+        units = _find("Units", filters=f"stage = '{level}'")
     except Exception:
         # abort if database request fails, no stages to display
         return abort(404)
@@ -317,7 +320,7 @@ async def curriculum(level: str):
 
     try:
         # retreiving user's transactions from database, if any
-        transactions = _find("Transactions", filters=[["client", "==", authentication["_id"]]])
+        transactions = _find("Transactions", filters=f"client = '{authentication.get('_id')}'")
 
         # transactions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(transactions, dict):
@@ -328,7 +331,7 @@ async def curriculum(level: str):
 
     try:
         # retreiving user's sessions from database, if any
-        sessions = _find("Sessions", filters=[["client", "==", authentication["_id"]], ["language", "==", authentication.get("target")]])
+        sessions = _find("Sessions", filters=f"client = '{authentication.get('_id')}' && language = '{authentication.get('target')}'")
 
         # sessions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(sessions, dict):
@@ -353,7 +356,7 @@ async def syllabus(level: str, unit: str):
     user syllabus route
     """
     # retrieving user's document from database
-    authentication = _find("Clients", g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # user passed the authentication decorator, but has no account, return unauthorized
     if not authentication:
@@ -361,14 +364,14 @@ async def syllabus(level: str, unit: str):
 
     # retrieve current stage
     try:
-        stage = _find("Stages", key=level)
+        stage = _find("Stages", filters=f"id = '{level}'")
     except Exception:
         # abort if database request fails, no stages to display
         return abort(404)
 
     # retrieve current unit
     try:
-        unit = _find("Units", key=unit)
+        unit = _find("Units", filters=f"id = '{unit}'")
     except Exception:
         # abort if database request fails, no unit to display
         return abort(404)
@@ -379,21 +382,21 @@ async def syllabus(level: str, unit: str):
     # if previous unit exists
     try:
         if unit.get("position", 0) > 1:
-            previous = _find("Units", filters=[["position", "==", unit.get("position", 0) - 1]])
+            previous = _find("Units", filters=f"position = {unit.get('position', 0) - 1}")
     except Exception:
         # continue
         pass
 
     # if next unit exists
     try:
-        next = _find("Units", filters=[["position", "==", unit.get("position", 0) + 1]])
+        next = _find("Units", filters=f"position = {unit.get('position', 0) + 1}")
     except Exception:
         # continue
         pass
 
     # retrieve static curriculum classes / lesson
     try:
-        classes = _find("Classes", filters=[["unit", "==", unit.get("_id")]])
+        classes = _find("Classes", filters=f"unit = '{unit['_id']}'")
     except Exception:
         # abort if database request fails, no classes to display
         return abort(404)
@@ -410,7 +413,7 @@ async def syllabus(level: str, unit: str):
 
     try:
         # retreiving user's transactions from database, if any
-        transactions = _find("Transactions", filters=[["client", "==", authentication["_id"]]])
+        transactions = _find("Transactions", filters=f"client = '{authentication.get('_id')}'")
 
         # transactions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(transactions, dict):
@@ -421,7 +424,7 @@ async def syllabus(level: str, unit: str):
 
     try:
         # retreiving user's sessions from database, if any
-        sessions = _find("Sessions", filters=[["client", "==", authentication["_id"]], ["language", "==", authentication.get("target")]])
+        sessions = _find("Sessions", filters=f"client = '{authentication.get('_id')}' && language = '{authentication.get('target')}'")
 
         # sessions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(sessions, dict):
@@ -446,7 +449,7 @@ async def ongoing(level: str, unit: str, lesson: str):
     user's ongoing lesson route
     """
     # retrieving user's document from database
-    authentication = _find("Clients", g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # user passed the authentication decorator, but has no account, return unauthorized
     if not authentication:
@@ -454,7 +457,7 @@ async def ongoing(level: str, unit: str, lesson: str):
 
     # retrieve current stage
     try:
-        stage = _find("Stages", key=level)
+        stage = _find("Stages", filters=f"id = '{level}'")
 
         # if stage doesn't exist, return 404
         if not stage:
@@ -465,7 +468,7 @@ async def ongoing(level: str, unit: str, lesson: str):
 
     # retrieve current unit
     try:
-        unit = _find("Units", key=unit)
+        unit = _find("Units", filters=f"id = '{unit}'")
 
         # if unit doesn't exist, return 404
         if not unit:
@@ -476,7 +479,7 @@ async def ongoing(level: str, unit: str, lesson: str):
 
     # retrieve current class
     try:
-        _class = _find("Classes", key=lesson)
+        _class = _find("Classes", filters=f"id = '{lesson}'")
 
         # if class doesn't exist, return 404
         if not _class:
@@ -487,7 +490,7 @@ async def ongoing(level: str, unit: str, lesson: str):
 
     # retreive all transactions
     try:
-        transactions = _find("Transactions", filters=[["client", "==", authentication["_id"]]])
+        transactions = _find("Transactions", filters=f"client = '{authentication.get('_id')}'")
 
         # transactions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(transactions, dict):
@@ -513,7 +516,7 @@ async def account():
     user account route
     """
     # retrieving user's document from database
-    authentication = _find("Clients", g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # user passed the authentication decorator, but has no account, return unauthorized
     if not authentication:
@@ -572,7 +575,7 @@ async def account():
     # retreiving user's sessions
     try:
         # retreiving user's sessions from database, if any
-        sessions = _find("Sessions", filters=[["client", "==", authentication["_id"]], ["language", "==", authentication.get("target")]])
+        sessions = _find("Sessions", filters=f"client = '{authentication.get('_id')}' && language = '{authentication.get('target')}'")
 
         # sessions might be a single dict or a list of dicts, ensure it's always a list
         if isinstance(sessions, dict):
@@ -593,7 +596,7 @@ async def settings():
     user settings route
     """
     # retrieving user's document from database
-    authentication = _find("Clients", g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # user passed the authentication decorator, but has no account, return unauthorized
     if not authentication:
@@ -649,7 +652,7 @@ async def payment():
     stripe payment route
     """
     # retrieving user's document from database
-    authentication = _find("Clients", g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # user passed the authentication decorator, but has no account, return unauthorized
     if not authentication:

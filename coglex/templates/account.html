@@ -45,7 +45,7 @@
     <main class="flex-fill p-4">
         <div class="container d-flex flex-column h-100 mw-28rem p-0">
             <div class="d-flex flex-column gap-4 flex-grow-1">
-                <section class="text-center"><span class="avatar avatar-lg rounded-circle mb-3" style="background: url('{{ authentication.picture }}') center / cover no-repeat;--tblr-avatar-size: 6rem;"></span><span class="text-body-secondary d-block mb-1">{{ authentication._inserted.strftime("%d/%m/%Y") }}</span>
+                <section class="text-center"><span class="avatar avatar-lg rounded-circle mb-3" style="background: url('{{ authentication.picture }}') center / cover no-repeat;--tblr-avatar-size: 6rem;"></span><span class="text-body-secondary d-block mb-1">{{ authentication._inserted[:10].replace('-', '/') }}</span>
                     <h3 class="m-0">{{ authentication.name }}</h3>
                 </section>
                 <section>

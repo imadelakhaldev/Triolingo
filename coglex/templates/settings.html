@@ -141,195 +141,195 @@
                     <section><label class="form-label">{{ _('Personalisation Settings', localize(authentication)) }}</label><span class="text-body-secondary d-block mb-3">{{ _('Used to personalize lessons around your interests and preferences.', localize(authentication)) }}</span>
                         <article class="form-selectgroup form-selectgroup-pills m-0">
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Travel" {% if "Travel" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Travel" {% if "Travel" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Travel', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Food & Cooking" {% if "Food & Cooking" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Food & Cooking" {% if "Food & Cooking" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Food & Cooking', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Coffee" {% if "Coffee" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Coffee" {% if "Coffee" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Coffee', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Movies" {% if "Movies" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Movies" {% if "Movies" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Movies', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="TV Shows" {% if "TV Shows" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="TV Shows" {% if "TV Shows" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('TV Shows', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Anime" {% if "Anime" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Anime" {% if "Anime" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Anime', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Music" {% if "Music" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Music" {% if "Music" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Music', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Podcasts" {% if "Podcasts" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Podcasts" {% if "Podcasts" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Podcasts', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Books" {% if "Books" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Books" {% if "Books" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Books', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Photography" {% if "Photography" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Photography" {% if "Photography" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Photography', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Video Games" {% if "Video Games" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Video Games" {% if "Video Games" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Video Games', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Technology" {% if "Technology" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Technology" {% if "Technology" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Technology', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Artificial Intelligence" {% if "Artificial Intelligence" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Artificial Intelligence" {% if "Artificial Intelligence" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Artificial Intelligence', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Programming" {% if "Programming" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Programming" {% if "Programming" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Programming', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Startups" {% if "Startups" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Startups" {% if "Startups" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Startups', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Business" {% if "Business" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Business" {% if "Business" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Business', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Entrepreneurship" {% if "Entrepreneurship" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Entrepreneurship" {% if "Entrepreneurship" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Entrepreneurship', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Personal Finance" {% if "Personal Finance" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Personal Finance" {% if "Personal Finance" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Personal Finance', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Investing" {% if "Investing" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Investing" {% if "Investing" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Investing', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Psychology" {% if "Psychology" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Psychology" {% if "Psychology" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Psychology', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="History" {% if "History" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="History" {% if "History" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('History', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Science" {% if "Science" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Science" {% if "Science" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Science', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Space" {% if "Space" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Space" {% if "Space" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Space', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Politics" {% if "Politics" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Politics" {% if "Politics" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Politics', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Languages" {% if "Languages" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Languages" {% if "Languages" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Languages', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Different Cultures" {% if "Different Cultures" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Different Cultures" {% if "Different Cultures" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Different Cultures', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Current Events" {% if "Current Events" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Current Events" {% if "Current Events" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Current Events', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Fitness" {% if "Fitness" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Fitness" {% if "Fitness" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Fitness', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Running" {% if "Running" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Running" {% if "Running" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Running', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Yoga" {% if "Yoga" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Yoga" {% if "Yoga" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Yoga', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Mental Health" {% if "Mental Health" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Mental Health" {% if "Mental Health" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Mental Health', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Football (Soccer)" {% if "Football (Soccer)" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Football (Soccer)" {% if "Football (Soccer)" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Football (Soccer)', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Basketball" {% if "Basketball" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Basketball" {% if "Basketball" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Basketball', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Tennis" {% if "Tennis" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Tennis" {% if "Tennis" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Tennis', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Hiking" {% if "Hiking" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Hiking" {% if "Hiking" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Hiking', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Fashion" {% if "Fashion" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Fashion" {% if "Fashion" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Fashion', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Shopping" {% if "Shopping" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Shopping" {% if "Shopping" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Shopping', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Home & Interior Design" {% if "Home & Interior Design" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Home & Interior Design" {% if "Home & Interior Design" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Home & Interior Design', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Cars" {% if "Cars" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Cars" {% if "Cars" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Cars', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Pets" {% if "Pets" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Pets" {% if "Pets" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Pets', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Gardening" {% if "Gardening" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Gardening" {% if "Gardening" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Gardening', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Art & Design" {% if "Art & Design" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Art & Design" {% if "Art & Design" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Art & Design', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Writing" {% if "Writing" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Writing" {% if "Writing" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Writing', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Productivity" {% if "Productivity" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Productivity" {% if "Productivity" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Productivity', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Self Improvement" {% if "Self Improvement" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Self Improvement" {% if "Self Improvement" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Self Improvement', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Relationships" {% if "Relationships" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Relationships" {% if "Relationships" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Relationships', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Parenting" {% if "Parenting" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Parenting" {% if "Parenting" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Parenting', localize(authentication)) }}</span>
                             </label>
                             <label class="form-selectgroup-item">
-                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Sustainability" {% if "Sustainability" in authentication.get('interests', []) %}checked{% endif %}>
+                                <input type="checkbox" class="form-selectgroup-input" name="interests" value="Sustainability" {% if "Sustainability" in (authentication.get('interests') or []) %}checked{% endif %}>
                                 <span class="shadow-none form-selectgroup-label">{{ _('Sustainability', localize(authentication)) }}</span>
                             </label>
                         </article>

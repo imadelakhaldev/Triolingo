@@ -36,28 +36,28 @@ async def bidirectional(level: str, unit: str, lesson: str):
     service, relaying audio streams between the browser and Gemini
     """
     # find user document in Customers collection using uid from g.authentication
-    authentication = _find("Clients", key=g.authentication["uid"])
+    authentication = _find("Clients", filters=f"id = '{g.authentication['uid']}'")
 
     # if not found, user has a valid token but no document profile
     if not authentication:
         abort(404)
 
     # we must retreive level's data from firebase database
-    level = _find("Stages", key=level)
+    level = _find("Stages", filters=f"id = '{level}'")
 
     # validate level retreival
     if not level:
         abort(404)
 
     # we must retreive unit's data from firebase database
-    unit = _find("Units", key=unit)
+    unit = _find("Units", filters=f"id = '{unit}'")
 
     # validate unit retreival
     if not unit:
         abort(404)
 
     # we must retreive lesson's data from firebase database
-    lesson = _find("Classes", key=lesson)
+    lesson = _find("Classes", filters=f"id = '{lesson}'")
 
     # validate lesson retreival
     if not lesson:
@@ -66,7 +66,7 @@ async def bidirectional(level: str, unit: str, lesson: str):
     # then we verify is the user has enough balance for the lesson to allow starting the relay
     try:
         # retreiving user's transactions from database, if any
-        transactions = _find("Transactions", filters=[["client", "==", authentication["_id"]]])
+        transactions = _find("Transactions", filters=f"client = '{authentication['_id']}'")
 
         # if no transactions, convert it to empty list
         if not transactions:
@@ -105,7 +105,7 @@ async def bidirectional(level: str, unit: str, lesson: str):
         LEVEL_LABEL=level.get("label"),
         LEVEL_CAPTION=level.get("caption"),
         LEVEL_BRIEF=level.get("brief"),
-        LEVEL_BEHAVIORAL=level.get("behavioural"),
+        LEVEL_BEHAVIORAL=level.get("behavioral"),
         LEVEL_TECHNIQUE=level.get("technique"),
         LEVEL_L1_USAGE=level.get("l1_usage"),
         LEVEL_L1_RULE=level.get("l1_rule"),

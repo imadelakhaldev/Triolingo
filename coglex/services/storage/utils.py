@@ -1,140 +1,155 @@
 """
-firestore interpretation utilities for crud operations
-this module provides utility functions for creating, reading, updating and deleting
-records in firestore collections, it includes functions for finding records,
-inserting new records, patching existing records, and deleting records
+generic utility module providing common helper functions used across the application
+contains functions for colored console output, string formatting, concurrent execution, and pocketbase storage database
 """
 
 
-# standard imports
-from typing import Sequence, Union
-from datetime import datetime, timezone
+# type hints
+from typing import Any, Dict
 
-# importing firebase admin sdk firestore database
-from firebase_admin import firestore
+# pocketbase storage database
+# pip install pocketbase
+from pocketbase import PocketBase
+
+# constant config imports
+import config
 
 
-# custom data typing for collection path referencing
-CollectionPath = Union[str, Sequence[str]]
-
-
-def _resolve(collection: CollectionPath):
+def _auth(username: str = config.POCKETBASE_USERNAME, password: str = config.POCKETBASE_PASSWORD) -> Any:
     """
-    resolve a firestore collection reference from a collection path
-
-    the helper accepts either a top-level collection name or a nested path:
-      - "Levels"
-      - ["Levels", level_id, "Units"]
-      - ["Levels", level_id, "Units", unit_id, "Lessons"]
-
-    the path must end on a collection name (odd number of path segments)
+    authenticate with the storage api using username and password credentials.
     """
-    # firebase referencing client
-    reference = firestore.client()
+    # initialize client with base url
+    c = PocketBase(config.POCKETBASE_HOST)
 
-    # if path is a direct collection
-    if isinstance(collection, str):
-        # return a simple collection reference
-        return reference.collection(collection)
-
-    # validating passed path length
-    if not collection or len(collection) % 2 == 0:
-        raise ValueError()
-
-    # constructing full collection reference
-    for index, segment in enumerate(collection):
-        if index % 2 == 0:
-            reference = reference.collection(segment)
-        else:
-            reference = reference.document(segment)
-
-    # return ready reference
-    return reference
+    # generate and return authentication token
+    return c.admins.auth_with_password(username, password).token
 
 
-# utility helper for finding documents in a collection with optional filters and key
-def _find(collection: CollectionPath, key: str = None, filters: list[list] = None):
-    # reference to the specified collection in firestore database
-    reference = _resolve(collection)
+def _find(collection: str, filters: str = None, token: str = None, size: int = 256, fields: str = None) -> list[Dict] | Dict | None:
+    """
+    find documents in a collection that match optional filter criteria, handling thousands of records efficiently.
+    pass `fields` as a comma-separated string (e.g. "id,name") to only fetch specific columns and reduce payload.
+    """
+    # fetch a fresh token if none is provided
+    # if token is None:
+    #     token = _auth()
 
-    # if key is provided
-    if key:
-        # find the document with the specified key in the collection reference
-        document = reference.document(key).get()
+    # initialize client with base url
+    c = PocketBase(config.POCKETBASE_HOST)
 
-        # if document doesn't exist, return None, otherwise return the document data with its id
-        return {"_id": document.id, **document.to_dict()} if document.exists else None
+    # set authentication token
+    if token:
+        c.auth_store.save(token)
 
-    # apply filters to the query if provided
-    # example filters: [["name", "==", "John"]], [["age", ">=", 18]]
-    for _filter in filters or []:
-        # each filter is expected to be a list of three elements: [field, operator, value]
-        reference = reference.where(_filter[0], _filter[1], _filter[2])
+    # construct query parameters, automatically filtering None values
+    params = {k: v for k, v in {"filter": filters, "fields": fields}.items() if v is not None}
 
-    # execute the query and return the list of documents that match the filters, each document includes its id and data
-    documents = [
-        {"_id": document.id, **document.to_dict()}
-        for document in reference.stream()
-    ]
+    # paginate through results starting from page 1
+    index = 1
 
-    # if no documents found, return None
-    if not documents:
+    # list for storing records
+    records = []
+
+    while True:
+        # get the list of documents
+        response = c.collection(collection).get_list(page=index, per_page=size, query_params=params)
+
+        # extend the list of records
+        for item in response.items:
+            # convert record to dictionary
+            record = dict(vars(item))
+
+            # replace key "id" to be "_id"
+            if "id" in record:
+                record["_id"] = record.pop("id")
+
+            # add record to list
+            records.append(record)
+
+        # break if no more documents are available
+        if index >= response.total_pages or len(response.items) == 0:
+            break
+
+        # increment the index
+        index += 1
+
+    # return empty if no records were found
+    if len(records) == 0:
         return None
 
-    # otherwise return the list of documents (or single document if only one found)
-    return documents[0] if len(documents) == 1 else documents
+    # return single record if only one is found
+    if len(records) == 1:
+        return records[0]
+
+    # return list of records
+    return records
 
 
-def _insert(collection: CollectionPath, documents: list[dict]):
-    # list to hold reference ids of inserted documents
-    references = []
+def _insert(collection: str, documents: list[dict], token: str = None) -> list[dict]:
+    """
+    insert multiple documents into a collection in the storage database.
+    """
+    # fetch a fresh token if none is provided
+    # if token is None:
+    #     token = _auth()
 
-    # for each document to be inserted
+    # initialize client with base url
+    c = PocketBase(config.POCKETBASE_HOST)
+
+    # set authentication token
+    if token:
+        c.auth_store.save(token)
+
+    # initialize list for storing indexes
+    indexes = []
+
+    # create documents and return as dict
     for document in documents:
-        # add an "_inserted" timestamp field
-        document["_inserted"] = datetime.now(timezone.utc)
+        # replace key "_id" to be "id"
+        if "_id" in document:
+            document["id"] = document.pop("_id")
 
-        # create a new document reference with an auto-generated id in the specified collection
-        reference = _resolve(collection).document(document.pop("_id") if "_id" in document else None)
+        # append created document
+        indexes.append(dict(vars(c.collection(collection).create(document))))
 
-        # set the document data to the provided document
-        reference.set(document)
-
-        # add the reference id of the inserted document to the list of references
-        references.append(reference.id)
-
-    # return the reference id of the inserted document if only one document was inserted, otherwise return the list of reference ids
-    return references[0] if len(references) == 1 else references
+    # return indexes
+    return indexes
 
 
-def _patch(collection: CollectionPath, key: str, document: dict):
-    # reference to the document with the specified key in the specified collection in firestore database
-    reference = _resolve(collection).document(key)
+def _patch(collection: str, index: str, document: dict, token: str = None) -> dict:
+    """
+    patch a document in a collection in the storage database.
+    """
+    # fetch a fresh token if none is provided
+    # if token is None:
+    #     token = _auth()
 
-    # if the document with the specified key doesn't exist, return None
-    if not reference.get().exists:
-        return None
+    # initialize client with base url
+    c = PocketBase(config.POCKETBASE_HOST)
 
-    # add a "_patched" timestamp field to the document data
-    document["_patched"] = datetime.now(timezone.utc)
+    # set authentication token
+    if token:
+        c.auth_store.save(token)
 
-    # update the document with the provided data, this will only update the fields provided in the document and leave other fields unchanged
-    reference.update(document)
-
-    # return the reference id of the patched document to indicate success
-    return key
+    # patch document and return as dict
+    return dict(vars(c.collection(collection).update(index, document)))
 
 
-def _delete(collection: CollectionPath, key: str):
-    # reference to the document with the specified key in the specified collection in firestore database
-    reference = _resolve(collection).document(key)
+def _delete(collection: str, index: str, token: str = None) -> dict:
+    """
+    delete a document from a collection in the storage database.
+    """
+    # fetch a fresh token if none is provided
+    # if token is None:
+    #     token = _auth()
 
-    # if the document with the specified key doesn't exist, return None
-    if not reference.get().exists:
-        return None
+    # initialize client with base url
+    c = PocketBase(config.POCKETBASE_HOST)
 
-    # delete the document
-    reference.delete()
+    # set authentication token
+    if token:
+        c.auth_store.save(token)
 
-    # return the reference id of the deleted document to indicate success
-    return key
+    # delete document and return as dict
+    return dict(vars(c.collection(collection).delete(index)))

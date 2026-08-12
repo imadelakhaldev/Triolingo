@@ -48,6 +48,7 @@ MarkupSafe==3.0.3
 msgpack==1.2.0
 packaging==26.2
 pluggy==1.6.0
+pocketbase==0.17.3
 polib==1.2.0
 priority==2.0.0
 proto-plus==1.28.0

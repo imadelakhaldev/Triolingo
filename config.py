@@ -100,6 +100,11 @@ SERVER_SESSION_LIFETIME = timedelta(days=14)
 # firebase service account credentials
 FIREBASE_SERVICE = os.environ.get("FIREBASE_SERVICE")
 
+# pocketbase api configurations
+POCKETBASE_HOST = "http://127.0.0.1:8090"
+POCKETBASE_USERNAME = "system@triolingo.org"
+POCKETBASE_PASSWORD = os.environ.get("POCKETBASE_PASSWORD")
+
 # stripe payment api key
 STRIPE_KEY = os.environ.get("STRIPE_KEY")
 STRIPE_SECRET = os.environ.get("STRIPE_SECRET")
