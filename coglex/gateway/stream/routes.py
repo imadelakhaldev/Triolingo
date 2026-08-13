@@ -152,7 +152,7 @@ async def bidirectional(level: str, unit: str, lesson: str):
 # 1,000,000 ITU = $1.275
 
 
-# Timing Estimations:
+# Timing Estimations (Standard):
 # 1 MIN ≈ (7500 * 1) + (5000 * 4) + (1500 * 16) = 51500 ITUs
 # 1 MIN ≈ $0.038625 (Cost)
 # 1 MIN ≈ $0.0656625 (Sell)
@@ -173,22 +173,23 @@ async def bidirectional(level: str, unit: str, lesson: str):
 # 1 HOUR ≈ $2.3175
 # 1 HOUR ≈ $3.93975
 
-# 2 HOUR ≈ 6180000 ITUs
-# 2 HOUR ≈ $4.635
-# 2 HOUR ≈ $7.8795
+# Timing Estimation (Realistic Conversation) [ might be the new charge per minute ]:
+# 1 TURN = 13000 ITUs (Average)
+# 1 MIN ≈ 6 TURNS = 78000 ITUs = $0.0585 (Cost)
+# 1 MIN ≈ 6 TURNS = 78000 ITUs = $0.09945 (Sell)
 
-# 3 HOUR ≈ 9270000 ITUs
-# 3 HOUR ≈ $6.9525
-# 3 HOUR ≈ $11.81925
+# 10 MIN = 780000 ITUs
+# 10 MIN = $0.585
+# 10 MIN = $0.9945
 
-# 4 HOUR ≈ 12360000 ITUs
-# 4 HOUR ≈ $9.27
-# 4 HOUR ≈ $15.759
+# 15 MIN = 1170000 ITUs
+# 15 MIN = $0.8775
+# 15 MIN = $1.49175
 
-# 5 HOUR ≈ 15450000 ITUs
-# 5 HOUR ≈ $11.5875
-# 5 HOUR ≈ $19.69875
+# 30 MIN = 2340000 ITUs
+# 30 MIN = $1.755
+# 30 MIN = $2.9835
 
-# 6 HOUR ≈ 18540000 ITUs
-# 6 HOUR ≈ $13.905
-# 6 HOUR ≈ $23.6385
+# 1 HOUR = 4680000 ITUs
+# 1 HOUR = $3.51
+# 1 HOUR = $5.967
