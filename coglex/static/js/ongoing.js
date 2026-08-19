@@ -2,8 +2,16 @@
  * ongoing.js — Triolingo Realtime Voice Call Handler
  * Connects to the Gemini Live Audio proxy via WebSocket and manages
  * microphone capture, audio playback, UI state, and call lifecycle.
-
-TODO: add speech/transcript visualisation for incoming AI speech
+ *
+ * iOS notes:
+ *  - Mic permission is pre-warmed on the previous page (syllabus.js) inside
+ *    the "Start Lesson" tap, so getUserMedia resolves instantly here.
+ *  - AudioContext is unlocked on the first natural touchstart (mute tap etc.)
+ *    because iOS suspends any context created outside a user gesture.
+ *  - Mic tracks are explicitly stopped on hangup / pagehide so iOS clears
+ *    the red mic indicator and doesn't block future permission prompts.
+ *
+ * TODO: add speech/transcript visualisation for incoming AI speech
  */
 
 (function () {
@@ -177,8 +185,6 @@ TODO: add speech/transcript visualisation for incoming AI speech
     aftercallDiv.classList.remove("d-none");
   }
 
-  // ─── Audio Capture ────────────────────────────────────────────────────────
-
   // ─── Avatar Pulse ─────────────────────────────────────────────────────────
 
   function startPulse() {
@@ -251,8 +257,8 @@ TODO: add speech/transcript visualisation for incoming AI speech
       // It reads what the audio engine is ACTUALLY rendering, so the pulse
       // stays alive for the full buffer duration even after chunks stop arriving.
       analyser = outputAudioContext.createAnalyser();
-      analyser.fftSize              = 512;  // larger window = smoother amplitude
-      analyser.smoothingTimeConstant = 0;   // we do our own smoothing in JS
+      analyser.fftSize               = 512;  // larger window = smoother amplitude
+      analyser.smoothingTimeConstant = 0;    // we do our own smoothing in JS
       analyser.connect(outputAudioContext.destination);
     }
     if (outputAudioContext.state === "suspended") await outputAudioContext.resume();
@@ -267,8 +273,12 @@ TODO: add speech/transcript visualisation for incoming AI speech
     if (mediaStream) return;
 
     try {
+      // Note: sampleRate is intentionally omitted from getUserMedia constraints.
+      // iOS Safari can silently reject or ignore it, causing the call to fail.
+      // The inputAudioContext is already created at INPUT_SAMPLE_RATE so the
+      // browser resamples automatically.
       mediaStream = await navigator.mediaDevices.getUserMedia({
-        audio: { channelCount: 1, sampleRate: INPUT_SAMPLE_RATE },
+        audio: { channelCount: 1, echoCancellation: true },
       });
 
       const source = inputAudioContext.createMediaStreamSource(mediaStream);
@@ -484,6 +494,40 @@ TODO: add speech/transcript visualisation for incoming AI speech
     stopAudio();
     showAfterCall(experience, completion);
   }
+
+  // ─── iOS AudioContext Unlock ───────────────────────────────────────────────
+  // iOS suspends any AudioContext created outside a direct user gesture.
+  // ws.onopen is a network callback, not a gesture, so both contexts may start
+  // suspended. The first natural tap on the page (mute button, anywhere)
+  // triggers this and resumes them silently. No UX change on Android/desktop.
+
+  function unlockAudioContexts() {
+    const toResume = [outputAudioContext, inputAudioContext].filter(
+      (ctx) => ctx && ctx.state === "suspended"
+    );
+    if (!toResume.length) {
+      document.body.removeEventListener("touchstart", unlockAudioContexts);
+      return;
+    }
+    Promise.all(toResume.map((ctx) => ctx.resume())).then(() => {
+      document.body.removeEventListener("touchstart", unlockAudioContexts);
+    });
+  }
+  document.body.addEventListener("touchstart", unlockAudioContexts, { passive: true });
+
+  // ─── Mic Track Cleanup ────────────────────────────────────────────────────
+  // Explicitly stop mic tracks when leaving the page so iOS clears the red
+  // microphone indicator in the status bar and doesn't block future prompts.
+  // Covers both the hang-up button (click) and any other navigation (pagehide).
+
+  function stopMicTracks() {
+    if (mediaStream) mediaStream.getTracks().forEach((t) => t.stop());
+  }
+
+  document.querySelector('a[href*="/syllabus/"]')
+    ?.addEventListener("click", stopMicTracks);
+
+  window.addEventListener("pagehide", stopMicTracks);
 
   // ─── Boot ─────────────────────────────────────────────────────────────────
 
