@@ -26,6 +26,12 @@ html {
   margin-right: 1.3rem;
 }
 
+/* avatar audio-reactive pulse */
+#avatar-span {
+  transition: transform 0.08s ease-out;
+  will-change: transform;
+}
+
 /* custom class names for inline styles */
 
 .mw-28rem {
