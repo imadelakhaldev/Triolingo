@@ -54,7 +54,7 @@ def schedule_daily_notifications():
 
 # Set the script to run the function every day at 12:01 AM (Server time)
 # You can change "00:01" to whatever time "beginning of the day" means for your server.
-schedule.every().day.at("18:55").do(schedule_daily_notifications)
+schedule.every().day.at("00:01").do(schedule_daily_notifications)
 
 print("Starting OneSignal Automation Script...")
 print("The script is now alive and waiting for 00:01 AM.")
