@@ -25,6 +25,12 @@
     <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css">
     <link rel="stylesheet" href="/static/css/styles.css">
+    <script>
+    window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        window.promptEvent = e;
+    });
+    </script>
     <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
     <script>
     window.OneSignalDeferred = window.OneSignalDeferred || [];
@@ -175,7 +181,17 @@
     <script src="/static/bootstrap/js/bootstrap.min.js"></script>
     <script src="/static/js/bs-init.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script type="module" src="https://unpkg.com/@khmyznikov/pwa-install@latest/dist/pwa-install.bundle.js"></script>
     <script src="/static/js/theme.js"></script>
+    <pwa-install
+        id="pwa-install"
+        name="{{ _('Triolingo', localize()) }}"
+        description="{{ _('Practice languages, speak, learn, and repeat.', localize()) }}"
+        install-description="{{ _('Install for a faster, native experience.', localize()) }}"
+        manifest-url="/static/js/manifest.json"
+        use-local-storage
+    ></pwa-install>
+    <script src="/static/js/install.js"></script>
     <script src="/static/js/syllabus.js"></script>
 </body>
 
