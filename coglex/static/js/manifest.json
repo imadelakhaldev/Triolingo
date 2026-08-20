@@ -3,14 +3,14 @@
     "name": "Triolingo",
     "icons": [
         {
-            "src": "/static/img/favicon.png",
-            "type": "image/png",
-            "sizes": "192x192"
+        "src":"https://triolingo.zapto.org/assets/img/icons/favicon-192.png",
+        "type":"image/png",
+        "sizes":"192x192"
         },
         {
-            "src": "/static/img/app-icon-platform.png",
-            "type": "image/png",
-            "sizes": "1800x1800"
+            "src":"https://triolingo.zapto.org/assets/img/icons/favicon-512.png",
+            "type":"image/png",
+            "sizes":"512x512"
         }
     ],
     "start_url": "/",
@@ -18,9 +18,9 @@
     "theme_color": "#0081c5",
     "display": "standalone",
     "id": "Triolingo",
-    "description": "Practice languages realtime, speak, learn, and repeat with live voice tutors, start actually speaking a language in 10 days.",
+    "description": "Practice languages, speak, learn, and repeat.",
     "dir": "auto",
-    "orientation": "any",
+    "orientation": "portrait",
     "lang": "en",
     "categories": [
         "education",
