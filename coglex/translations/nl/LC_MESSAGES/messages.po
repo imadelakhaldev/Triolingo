@@ -10,1685 +10,1786 @@ msgstr ""
 "POT-Creation-Date: 2026-08-20 14:13+0100\n"
 "PO-Revision-Date: 2026-07-23 03:51+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: nl\n"
 "Language-Team: nl <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: coglex/dynamic/classes.py:1
 msgid "Hello & Goodbye"
-msgstr ""
+msgstr "Hallo en tot ziens"
 
 #: coglex/dynamic/classes.py:2
 msgid "Your First Words"
-msgstr ""
+msgstr "Je eerste woorden"
 
 #: coglex/dynamic/classes.py:3
 msgid "Mimic and repeat the most basic greetings in your target language."
-msgstr ""
+msgstr "Boots en herhaal de meest elementaire begroetingen in uw doeltaal."
 
 #: coglex/dynamic/classes.py:4
 msgid "Yes No & Please"
-msgstr ""
+msgstr "Ja Nee & alstublieft"
 
 #: coglex/dynamic/classes.py:5
 msgid "Three Magic Words"
-msgstr ""
+msgstr "Drie magische woorden"
 
 #: coglex/dynamic/classes.py:6
 msgid "Learn the three most essential words for any beginner interaction."
-msgstr ""
+msgstr "Leer de drie meest essentiële woorden voor elke beginnersinteractie."
 
 #: coglex/dynamic/classes.py:7
 msgid "The Hardest Sounds"
-msgstr ""
+msgstr "De moeilijkste geluiden"
 
 #: coglex/dynamic/classes.py:8
 msgid "Drill & Repeat"
-msgstr ""
+msgstr "Boren en herhalen"
 
 #: coglex/dynamic/classes.py:9
 msgid "The AI targets the 3 trickiest sounds in your target language."
-msgstr ""
+msgstr "De AI richt zich op de 3 lastigste geluiden in uw doeltaal."
 
 #: coglex/dynamic/classes.py:10
 msgid "I Don't Understand"
-msgstr ""
+msgstr "Ik begrijp het niet"
 
 #: coglex/dynamic/classes.py:11
 msgid "Your Safety Phrases"
-msgstr ""
+msgstr "Uw veiligheidszinnen"
 
 #: coglex/dynamic/classes.py:12
 msgid "Learn to signal confusion and ask for help immediately."
-msgstr ""
+msgstr "Leer verwarring te signaleren en onmiddellijk om hulp te vragen."
 
 #: coglex/dynamic/classes.py:13
 msgid "I Am"
-msgstr ""
+msgstr "Ik ben"
 
 #: coglex/dynamic/classes.py:14
 msgid "Introduce Yourself"
-msgstr ""
+msgstr "Stel jezelf voor"
 
 #: coglex/dynamic/classes.py:15
 msgid "Say your name out loud in your target language for the first time."
-msgstr ""
+msgstr "Zeg uw naam voor de eerste keer hardop in uw doeltaal."
 
 #: coglex/dynamic/classes.py:16
 msgid "You Are"
-msgstr ""
+msgstr "Jij bent"
 
 #: coglex/dynamic/classes.py:17
 msgid "Name the World Around You"
-msgstr ""
+msgstr "Benoem de wereld om je heen"
 
 #: coglex/dynamic/classes.py:18
 msgid "Practice labeling people using simple identity phrases."
 msgstr ""
+"Oefen met het labelen van mensen met behulp van eenvoudige "
+"identiteitszinnen."
 
 #: coglex/dynamic/classes.py:19
 msgid "Where Are You From?"
-msgstr ""
+msgstr "Waar kom je vandaan?"
 
 #: coglex/dynamic/classes.py:20
 msgid "Ask & Answer"
-msgstr ""
+msgstr "Vraag & antwoord"
 
 #: coglex/dynamic/classes.py:21
 msgid "Learn to ask and answer the most common small-talk question."
-msgstr ""
+msgstr "Leer de meest voorkomende small talk-vraag stellen en beantwoorden."
 
 #: coglex/dynamic/classes.py:22
 msgid "First Introduction"
-msgstr ""
+msgstr "Eerste introductie"
 
 #: coglex/dynamic/classes.py:23
 msgid "Mini Roleplay"
-msgstr ""
+msgstr "Mini-rollenspel"
 
 #: coglex/dynamic/classes.py:24
 msgid "Put it all together in a short guided introduction with the AI."
-msgstr ""
+msgstr "Zet het allemaal samen in een korte begeleide introductie met de AI."
 
 #: coglex/dynamic/classes.py:25
 msgid "Water Food Bathroom"
-msgstr ""
+msgstr "Watervoedsel badkamer"
 
 #: coglex/dynamic/classes.py:26
 msgid "Stay Alive Vocabulary"
-msgstr ""
+msgstr "Blijf levend Woordenschat"
 
 #: coglex/dynamic/classes.py:27
 msgid "The three nouns you need to survive anywhere in the world."
 msgstr ""
+"De drie zelfstandige naamwoorden die je nodig hebt om waar dan ook ter "
+"wereld te overleven."
 
 #: coglex/dynamic/classes.py:28
 msgid "Taxi Hotel Airport"
-msgstr ""
+msgstr "Taxihotel luchthaven"
 
 #: coglex/dynamic/classes.py:29
 msgid "Get Around Anywhere"
-msgstr ""
+msgstr "Ga overal naartoe"
 
 #: coglex/dynamic/classes.py:30
 msgid "Essential travel nouns for navigating any new city."
-msgstr ""
+msgstr "Essentiële reiswoorden voor het navigeren door elke nieuwe stad."
 
 #: coglex/dynamic/classes.py:31
 msgid "Numbers 1–10"
-msgstr ""
+msgstr "Nummers 1–10"
 
 #: coglex/dynamic/classes.py:32
 msgid "Count Out Loud"
-msgstr ""
+msgstr "Tel hardop"
 
 #: coglex/dynamic/classes.py:33
 msgid "Learn to say and recognize numbers one through ten."
-msgstr ""
+msgstr "Leer de cijfers één tot en met tien zeggen en herkennen."
 
 #: coglex/dynamic/classes.py:34
 msgid "This & That"
-msgstr ""
+msgstr "Dit en dat"
 
 #: coglex/dynamic/classes.py:35
 msgid "Point at Everything"
-msgstr ""
+msgstr "Wijs naar alles"
 
 #: coglex/dynamic/classes.py:36
 msgid "Use the two most useful pointer words to communicate instantly."
-msgstr ""
+msgstr "Gebruik de twee nuttigste aanwijzerwoorden om direct te communiceren."
 
 #: coglex/dynamic/classes.py:37
 msgid "Red Blue Green"
-msgstr ""
+msgstr "Rood Blauw Groen"
 
 #: coglex/dynamic/classes.py:38
 msgid "Color the World"
-msgstr ""
+msgstr "Kleur de wereld"
 
 #: coglex/dynamic/classes.py:39
 msgid "Learn the primary colors with visual cues on screen."
-msgstr ""
+msgstr "Leer de primaire kleuren met visuele aanwijzingen op het scherm."
 
 #: coglex/dynamic/classes.py:40
 msgid "Big vs. Small"
-msgstr ""
+msgstr "Groot versus klein"
 
 #: coglex/dynamic/classes.py:41
 msgid "Describe Size"
-msgstr ""
+msgstr "Beschrijf de maat"
 
 #: coglex/dynamic/classes.py:42
 msgid "Compare objects using the two most fundamental size words."
 msgstr ""
+"Vergelijk objecten met behulp van de twee meest fundamentele groottewoorden."
 
 #: coglex/dynamic/classes.py:43
 msgid "Hot vs. Cold"
-msgstr ""
+msgstr "Heet versus koud"
 
 #: coglex/dynamic/classes.py:44
 msgid "Describe Temperature"
-msgstr ""
+msgstr "Beschrijf de temperatuur"
 
 #: coglex/dynamic/classes.py:45
 msgid "Use contrast to learn two essential descriptive words."
-msgstr ""
+msgstr "Gebruik contrast om twee essentiële beschrijvende woorden te leren."
 
 #: coglex/dynamic/classes.py:46
 msgid "Describe an Object"
-msgstr ""
+msgstr "Beschrijf een object"
 
 #: coglex/dynamic/classes.py:47
 msgid "Combine What You Know"
-msgstr ""
+msgstr "Combineer wat je weet"
 
 #: coglex/dynamic/classes.py:48
 msgid "Combine color and size to describe a simple everyday object."
 msgstr ""
+"Combineer kleur en grootte om een ​​eenvoudig alledaags object te "
+"beschrijven."
 
 #: coglex/dynamic/classes.py:49
 msgid "Mom & Dad"
-msgstr ""
+msgstr "Mama & papa"
 
 #: coglex/dynamic/classes.py:50
 msgid "Your Closest People"
-msgstr ""
+msgstr "Je naaste mensen"
 
 #: coglex/dynamic/classes.py:51
 msgid "Learn the words for the two most universal family members."
-msgstr ""
+msgstr "Leer de woorden voor de twee meest universele familieleden."
 
 #: coglex/dynamic/classes.py:52
 msgid "Brother & Sister"
-msgstr ""
+msgstr "Broer & Zus"
 
 #: coglex/dynamic/classes.py:53
 msgid "Siblings"
-msgstr ""
+msgstr "Broers of zussen"
 
 #: coglex/dynamic/classes.py:54
 msgid "Expand your family vocabulary to include siblings."
-msgstr ""
+msgstr "Breid de woordenschat van uw gezin uit met broers en zussen."
 
 #: coglex/dynamic/classes.py:55
 msgid "Cat & Dog"
-msgstr ""
+msgstr "Kat & Hond"
 
 #: coglex/dynamic/classes.py:56 coglex/templates/settings.html:316
 msgid "Pets"
-msgstr ""
+msgstr "Huisdieren"
 
 #: coglex/dynamic/classes.py:57
 msgid "Learn the two most common pet words in any language."
 msgstr ""
+"Leer de twee meest voorkomende lievelingswoorden in welke taal dan ook."
 
 #: coglex/dynamic/classes.py:58
 msgid "This Is My Family"
-msgstr ""
+msgstr "Dit is mijn familie"
 
 #: coglex/dynamic/classes.py:59
 msgid "Mini Presentation"
-msgstr ""
+msgstr "Mini-presentatie"
 
 #: coglex/dynamic/classes.py:60
 msgid "Introduce your family using everything learned in this unit."
 msgstr ""
+"Stel uw gezin voor met behulp van alles wat u in dit blok hebt geleerd."
 
 #: coglex/dynamic/classes.py:61
 msgid "Ask for the Menu"
-msgstr ""
+msgstr "Vraag naar de menukaart"
 
 #: coglex/dynamic/classes.py:62
 msgid "Walk In & Start"
-msgstr ""
+msgstr "Inloop en start"
 
 #: coglex/dynamic/classes.py:63
 msgid "Learn the first phrase you need when entering any café or restaurant."
 msgstr ""
+"Leer de eerste zin die je nodig hebt als je een café of restaurant "
+"binnengaat."
 
 #: coglex/dynamic/classes.py:64
 msgid "Order a Drink"
-msgstr ""
+msgstr "Bestel een drankje"
 
 #: coglex/dynamic/classes.py:65
 msgid "Coffee or Tea?"
-msgstr ""
+msgstr "Koffie of thee?"
 
 #: coglex/dynamic/classes.py:66
 msgid "Roleplay ordering your first hot drink in the target language."
-msgstr ""
+msgstr "Rollenspel waarbij je je eerste warme drankje bestelt in de doeltaal."
 
 #: coglex/dynamic/classes.py:67
 msgid "Ask for the Price"
-msgstr ""
+msgstr "Vraag naar de prijs"
 
 #: coglex/dynamic/classes.py:68
 msgid "How Much Is It?"
-msgstr ""
+msgstr "Hoeveel is het?"
 
 #: coglex/dynamic/classes.py:69
 msgid "Learn to confidently ask about the cost of any item."
-msgstr ""
+msgstr "Leer vol vertrouwen te vragen naar de kosten van welk item dan ook."
 
 #: coglex/dynamic/classes.py:70
 msgid "Pay the Bill"
-msgstr ""
+msgstr "Betaal de rekening"
 
 #: coglex/dynamic/classes.py:71
 msgid "Time to Go"
-msgstr ""
+msgstr "Tijd om te gaan"
 
 #: coglex/dynamic/classes.py:72
 msgid "Practice the full checkout process from asking for the bill to paying."
 msgstr ""
+"Oefen het volledige afrekenproces, van het vragen van de rekening tot het "
+"betalen."
 
 #: coglex/dynamic/classes.py:73
 msgid "It's Delicious!"
-msgstr ""
+msgstr "Het is heerlijk!"
 
 #: coglex/dynamic/classes.py:74
 msgid "Compliment the Food"
-msgstr ""
+msgstr "Complimenteer het eten"
 
 #: coglex/dynamic/classes.py:75
 msgid "Express approval and enjoyment of food or drink simply."
-msgstr ""
+msgstr "Druk eenvoudig uw goedkeuring en plezier uit voor eten of drinken."
 
 #: coglex/dynamic/classes.py:76
 msgid "Where Is the Station?"
-msgstr ""
+msgstr "Waar is het station?"
 
 #: coglex/dynamic/classes.py:77
 msgid "Find Your Way"
-msgstr ""
+msgstr "Vind jouw weg"
 
 #: coglex/dynamic/classes.py:78
 msgid "Ask for the location of a key destination using simple phrases."
 msgstr ""
+"Vraag met eenvoudige zinnen naar de locatie van een belangrijke bestemming."
 
 #: coglex/dynamic/classes.py:79
 msgid "Left Right Straight"
-msgstr ""
+msgstr "Links Rechts Recht"
 
 #: coglex/dynamic/classes.py:80
 msgid "Follow Directions"
-msgstr ""
+msgstr "Volg de aanwijzingen"
 
 #: coglex/dynamic/classes.py:81
 msgid "Understand and repeat the three core direction words."
-msgstr ""
+msgstr "Begrijp en herhaal de drie kernwoorden."
 
 #: coglex/dynamic/classes.py:82
 msgid "Taking a Taxi"
-msgstr ""
+msgstr "Een taxi nemen"
 
 #: coglex/dynamic/classes.py:83
 msgid "Ride Anywhere"
-msgstr ""
+msgstr "Rijd overal"
 
 #: coglex/dynamic/classes.py:84
 msgid "Roleplay hailing and communicating with a taxi or rideshare driver."
 msgstr ""
+"Rollenspel waarbij je contact opneemt met en communiceert met een taxi- of "
+"rideshare-chauffeur."
 
 #: coglex/dynamic/classes.py:85
 msgid "Buy a Ticket"
-msgstr ""
+msgstr "Koop een kaartje"
 
 #: coglex/dynamic/classes.py:86
 msgid "At the Counter"
-msgstr ""
+msgstr "Aan de balie"
 
 #: coglex/dynamic/classes.py:87
 msgid "Practice purchasing a transport ticket at a booth or machine."
-msgstr ""
+msgstr "Oefen met het kopen van een vervoersbewijs bij een stand of automaat."
 
 #: coglex/dynamic/classes.py:88
 msgid "Stop Here Please"
-msgstr ""
+msgstr "Stop hier alstublieft"
 
 #: coglex/dynamic/classes.py:89
 msgid "Your Exit"
-msgstr ""
+msgstr "Jouw uitgang"
 
 #: coglex/dynamic/classes.py:90
 msgid "Tell a driver exactly where to let you off."
-msgstr ""
+msgstr "Vertel een chauffeur precies waar hij u moet afzetten."
 
 #: coglex/dynamic/classes.py:91
 msgid "Check In"
-msgstr ""
+msgstr "Inchecken"
 
 #: coglex/dynamic/classes.py:92
 msgid "Welcome to the Hotel"
-msgstr ""
+msgstr "Welkom in het hotel"
 
 #: coglex/dynamic/classes.py:93
 msgid "Roleplay the standard hotel check-in process step by step."
-msgstr ""
+msgstr "Speel stap voor stap het standaard incheckproces van een hotel na."
 
 #: coglex/dynamic/classes.py:94
 msgid "Room Problem"
-msgstr ""
+msgstr "Kamer probleem"
 
 #: coglex/dynamic/classes.py:95
 msgid "Report an Issue"
-msgstr ""
+msgstr "Rapporteer een probleem"
 
 #: coglex/dynamic/classes.py:96
 msgid "Report a common hotel room problem clearly and politely."
-msgstr ""
+msgstr "Meld een veelvoorkomend hotelkamerprobleem duidelijk en beleefd."
 
 #: coglex/dynamic/classes.py:97
 msgid "Ask for Wi-Fi"
-msgstr ""
+msgstr "Vraag om wifi"
 
 #: coglex/dynamic/classes.py:98
 msgid "Get Connected"
-msgstr ""
+msgstr "Maak verbinding"
 
 #: coglex/dynamic/classes.py:99
 msgid "Learn to ask for the Wi-Fi name and password at any hotel."
 msgstr ""
+"Leer hoe u in elk hotel om de Wi-Fi-naam en het wachtwoord kunt vragen."
 
 #: coglex/dynamic/classes.py:100
 msgid "Breakfast Times"
-msgstr ""
+msgstr "Ontbijt tijden"
 
 #: coglex/dynamic/classes.py:101
 msgid "When Do You Serve?"
-msgstr ""
+msgstr "Wanneer dien je?"
 
 #: coglex/dynamic/classes.py:102
 msgid "Ask about and understand hotel breakfast hours."
-msgstr ""
+msgstr "Vraag naar de ontbijttijden van het hotel en begrijp deze."
 
 #: coglex/dynamic/classes.py:103
 msgid "Check Out"
-msgstr ""
+msgstr "Uitchecken"
 
 #: coglex/dynamic/classes.py:104 coglex/dynamic/classes.py:1247
 msgid "Time to Leave"
-msgstr ""
+msgstr "Tijd om te vertrekken"
 
 #: coglex/dynamic/classes.py:105
 msgid "Roleplay the full check-out process including settling the bill."
 msgstr ""
+"Speel het volledige afrekenproces na, inclusief het betalen van de rekening."
 
 #: coglex/dynamic/classes.py:106
 msgid "Do You Speak?"
-msgstr ""
+msgstr "Spreek jij?"
 
 #: coglex/dynamic/classes.py:107
 msgid "Find Common Ground"
-msgstr ""
+msgstr "Vind gemeenschappelijke grond"
 
 #: coglex/dynamic/classes.py:108
 msgid "Ask if someone shares a language before diving into conversation."
-msgstr ""
+msgstr "Vraag of iemand een taal deelt voordat je in een gesprek duikt."
 
 #: coglex/dynamic/classes.py:109
 msgid "Give a Compliment"
-msgstr ""
+msgstr "Geef een compliment"
 
 #: coglex/dynamic/classes.py:110
 msgid "Break the Ice"
-msgstr ""
+msgstr "Breek het ijs"
 
 #: coglex/dynamic/classes.py:111
 msgid "Learn to give simple friendly compliments to strangers or new friends."
 msgstr ""
+"Leer eenvoudige, vriendelijke complimenten te geven aan vreemden of nieuwe "
+"vrienden."
 
 #: coglex/dynamic/classes.py:112
 msgid "Why? Because"
-msgstr ""
+msgstr "Waarom? Omdat"
 
 #: coglex/dynamic/classes.py:113
 msgid "Reason & Explain"
-msgstr ""
+msgstr "Reden en uitleg"
 
 #: coglex/dynamic/classes.py:114
 msgid "Use the two most important connective words to give simple reasons."
 msgstr ""
+"Gebruik de twee belangrijkste verbindingswoorden om eenvoudige redenen te "
+"geven."
 
 #: coglex/dynamic/classes.py:115
 msgid "Exchange Numbers"
-msgstr ""
+msgstr "Wissel nummers uit"
 
 #: coglex/dynamic/classes.py:116
 msgid "Stay in Touch"
-msgstr ""
+msgstr "Blijf in contact"
 
 #: coglex/dynamic/classes.py:117
 msgid "Practice the natural flow of sharing contact information."
-msgstr ""
+msgstr "Oefen de natuurlijke stroom van het delen van contactgegevens."
 
 #: coglex/dynamic/classes.py:118
 msgid "Sorry & Excuse Me"
-msgstr ""
+msgstr "Sorry en excuseer mij"
 
 #: coglex/dynamic/classes.py:119
 msgid "Be Polite"
-msgstr ""
+msgstr "Wees beleefd"
 
 #: coglex/dynamic/classes.py:120
 msgid "Learn the essential polite phrases for apology and attention."
 msgstr ""
+"Leer de essentiële beleefde zinnen voor verontschuldiging en aandacht."
 
 #: coglex/dynamic/classes.py:121
 msgid "Clothes & Sizes"
-msgstr ""
+msgstr "Kleding en maten"
 
 #: coglex/dynamic/classes.py:122
 msgid "Find Your Fit"
-msgstr ""
+msgstr "Vind jouw pasvorm"
 
 #: coglex/dynamic/classes.py:123
 msgid "Learn key clothing vocabulary and how to ask about sizing."
 msgstr ""
+"Leer de belangrijkste kledingwoordenschat en hoe u vragen kunt stellen over "
+"de maatvoering."
 
 #: coglex/dynamic/classes.py:124
 msgid "Colors & Preferences"
-msgstr ""
+msgstr "Kleuren en voorkeuren"
 
 #: coglex/dynamic/classes.py:125
 msgid "What Do You Like?"
-msgstr ""
+msgstr "Wat vind je leuk?"
 
 #: coglex/dynamic/classes.py:126
 msgid "Express color preferences while browsing clothes or items."
-msgstr ""
+msgstr "Geef kleurvoorkeuren aan terwijl je door kleding of items bladert."
 
 #: coglex/dynamic/classes.py:127
 msgid "Try It On"
-msgstr ""
+msgstr "Probeer het uit"
 
 #: coglex/dynamic/classes.py:128
 msgid "In the Fitting Room"
-msgstr ""
+msgstr "In de Paskamer"
 
 #: coglex/dynamic/classes.py:129
 msgid "Roleplay asking to try on an item and sharing your reaction."
 msgstr ""
+"Rollenspel waarin je vraagt ​​om een ​​item te passen en je reactie deelt."
 
 #: coglex/dynamic/classes.py:130
 msgid "Haggling"
-msgstr ""
+msgstr "Afdingen"
 
 #: coglex/dynamic/classes.py:131
 msgid "Make a Deal"
-msgstr ""
+msgstr "Maak een deal"
 
 #: coglex/dynamic/classes.py:132
 msgid "Practice the back-and-forth of price negotiation at a market."
-msgstr ""
+msgstr "Oefen het heen en weer van prijsonderhandelingen op een markt."
 
 #: coglex/dynamic/classes.py:133
 msgid "Returns & Refunds"
-msgstr ""
+msgstr "Retouren en terugbetalingen"
 
 #: coglex/dynamic/classes.py:134
 msgid "It Didn't Work Out"
-msgstr ""
+msgstr "Het lukte niet"
 
 #: coglex/dynamic/classes.py:135
 msgid "Learn to return an item or request a refund politely."
 msgstr ""
+"Leer op een beleefde manier een artikel retourneren of een terugbetaling "
+"aanvragen."
 
 #: coglex/dynamic/classes.py:136
 msgid "Telling the Time"
-msgstr ""
+msgstr "De tijd vertellen"
 
 #: coglex/dynamic/classes.py:137
 msgid "What Time Is It?"
-msgstr ""
+msgstr "Hoe laat is het?"
 
 #: coglex/dynamic/classes.py:138
 msgid "Read and say the time using hours and minutes in your target language."
-msgstr ""
+msgstr "Lees en zeg de tijd in uren en minuten in uw doeltaal."
 
 #: coglex/dynamic/classes.py:139
 msgid "Days of the Week"
-msgstr ""
+msgstr "Dagen van de week"
 
 #: coglex/dynamic/classes.py:140
 msgid "Plan Your Week"
-msgstr ""
+msgstr "Plan uw week"
 
 #: coglex/dynamic/classes.py:141
 msgid "Learn all seven days and use them in simple sentences."
-msgstr ""
+msgstr "Leer alle zeven dagen en gebruik ze in eenvoudige zinnen."
 
 #: coglex/dynamic/classes.py:142
 msgid "Months & Dates"
-msgstr ""
+msgstr "Maanden en data"
 
 #: coglex/dynamic/classes.py:143
 msgid "Mark Your Calendar"
-msgstr ""
+msgstr "Markeer uw agenda"
 
 #: coglex/dynamic/classes.py:144
 msgid "Say and understand months and full calendar dates."
-msgstr ""
+msgstr "Zeg en begrijp maanden en volledige kalenderdata."
 
 #: coglex/dynamic/classes.py:145
 msgid "Open & Close Times"
-msgstr ""
+msgstr "Open- en sluittijden"
 
 #: coglex/dynamic/classes.py:146
 msgid "Check the Hours"
-msgstr ""
+msgstr "Controleer de uren"
 
 #: coglex/dynamic/classes.py:147
 msgid "Ask about and understand operating hours for any business."
-msgstr ""
+msgstr "Vraag naar en begrijp de openingstijden van elk bedrijf."
 
 #: coglex/dynamic/classes.py:148
 msgid "Make a Reservation"
-msgstr ""
+msgstr "Maak een reservering"
 
 #: coglex/dynamic/classes.py:149
 msgid "Book Your Spot"
-msgstr ""
+msgstr "Boek uw plek"
 
 #: coglex/dynamic/classes.py:150
 msgid "Roleplay booking a table appointment or room over the phone."
-msgstr ""
+msgstr "Rollenspel om telefonisch een tafelafspraak of kamer te boeken."
 
 #: coglex/dynamic/classes.py:151
 msgid "Find the Stop"
-msgstr ""
+msgstr "Vind de halte"
 
 #: coglex/dynamic/classes.py:152
 msgid "Where Do I Board?"
-msgstr ""
+msgstr "Waar moet ik aan boord gaan?"
 
 #: coglex/dynamic/classes.py:153
 msgid "Ask locals or staff where to find the right stop or platform."
 msgstr ""
+"Vraag de lokale bevolking of het personeel waar u de juiste halte of perron "
+"kunt vinden."
 
 #: coglex/dynamic/classes.py:154
 msgid "Read the Schedule"
-msgstr ""
+msgstr "Lees het schema"
 
 #: coglex/dynamic/classes.py:155
 msgid "Departures & Arrivals"
-msgstr ""
+msgstr "Vertrek & Aankomst"
 
 #: coglex/dynamic/classes.py:156
 msgid "Practice interpreting a simple public transport timetable."
 msgstr ""
+"Oefen met het interpreteren van een eenvoudige dienstregeling van het "
+"openbaar vervoer."
 
 #: coglex/dynamic/classes.py:157
 msgid "Which Train?"
-msgstr ""
+msgstr "Welke trein?"
 
 #: coglex/dynamic/classes.py:158
 msgid "Right Platform??"
-msgstr ""
+msgstr "Juist platform??"
 
 #: coglex/dynamic/classes.py:159
 msgid "Ask which train bus or line goes to your destination."
-msgstr ""
+msgstr "Vraag welke treinbus of lijn naar uw bestemming gaat."
 
 #: coglex/dynamic/classes.py:160
 msgid "Validate Your Ticket"
-msgstr ""
+msgstr "Valideer uw ticket"
 
 #: coglex/dynamic/classes.py:161
 msgid "Don't Get Fined"
-msgstr ""
+msgstr "Krijg geen boete"
 
 #: coglex/dynamic/classes.py:162
 msgid "Learn how to validate a physical or digital transport ticket."
-msgstr ""
+msgstr "Leer hoe u een fysiek of digitaal vervoersbewijs valideert."
 
 #: coglex/dynamic/classes.py:163
 msgid "How Long Is the Trip?"
-msgstr ""
+msgstr "Hoe lang duurt de reis?"
 
 #: coglex/dynamic/classes.py:164
 msgid "Time Your Journey"
-msgstr ""
+msgstr "Tijd voor uw reis"
 
 #: coglex/dynamic/classes.py:165
 msgid "Ask and understand how long a journey takes in simple terms."
-msgstr ""
+msgstr "Vraag en begrijp hoe lang een reis in eenvoudige bewoordingen duurt."
 
 #: coglex/dynamic/classes.py:166
 msgid "Find Items in Store"
-msgstr ""
+msgstr "Vind items in de winkel"
 
 #: coglex/dynamic/classes.py:167
 msgid "Where Is the Bread?"
-msgstr ""
+msgstr "Waar is het brood?"
 
 #: coglex/dynamic/classes.py:168
 msgid "Ask a store assistant where to find a specific product."
-msgstr ""
+msgstr "Vraag een winkelmedewerker waar u een specifiek product kunt vinden."
 
 #: coglex/dynamic/classes.py:169
 msgid "Quantities & Weights"
-msgstr ""
+msgstr "Hoeveelheden en gewichten"
 
 #: coglex/dynamic/classes.py:170
 msgid "Kilos & Liters"
-msgstr ""
+msgstr "Kilo's & Liters"
 
 #: coglex/dynamic/classes.py:171
 msgid "Learn to ask for and understand quantities and measurements."
-msgstr ""
+msgstr "Leer hoeveelheden en afmetingen op te vragen en te begrijpen."
 
 #: coglex/dynamic/classes.py:172
 msgid "Food Sections"
-msgstr ""
+msgstr "Voedselsecties"
 
 #: coglex/dynamic/classes.py:173
 msgid "Meat Dairy & Produce"
-msgstr ""
+msgstr "Vleeszuivel en -producten"
 
 #: coglex/dynamic/classes.py:174
 msgid "Learn the vocabulary for the key sections of a supermarket."
 msgstr ""
+"Leer de woordenschat voor de belangrijkste afdelingen van een supermarkt."
 
 #: coglex/dynamic/classes.py:175
 msgid "Bags & Receipts"
-msgstr ""
+msgstr "Zakken en bonnen"
 
 #: coglex/dynamic/classes.py:176
 msgid "At the Register"
-msgstr ""
+msgstr "Bij het Register"
 
 #: coglex/dynamic/classes.py:177
-msgid "Handle the final steps of a supermarket visit including bags and receipts."
+msgid ""
+"Handle the final steps of a supermarket visit including bags and receipts."
 msgstr ""
+"Verzorg de laatste stappen van een supermarktbezoek, inclusief tassen en "
+"bonnetjes."
 
 #: coglex/dynamic/classes.py:178
 msgid "Checkout Roleplay"
-msgstr ""
+msgstr "Afrekenen Rollenspel"
 
 #: coglex/dynamic/classes.py:179
 msgid "Full Shop Run"
-msgstr ""
+msgstr "Volledige winkelrun"
 
 #: coglex/dynamic/classes.py:180
 msgid "Complete a full supermarket interaction from entry to checkout."
 msgstr ""
+"Voltooi een volledige supermarktinteractie, van binnenkomst tot afrekenen."
 
 #: coglex/dynamic/classes.py:181
 msgid "Local Attractions"
-msgstr ""
+msgstr "Lokale attracties"
 
 #: coglex/dynamic/classes.py:182
 msgid "What's Worth Seeing?"
-msgstr ""
+msgstr "Wat is de moeite waard om te zien?"
 
 #: coglex/dynamic/classes.py:183
 msgid "Ask locals or guides about the best nearby places to visit."
 msgstr ""
+"Vraag de lokale bevolking of gidsen naar de beste nabijgelegen plaatsen om "
+"te bezoeken."
 
 #: coglex/dynamic/classes.py:184
 msgid "Buy Museum Tickets"
-msgstr ""
+msgstr "Museumkaartjes kopen"
 
 #: coglex/dynamic/classes.py:185
 msgid "Entry Please"
-msgstr ""
+msgstr "Toegang alstublieft"
 
 #: coglex/dynamic/classes.py:186
 msgid "Roleplay purchasing entry tickets at a museum or guided tour."
 msgstr ""
+"Speel een rollenspel bij het kopen van toegangskaarten voor een museum of "
+"rondleiding."
 
 #: coglex/dynamic/classes.py:187
 msgid "Can You Take a Photo?"
-msgstr ""
+msgstr "Kun je een foto maken?"
 
 #: coglex/dynamic/classes.py:188
 msgid "Capture the Moment"
-msgstr ""
+msgstr "Leg het moment vast"
 
 #: coglex/dynamic/classes.py:189
 msgid "Politely ask a stranger to photograph you at a landmark."
 msgstr ""
+"Vraag een vreemde beleefd om u bij een bezienswaardigheid te fotograferen."
 
 #: coglex/dynamic/classes.py:190
 msgid "Know the Rules"
-msgstr ""
+msgstr "Ken de regels"
 
 #: coglex/dynamic/classes.py:191
 msgid "Photography OK?"
-msgstr ""
+msgstr "Fotografie oké?"
 
 #: coglex/dynamic/classes.py:192
 msgid "Ask whether activities like photography are allowed in a venue."
 msgstr ""
+"Vraag of activiteiten zoals fotografie zijn toegestaan ​​op een locatie."
 
 #: coglex/dynamic/classes.py:193
 msgid "Site Opening Hours"
-msgstr ""
+msgstr "Openingstijden van de locatie"
 
 #: coglex/dynamic/classes.py:194
 msgid "Plan Your Visit"
-msgstr ""
+msgstr "Plan uw bezoek"
 
 #: coglex/dynamic/classes.py:195
 msgid "Ask about and understand visiting hours at tourist sites."
-msgstr ""
+msgstr "Vraag naar en begrijp de bezoekuren op toeristische trekpleisters."
 
 #: coglex/dynamic/classes.py:196
 msgid "Buy a SIM Card"
-msgstr ""
+msgstr "Koop een simkaart"
 
 #: coglex/dynamic/classes.py:197
 msgid "Get a Local Number"
-msgstr ""
+msgstr "Zorg voor een lokaal nummer"
 
 #: coglex/dynamic/classes.py:198
 msgid "Roleplay purchasing a prepaid SIM card at a phone shop."
 msgstr ""
+"Speel een rollenspel waarbij je een prepaid simkaart koopt in een "
+"telefoonwinkel."
 
 #: coglex/dynamic/classes.py:199
 msgid "Find a Charger"
-msgstr ""
+msgstr "Zoek een oplader"
 
 #: coglex/dynamic/classes.py:200
 msgid "Low Battery?"
-msgstr ""
+msgstr "Batterij bijna leeg?"
 
 #: coglex/dynamic/classes.py:201
 msgid "Ask to borrow a phone charger or locate the right wall adapter."
 msgstr ""
+"Vraag om een ​​telefoonoplader te lenen of zoek de juiste muuradapter."
 
 #: coglex/dynamic/classes.py:202
 msgid "My Phone Is Dead"
-msgstr ""
+msgstr "Mijn telefoon is dood"
 
 #: coglex/dynamic/classes.py:203
 msgid "Need Power Now"
-msgstr ""
+msgstr "Nu stroom nodig"
 
 #: coglex/dynamic/classes.py:204
 msgid "Communicate urgently that your phone has run out of battery."
-msgstr ""
+msgstr "Geef dringend door dat de batterij van uw telefoon leeg is."
 
 #: coglex/dynamic/classes.py:205
 msgid "Top Up Credit"
-msgstr ""
+msgstr "Tegoed opwaarderen"
 
 #: coglex/dynamic/classes.py:206
 msgid "Add More Data"
-msgstr ""
+msgstr "Voeg meer gegevens toe"
 
 #: coglex/dynamic/classes.py:207
 msgid "Learn to top up your mobile data or phone credit in a store."
 msgstr ""
+"Leer hoe u uw mobiele data of beltegoed kunt opwaarderen in een winkel."
 
 #: coglex/dynamic/classes.py:208
 msgid "Use a Public Outlet"
-msgstr ""
+msgstr "Gebruik een openbaar stopcontact"
 
 #: coglex/dynamic/classes.py:209
 msgid "Can I Plug In?"
-msgstr ""
+msgstr "Kan ik aansluiten?"
 
 #: coglex/dynamic/classes.py:210
 msgid "Ask to use a power outlet or public phone in a pinch."
 msgstr ""
+"Vraag in geval van nood om een ​​stopcontact of een openbare telefoon te "
+"gebruiken."
 
 #: coglex/dynamic/classes.py:211
 msgid "Weather Forecast"
-msgstr ""
+msgstr "Weersverwachting"
 
 #: coglex/dynamic/classes.py:212
 msgid "What's the Weather?"
-msgstr ""
+msgstr "Wat is het weer?"
 
 #: coglex/dynamic/classes.py:213
 msgid "Ask what the weather will be like today or this week."
-msgstr ""
+msgstr "Vraag hoe het weer vandaag of deze week zal zijn."
 
 #: coglex/dynamic/classes.py:214
 msgid "Rain Snow Sun Wind"
-msgstr ""
+msgstr "Regen Sneeuw Zon Wind"
 
 #: coglex/dynamic/classes.py:215
 msgid "Weather Words"
-msgstr ""
+msgstr "Weer woorden"
 
 #: coglex/dynamic/classes.py:216
 msgid "Learn the four most common weather condition words."
-msgstr ""
+msgstr "Leer de vier meest voorkomende woorden over weersomstandigheden."
 
 #: coglex/dynamic/classes.py:217
 msgid "The Four Seasons"
-msgstr ""
+msgstr "De Vier Seizoenen"
 
 #: coglex/dynamic/classes.py:218
 msgid "Spring to Winter"
-msgstr ""
+msgstr "Lente tot winter"
 
 #: coglex/dynamic/classes.py:219
 msgid "Name and discuss the seasons and when they occur."
-msgstr ""
+msgstr "Benoem en bespreek de seizoenen en wanneer ze voorkomen."
 
 #: coglex/dynamic/classes.py:220
 msgid "Too Hot or Too Cold"
-msgstr ""
+msgstr "Te warm of te koud"
 
 #: coglex/dynamic/classes.py:221
 msgid "Express Discomfort"
-msgstr ""
+msgstr "Ongemak uiten"
 
 #: coglex/dynamic/classes.py:222
 msgid "Describe the temperature and express that it's uncomfortable."
-msgstr ""
+msgstr "Beschrijf de temperatuur en geef aan dat deze oncomfortabel is."
 
 #: coglex/dynamic/classes.py:223
 msgid "Umbrella or Jacket?"
-msgstr ""
+msgstr "Paraplu of jas?"
 
 #: coglex/dynamic/classes.py:224
 msgid "Be Prepared"
-msgstr ""
+msgstr "Wees voorbereid"
 
 #: coglex/dynamic/classes.py:225
 msgid "Ask for weather gear when caught unprepared by the elements."
 msgstr ""
+"Vraag om weeruitrusting als je onvoorbereid door de elementen wordt betrapt."
 
 #: coglex/dynamic/classes.py:226
 msgid "Find an ATM"
-msgstr ""
+msgstr "Zoek een geldautomaat"
 
 #: coglex/dynamic/classes.py:227
 msgid "Where's the Cash?"
-msgstr ""
+msgstr "Waar is het geld?"
 
 #: coglex/dynamic/classes.py:228
 msgid "Ask where the nearest ATM or bank branch is located."
 msgstr ""
+"Vraag waar de dichtstbijzijnde geldautomaat of bankfiliaal zich bevindt."
 
 #: coglex/dynamic/classes.py:229
 msgid "Exchange Currency"
-msgstr ""
+msgstr "Valuta wisselen"
 
 #: coglex/dynamic/classes.py:230
 msgid "Swap Your Money"
-msgstr ""
+msgstr "Wissel uw geld"
 
 #: coglex/dynamic/classes.py:231
 msgid "Roleplay exchanging foreign currency at a bureau or bank."
-msgstr ""
+msgstr "Rollenspel vreemde valuta wisselen bij een bureau of bank."
 
 #: coglex/dynamic/classes.py:232
 msgid "Cash or Card?"
-msgstr ""
+msgstr "Contant of kaart?"
 
 #: coglex/dynamic/classes.py:233
 msgid "How Do You Pay?"
-msgstr ""
+msgstr "Hoe betaalt u?"
 
 #: coglex/dynamic/classes.py:234
 msgid "Ask or clarify whether a place accepts card or cash only."
 msgstr ""
+"Vraag of verduidelijk of een plaats alleen kaart of contant geld accepteert."
 
 #: coglex/dynamic/classes.py:235
 msgid "Coins & Change"
-msgstr ""
+msgstr "Munten en wisselgeld"
 
 #: coglex/dynamic/classes.py:236
 msgid "Count the Difference"
-msgstr ""
+msgstr "Tel het verschil"
 
 #: coglex/dynamic/classes.py:237
 msgid "Practice handling and understanding coins and small change."
-msgstr ""
+msgstr "Oefen met het hanteren en begrijpen van munten en kleingeld."
 
 #: coglex/dynamic/classes.py:238
 msgid "Banking Trouble"
-msgstr ""
+msgstr "Bankproblemen"
 
 #: coglex/dynamic/classes.py:239
 msgid "The Machine Won't Work"
-msgstr ""
+msgstr "De machine werkt niet"
 
 #: coglex/dynamic/classes.py:240
 msgid "Handle a basic banking problem like a card swallowed by an ATM."
 msgstr ""
+"Behandel een fundamenteel bankprobleem, zoals een kaart die door een "
+"geldautomaat wordt ingeslikt."
 
 #: coglex/dynamic/classes.py:241
 msgid "Morning Routine"
-msgstr ""
+msgstr "Ochtendroutine"
 
 #: coglex/dynamic/classes.py:242
 msgid "Start Your Day"
-msgstr ""
+msgstr "Begin uw dag"
 
 #: coglex/dynamic/classes.py:243
 msgid "Describe your morning from waking up to leaving the house."
 msgstr ""
+"Beschrijf uw ochtend vanaf het wakker worden tot het verlaten van het huis."
 
 #: coglex/dynamic/classes.py:244
 msgid "Getting There"
-msgstr ""
+msgstr "Hoe kom je daar?"
 
 #: coglex/dynamic/classes.py:245
 msgid "Your Daily Commute"
-msgstr ""
+msgstr "Uw dagelijkse woon-werkverkeer"
 
 #: coglex/dynamic/classes.py:246
 msgid "Talk about how you travel to work or school each day."
-msgstr ""
+msgstr "Praat over hoe u elke dag naar uw werk of school reist."
 
 #: coglex/dynamic/classes.py:247
 msgid "My Job"
-msgstr ""
+msgstr "Mijn baan"
 
 #: coglex/dynamic/classes.py:248
 msgid "What Do You Do?"
-msgstr ""
+msgstr "Wat doe je?"
 
 #: coglex/dynamic/classes.py:249
 msgid "Explain in simple terms what your job or study involves."
-msgstr ""
+msgstr "Leg in eenvoudige bewoordingen uit wat uw baan of studie inhoudt."
 
 #: coglex/dynamic/classes.py:250
 msgid "Evening Wind-Down"
-msgstr ""
+msgstr "Avondafkoeling"
 
 #: coglex/dynamic/classes.py:251
 msgid "End Your Day"
-msgstr ""
+msgstr "Beëindig uw dag"
 
 #: coglex/dynamic/classes.py:252
 msgid "Describe what you typically do to relax after work or school."
 msgstr ""
+"Beschrijf wat u doorgaans doet om te ontspannen na het werk of op school."
 
 #: coglex/dynamic/classes.py:253
 msgid "Weekend Plans"
-msgstr ""
+msgstr "Weekendplannen"
 
 #: coglex/dynamic/classes.py:254
 msgid "What Are You Up To?"
-msgstr ""
+msgstr "Wat ben je van plan?"
 
 #: coglex/dynamic/classes.py:255
 msgid "Talk about what you usually do or plan to do on weekends."
 msgstr ""
+"Praat over wat u gewoonlijk doet of van plan bent te doen in het weekend."
 
 #: coglex/dynamic/classes.py:256
 msgid "Frequency Words"
-msgstr ""
+msgstr "Frequentie Woorden"
 
 #: coglex/dynamic/classes.py:257
 msgid "How Often?"
-msgstr ""
+msgstr "Hoe vaak?"
 
 #: coglex/dynamic/classes.py:258
 msgid "Use adverbs of frequency to describe habits and routines accurately."
 msgstr ""
+"Gebruik bijwoorden van frequentie om gewoonten en routines nauwkeurig te "
+"beschrijven."
 
 #: coglex/dynamic/classes.py:259
 msgid "Rooms & Furniture"
-msgstr ""
+msgstr "Kamers & Meubilair"
 
 #: coglex/dynamic/classes.py:260
 msgid "Name Your Home"
-msgstr ""
+msgstr "Geef uw huis een naam"
 
 #: coglex/dynamic/classes.py:261
 msgid "Learn the names of rooms and key furniture items in a home."
-msgstr ""
+msgstr "Leer de namen van kamers en belangrijke meubelstukken in een huis."
 
 #: coglex/dynamic/classes.py:262
 msgid "Kitchen Appliances"
-msgstr ""
+msgstr "Keukenapparatuur"
 
 #: coglex/dynamic/classes.py:263
 msgid "Tools of the Kitchen"
-msgstr ""
+msgstr "Gereedschappen van de keuken"
 
 #: coglex/dynamic/classes.py:264
 msgid "Name and describe common kitchen appliances and their uses."
-msgstr ""
+msgstr "Noem en beschrijf gewone keukenapparatuur en hun toepassingen."
 
 #: coglex/dynamic/classes.py:265
 msgid "Cleaning & Chores"
-msgstr ""
+msgstr "Schoonmaken en klusjes"
 
 #: coglex/dynamic/classes.py:266 coglex/dynamic/classes.py:812
 msgid "Who Does What?"
-msgstr ""
+msgstr "Wie doet wat?"
 
 #: coglex/dynamic/classes.py:267
 msgid "Talk about household chores and who is responsible for them."
-msgstr ""
+msgstr "Praat over huishoudelijke taken en wie daarvoor verantwoordelijk is."
 
 #: coglex/dynamic/classes.py:268
 msgid "Find the Lost Item"
-msgstr ""
+msgstr "Vind het verloren voorwerp"
 
 #: coglex/dynamic/classes.py:269
 msgid "Where Did I Put It?"
-msgstr ""
+msgstr "Waar heb ik het neergezet?"
 
 #: coglex/dynamic/classes.py:270
 msgid "Describe where you last saw something and ask for help finding it."
 msgstr ""
+"Beschrijf waar je iets voor het laatst hebt gezien en vraag om hulp bij het "
+"vinden ervan."
 
 #: coglex/dynamic/classes.py:271
 msgid "Invite a Guest"
-msgstr ""
+msgstr "Nodig een gast uit"
 
 #: coglex/dynamic/classes.py:272
 msgid "Come Over!"
-msgstr ""
+msgstr "Kom langs!"
 
 #: coglex/dynamic/classes.py:273
 msgid "Practice inviting someone to your home and planning the visit."
 msgstr ""
+"Oefen met het uitnodigen van iemand bij u thuis en het plannen van het "
+"bezoek."
 
 #: coglex/dynamic/classes.py:274
 msgid "Rent & Bills"
-msgstr ""
+msgstr "Huur en rekeningen"
 
 #: coglex/dynamic/classes.py:275
 msgid "Cover the Costs"
-msgstr ""
+msgstr "Dek de kosten"
 
 #: coglex/dynamic/classes.py:276
 msgid "Discuss rent amounts utility bills and payment schedules."
-msgstr ""
+msgstr "Bespreek huurbedragen, energierekeningen en betalingsschema's."
 
 #: coglex/dynamic/classes.py:277
 msgid "Body Parts"
-msgstr ""
+msgstr "Lichaamsdelen"
 
 #: coglex/dynamic/classes.py:278
 msgid "Name Your Body"
-msgstr ""
+msgstr "Geef je lichaam een ​​naam"
 
 #: coglex/dynamic/classes.py:279
 msgid "Learn the essential vocabulary for parts of the human body."
-msgstr ""
+msgstr "Leer de essentiële woordenschat voor delen van het menselijk lichaam."
 
 #: coglex/dynamic/classes.py:280
 msgid "I Feel Sick"
-msgstr ""
+msgstr "Ik voel me ziek"
 
 #: coglex/dynamic/classes.py:281
 msgid "Describe Symptoms"
-msgstr ""
+msgstr "Beschrijf symptomen"
 
 #: coglex/dynamic/classes.py:282
 msgid "Describe common illness symptoms clearly to a doctor or pharmacist."
 msgstr ""
+"Beschrijf veelvoorkomende ziektesymptomen duidelijk aan een arts of "
+"apotheker."
 
 #: coglex/dynamic/classes.py:283
 msgid "At the Pharmacy"
-msgstr ""
+msgstr "Bij de apotheek"
 
 #: coglex/dynamic/classes.py:284
 msgid "Get Medicine"
-msgstr ""
+msgstr "Krijg medicijnen"
 
 #: coglex/dynamic/classes.py:285
 msgid "Roleplay asking a pharmacist for medicine or advice."
-msgstr ""
+msgstr "Rollenspel waarbij je een apotheker om medicijnen of advies vraagt."
 
 #: coglex/dynamic/classes.py:286
 msgid "Doctor's Visit"
-msgstr ""
+msgstr "Doktersbezoek"
 
 #: coglex/dynamic/classes.py:287
 msgid "See the Doctor"
-msgstr ""
+msgstr "Zie de dokter"
 
 #: coglex/dynamic/classes.py:288
 msgid "Simulate a full doctor's appointment from arrival to diagnosis."
-msgstr ""
+msgstr "Simuleer een volledige doktersafspraak, van aankomst tot diagnose."
 
 #: coglex/dynamic/classes.py:289
 msgid "Exercise & Sports"
-msgstr ""
+msgstr "Lichaamsbeweging en sport"
 
 #: coglex/dynamic/classes.py:290
 msgid "Stay Active"
-msgstr ""
+msgstr "Blijf actief"
 
 #: coglex/dynamic/classes.py:291
 msgid "Discuss physical activities sports and workout habits."
-msgstr ""
+msgstr "Bespreek fysieke activiteiten, sport en trainingsgewoonten."
 
 #: coglex/dynamic/classes.py:292
 msgid "Diet & Allergies"
-msgstr ""
+msgstr "Dieet en allergieën"
 
 #: coglex/dynamic/classes.py:293
 msgid "What Can You Eat?"
-msgstr ""
+msgstr "Wat kun je eten?"
 
 #: coglex/dynamic/classes.py:294
 msgid "Talk about dietary choices restrictions and food allergies."
 msgstr ""
+"Praat over beperkingen op het gebied van dieetkeuze en voedselallergieën."
 
 #: coglex/dynamic/classes.py:295
 msgid "Where Did You Go?"
-msgstr ""
+msgstr "Waar ben je heen gegaan?"
 
 #: coglex/dynamic/classes.py:296
 msgid "Talk About Your Trip"
-msgstr ""
+msgstr "Praat over uw reis"
 
 #: coglex/dynamic/classes.py:297
 msgid "Describe a past trip using simple past-tense phrases."
 msgstr ""
+"Beschrijf een reis uit het verleden met behulp van eenvoudige zinnen in de "
+"verleden tijd."
 
 #: coglex/dynamic/classes.py:298
 msgid "What Did You See?"
-msgstr ""
+msgstr "Wat heb je gezien?"
 
 #: coglex/dynamic/classes.py:299
 msgid "Describe the Sights"
-msgstr ""
+msgstr "Beschrijf de bezienswaardigheden"
 
 #: coglex/dynamic/classes.py:300
 msgid "Recall and describe places and sights from a past trip."
 msgstr ""
+"Herinner en beschrijf plaatsen en bezienswaardigheden van een eerdere reis."
 
 #: coglex/dynamic/classes.py:301
 msgid "What Did You Eat?"
-msgstr ""
+msgstr "Wat heb je gegeten?"
 
 #: coglex/dynamic/classes.py:302
 msgid "Taste the Memories"
-msgstr ""
+msgstr "Proef de herinneringen"
 
 #: coglex/dynamic/classes.py:303
 msgid "Talk about the food you tried on a previous trip."
-msgstr ""
+msgstr "Praat over het eten dat je tijdens een vorige reis hebt geprobeerd."
 
 #: coglex/dynamic/classes.py:304
 msgid "Trip Problems"
-msgstr ""
+msgstr "Reisproblemen"
 
 #: coglex/dynamic/classes.py:305
 msgid "When Things Go Wrong"
-msgstr ""
+msgstr "Als er dingen misgaan"
 
 #: coglex/dynamic/classes.py:306
 msgid "Describe challenges or mishaps that happened during a journey."
 msgstr ""
+"Beschrijf uitdagingen of ongelukken die tijdens een reis zijn gebeurd."
 
 #: coglex/dynamic/classes.py:307
 msgid "Show Your Photos"
-msgstr ""
+msgstr "Laat uw foto's zien"
 
 #: coglex/dynamic/classes.py:308
 msgid "Tell the Story"
-msgstr ""
+msgstr "Vertel het verhaal"
 
 #: coglex/dynamic/classes.py:309
 msgid "Describe what is happening in photos from a past trip."
-msgstr ""
+msgstr "Beschrijf wat er gebeurt op foto's van een eerdere reis."
 
 #: coglex/dynamic/classes.py:310
 msgid "Would You Go Back?"
-msgstr ""
+msgstr "Zou je teruggaan?"
 
 #: coglex/dynamic/classes.py:311
 msgid "Worth Returning?"
-msgstr ""
+msgstr "Waard om terug te keren?"
 
 #: coglex/dynamic/classes.py:312
 msgid "Discuss whether you would revisit a destination and why."
-msgstr ""
+msgstr "Bespreek of u een bestemming opnieuw zou bezoeken en waarom."
 
 #: coglex/dynamic/classes.py:313
 msgid "Open a Bank Account"
-msgstr ""
+msgstr "Open een bankrekening"
 
 #: coglex/dynamic/classes.py:314
 msgid "Get Set Up Locally"
-msgstr ""
+msgstr "Installeer lokaal"
 
 #: coglex/dynamic/classes.py:315
 msgid "Roleplay the process of opening a bank account in a new country."
 msgstr ""
+"Speel het proces van het openen van een bankrekening in een nieuw land na."
 
 #: coglex/dynamic/classes.py:316
 msgid "Residency & Visa"
-msgstr ""
+msgstr "Verblijfsvergunning en visum"
 
 #: coglex/dynamic/classes.py:317
 msgid "Your Legal Status"
-msgstr ""
+msgstr "Uw juridische status"
 
 #: coglex/dynamic/classes.py:318
 msgid "Explain your visa type and residency situation to an official."
-msgstr ""
+msgstr "Leg uw visumtype en verblijfssituatie uit aan een ambtenaar."
 
 #: coglex/dynamic/classes.py:319
 msgid "Government Forms"
-msgstr ""
+msgstr "Regeringsformulieren"
 
 #: coglex/dynamic/classes.py:320
 msgid "Fill It In"
-msgstr ""
+msgstr "Vul het in"
 
 #: coglex/dynamic/classes.py:321
 msgid "Learn the vocabulary needed to complete basic official documents."
 msgstr ""
+"Leer de woordenschat die nodig is om officiële basisdocumenten in te vullen."
 
 #: coglex/dynamic/classes.py:322
 msgid "Set Up Utilities"
-msgstr ""
+msgstr "Hulpprogramma's instellen"
 
 #: coglex/dynamic/classes.py:323
 msgid "Get Connected at Home"
-msgstr ""
+msgstr "Maak thuis verbinding"
 
 #: coglex/dynamic/classes.py:324
 msgid "Roleplay arranging internet water or electricity for a new home."
 msgstr ""
+"Rollenspel internet water of elektriciteit regelen voor een nieuwe woning."
 
 #: coglex/dynamic/classes.py:325
 msgid "Renew Your ID"
-msgstr ""
+msgstr "Vernieuw uw identiteitsbewijs"
 
 #: coglex/dynamic/classes.py:326
 msgid "Official Errand"
-msgstr ""
+msgstr "Officiële boodschap"
 
 #: coglex/dynamic/classes.py:327
 msgid "Practice asking how to renew an identity card or official document."
 msgstr ""
+"Oefen met het vragen hoe u een identiteitskaart of officieel document kunt "
+"vernieuwen."
 
 #: coglex/dynamic/classes.py:328
 msgid "Taxes & Fees"
-msgstr ""
+msgstr "Belastingen en toeslagen"
 
 #: coglex/dynamic/classes.py:329
 msgid "What Do I Owe?"
-msgstr ""
+msgstr "Wat ben ik verschuldigd?"
 
 #: coglex/dynamic/classes.py:330
 msgid "Ask about taxes admin fees or mandatory financial obligations."
 msgstr ""
+"Vraag naar belastingen, administratiekosten of verplichte financiële "
+"verplichtingen."
 
 #: coglex/dynamic/classes.py:331
 msgid "Get a Haircut"
-msgstr ""
+msgstr "Laat je knippen"
 
 #: coglex/dynamic/classes.py:332
 msgid "In the Chair"
-msgstr ""
+msgstr "In de stoel"
 
 #: coglex/dynamic/classes.py:333
 msgid "Describe the haircut you want and interact with a stylist."
-msgstr ""
+msgstr "Beschrijf het gewenste kapsel en communiceer met een stylist."
 
 #: coglex/dynamic/classes.py:334
 msgid "Dry Cleaner"
-msgstr ""
+msgstr "Stomerij"
 
 #: coglex/dynamic/classes.py:335
 msgid "Drop Off & Pick Up"
-msgstr ""
+msgstr "Inleveren en ophalen"
 
 #: coglex/dynamic/classes.py:336
 msgid "Roleplay dropping off clothes and asking about dry-cleaning services."
 msgstr ""
+"Rollenspel waarbij je kleding langsbrengt en vraagt ​​naar stomerijdiensten."
 
 #: coglex/dynamic/classes.py:337
 msgid "At the Tailor"
-msgstr ""
+msgstr "Bij de Kleermaker"
 
 #: coglex/dynamic/classes.py:338
 msgid "Adjust the Fit"
-msgstr ""
+msgstr "Pas de pasvorm aan"
 
 #: coglex/dynamic/classes.py:339
 msgid "Ask a tailor to make specific adjustments to your clothes."
 msgstr ""
+"Vraag een kleermaker om specifieke aanpassingen aan je kleding te maken."
 
 #: coglex/dynamic/classes.py:340
 msgid "Send a Package"
-msgstr ""
+msgstr "Verstuur een pakket"
 
 #: coglex/dynamic/classes.py:341
 msgid "At the Post Office"
-msgstr ""
+msgstr "Bij het postkantoor"
 
 #: coglex/dynamic/classes.py:342
 msgid "Roleplay sending a package and asking about delivery options."
 msgstr ""
+"Rollenspel om een ​​pakketje te versturen en te vragen naar "
+"bezorgmogelijkheden."
 
 #: coglex/dynamic/classes.py:343
 msgid "Join the Gym"
-msgstr ""
+msgstr "Sluit je aan bij de sportschool"
 
 #: coglex/dynamic/classes.py:344
 msgid "New Member"
-msgstr ""
+msgstr "Nieuw lid"
 
 #: coglex/dynamic/classes.py:345
 msgid "Inquire about and sign up for a gym membership at a local gym."
 msgstr ""
+"Informeer naar en meld u aan voor een sportschoollidmaatschap bij een "
+"plaatselijke sportschool."
 
 #: coglex/dynamic/classes.py:346
 msgid "Hire Help at Home"
-msgstr ""
+msgstr "Huur hulp aan huis in"
 
 #: coglex/dynamic/classes.py:347
 msgid "Fix It or Clean It"
-msgstr ""
+msgstr "Repareer het of maak het schoon"
 
 #: coglex/dynamic/classes.py:348
 msgid "Discuss hiring someone to repair or clean something in your home."
 msgstr ""
+"Bespreek het inhuren van iemand om iets in uw huis te repareren of schoon te"
+" maken."
 
 #: coglex/dynamic/classes.py:349
 msgid "Daily Commute"
-msgstr ""
+msgstr "Dagelijks woon-werkverkeer"
 
 #: coglex/dynamic/classes.py:350
 msgid "How Do You Get There?"
-msgstr ""
+msgstr "Hoe kom je daar?"
 
 #: coglex/dynamic/classes.py:351
 msgid "Describe how you travel to work and how long it takes."
-msgstr ""
+msgstr "Beschrijf hoe u naar uw werk reist en hoe lang het duurt."
 
 #: coglex/dynamic/classes.py:352
 msgid "Meet the Team"
-msgstr ""
+msgstr "Maak kennis met het team"
 
 #: coglex/dynamic/classes.py:353
 msgid "New at Work"
-msgstr ""
+msgstr "Nieuw op het werk"
 
 #: coglex/dynamic/classes.py:354
 msgid "Practice a natural self-introduction when starting a new job."
 msgstr ""
+"Oefen een natuurlijke zelfintroductie wanneer u aan een nieuwe baan begint."
 
 #: coglex/dynamic/classes.py:355
 msgid "Request Time Off"
-msgstr ""
+msgstr "Verlof aanvragen"
 
 #: coglex/dynamic/classes.py:356
 msgid "I Need a Day Off"
-msgstr ""
+msgstr "Ik heb een vrije dag nodig"
 
 #: coglex/dynamic/classes.py:357
 msgid "Learn how to politely ask for annual leave or sick leave."
-msgstr ""
+msgstr "Leer hoe u beleefd om jaarlijks verlof of ziekteverlof kunt vragen."
 
 #: coglex/dynamic/classes.py:358
 msgid "Report a Tech Problem"
-msgstr ""
+msgstr "Rapporteer een technisch probleem"
 
 #: coglex/dynamic/classes.py:359
 msgid "Something's Broken"
-msgstr ""
+msgstr "Er is iets kapot"
 
 #: coglex/dynamic/classes.py:360
 msgid "Report a common office equipment problem to a colleague or IT."
 msgstr ""
+"Meld een veelvoorkomend probleem met kantoorapparatuur aan een collega of "
+"IT."
 
 #: coglex/dynamic/classes.py:361
 msgid "Coffee Machine Chat"
-msgstr ""
+msgstr "Koffiemachine-chat"
 
 #: coglex/dynamic/classes.py:362
 msgid "Casual Office Talk"
-msgstr ""
+msgstr "Informeel kantoorgesprek"
 
 #: coglex/dynamic/classes.py:363
 msgid "Practice natural small talk with colleagues during a break."
-msgstr ""
+msgstr "Oefen tijdens een pauze een natuurlijk praatje met collega's."
 
 #: coglex/dynamic/classes.py:364
 msgid "My Job Responsibilities"
-msgstr ""
+msgstr "Mijn taakverantwoordelijkheden"
 
 #: coglex/dynamic/classes.py:365
 msgid "What I Actually Do"
-msgstr ""
+msgstr "Wat ik eigenlijk doe"
 
 #: coglex/dynamic/classes.py:366
 msgid "Explain in more detail what your specific work tasks involve."
-msgstr ""
+msgstr "Leg nader uit wat uw specifieke werktaken inhouden."
 
 #: coglex/dynamic/classes.py:367
 msgid "View an Apartment"
-msgstr ""
+msgstr "Bekijk een appartement"
 
 #: coglex/dynamic/classes.py:368
 msgid "Is This the One?"
-msgstr ""
+msgstr "Is dit de enige?"
 
 #: coglex/dynamic/classes.py:369
 msgid "Roleplay visiting a rental apartment and assessing it with questions."
 msgstr ""
+"Speel een rollenspel bij het bezoeken van een huurappartement en het "
+"beoordelen ervan met vragen."
 
 #: coglex/dynamic/classes.py:370
 msgid "Questions for the Landlord"
-msgstr ""
+msgstr "Vragen voor de verhuurder"
 
 #: coglex/dynamic/classes.py:371
 msgid "Know Before You Sign"
-msgstr ""
+msgstr "Weet het voordat u tekent"
 
 #: coglex/dynamic/classes.py:372
 msgid "Ask a landlord important questions about a rental property."
-msgstr ""
+msgstr "Stel een verhuurder belangrijke vragen over een huurwoning."
 
 #: coglex/dynamic/classes.py:373
 msgid "Buy New Furniture"
-msgstr ""
+msgstr "Koop nieuw meubilair"
 
 #: coglex/dynamic/classes.py:374
 msgid "Furnish Your Place"
-msgstr ""
+msgstr "Richt uw plaats in"
 
 #: coglex/dynamic/classes.py:375
 msgid "Discuss buying and choosing furniture for a new home."
-msgstr ""
+msgstr "Bespreek het kopen en kiezen van meubels voor een nieuw huis."
 
 #: coglex/dynamic/classes.py:376
 msgid "Meet the Neighbors"
-msgstr ""
+msgstr "Maak kennis met de buren"
 
 #: coglex/dynamic/classes.py:377
 msgid "Say Hello Next Door"
-msgstr ""
+msgstr "Zeg hallo naast de deur"
 
 #: coglex/dynamic/classes.py:378
 msgid "Introduce yourself to neighbors in a natural friendly way."
 msgstr ""
+"Stel jezelf op een natuurlijke, vriendelijke manier voor aan je buren."
 
 #: coglex/dynamic/classes.py:379
 msgid "Neighborhood Rules"
-msgstr ""
+msgstr "Buurtregels"
 
 #: coglex/dynamic/classes.py:380
 msgid "Know Your Area"
-msgstr ""
+msgstr "Ken uw gebied"
 
 #: coglex/dynamic/classes.py:381
 msgid "Ask about local safety norms and building or street rules."
-msgstr ""
+msgstr "Vraag naar lokale veiligheidsnormen en bouw- of straatregels."
 
 #: coglex/dynamic/classes.py:382
 msgid "Trash & Recycling"
-msgstr ""
+msgstr "Afval en recycling"
 
 #: coglex/dynamic/classes.py:383
 msgid "Keep It Clean"
-msgstr ""
+msgstr "Houd het schoon"
 
 #: coglex/dynamic/classes.py:384
 msgid "Learn the vocabulary for waste disposal and recycling systems."
-msgstr ""
+msgstr "Leer de woordenschat voor afvalverwerkings- en recyclingsystemen."
 
 #: coglex/dynamic/classes.py:385
 msgid "Favorite Sports & Teams"
-msgstr ""
+msgstr "Favoriete sporten en teams"
 
 #: coglex/dynamic/classes.py:386
 msgid "Who Do You Support?"
-msgstr ""
+msgstr "Wie steun jij?"
 
 #: coglex/dynamic/classes.py:387
 msgid "Talk about your favorite sport team and how you follow it."
-msgstr ""
+msgstr "Praat over je favoriete sportteam en hoe je het volgt."
 
 #: coglex/dynamic/classes.py:388
 msgid "Word Puzzles & Games"
-msgstr ""
+msgstr "Woordpuzzels en spellen"
 
 #: coglex/dynamic/classes.py:389
 msgid "Play to Learn"
-msgstr ""
+msgstr "Speel om te leren"
 
 #: coglex/dynamic/classes.py:390
 msgid "Discuss playing language-based digital games as a learning tool."
 msgstr ""
+"Bespreek het spelen van op taal gebaseerde digitale spellen als leermiddel."
 
 #: coglex/dynamic/classes.py:391
 msgid "My Side Project"
-msgstr ""
+msgstr "Mijn zijproject"
 
 #: coglex/dynamic/classes.py:392
 msgid "What Are You Building?"
-msgstr ""
+msgstr "Wat ben je aan het bouwen?"
 
 #: coglex/dynamic/classes.py:393
 msgid "Describe a personal project you are working on outside of work."
-msgstr ""
+msgstr "Beschrijf een persoonlijk project waaraan u buiten uw werk werkt."
 
 #: coglex/dynamic/classes.py:394 coglex/dynamic/classes.py:523
 msgid "Outdoor Activities"
-msgstr ""
+msgstr "Buitenactiviteiten"
 
 #: coglex/dynamic/classes.py:395
 msgid "Get Outside"
-msgstr ""
+msgstr "Ga naar buiten"
 
 #: coglex/dynamic/classes.py:396
 msgid "Talk about hiking camping or other outdoor activities you enjoy."
 msgstr ""
+"Praat over wandelen, kamperen of andere buitenactiviteiten die u leuk vindt."
 
 #: coglex/dynamic/classes.py:397
 msgid "Music Preferences"
-msgstr ""
+msgstr "Muziekvoorkeuren"
 
 #: coglex/dynamic/classes.py:398
 msgid "What Do You Listen To?"
-msgstr ""
+msgstr "Waar luister je naar?"
 
 #: coglex/dynamic/classes.py:399
 msgid "Discuss your favorite music genres artists and listening habits."
-msgstr ""
+msgstr "Bespreek uw favoriete muziekgenres, artiesten en luistergewoonten."
 
 #: coglex/dynamic/classes.py:400
 msgid "Recommend a Hobby"
-msgstr ""
+msgstr "Beveel een hobby aan"
 
 #: coglex/dynamic/classes.py:401
 msgid "Try This!"
-msgstr ""
+msgstr "Probeer dit!"
 
 #: coglex/dynamic/classes.py:402
 msgid "Suggest a hobby you love to a friend and explain why they'd enjoy it."
 msgstr ""
+"Stel een hobby voor die je leuk vindt aan een vriend en leg uit waarom hij "
+"of zij ervan zou genieten."
 
 #: coglex/dynamic/classes.py:403
 msgid "Invite Friends Out"
-msgstr ""
+msgstr "Nodig vrienden uit"
 
 #: coglex/dynamic/classes.py:404
 msgid "Weekend Plans?"
-msgstr ""
+msgstr "Weekendplannen?"
 
 #: coglex/dynamic/classes.py:405
 msgid "Plan and suggest a weekend outing with a group of friends."
-msgstr ""
+msgstr "Plan en stel een weekendje weg met een groep vrienden voor."
 
 #: coglex/dynamic/classes.py:406
 msgid "Accept or Decline"
-msgstr ""
+msgstr "Accepteren of weigeren"
 
 #: coglex/dynamic/classes.py:407
 msgid "In or Out?"
-msgstr ""
+msgstr "In of uit?"
 
 #: coglex/dynamic/classes.py:408
 msgid "Respond to a social invitation gracefully whether yes or no."
 msgstr ""
+"Reageer op een elegante manier op een sociale uitnodiging, of het nu ja of "
+"nee is."
 
 #: coglex/dynamic/classes.py:409
 msgid "Split the Bill"
-msgstr ""
+msgstr "Splits de rekening"
 
 #: coglex/dynamic/classes.py:410
 msgid "Who Owes What?"
-msgstr ""
+msgstr "Wie is wat verschuldigd?"
 
 #: coglex/dynamic/classes.py:411
 msgid "Navigate dividing a restaurant bill between multiple people."
 msgstr ""
+"Navigeer door het verdelen van een restaurantrekening over meerdere mensen."
 
 #: coglex/dynamic/classes.py:412
 msgid "Dietary Restrictions"
-msgstr ""
+msgstr "Dieetbeperkingen"
 
 #: coglex/dynamic/classes.py:413
 msgid "Can Everyone Eat?"
-msgstr ""
+msgstr "Kan iedereen eten?"
 
 #: coglex/dynamic/classes.py:414
 msgid "Talk about food needs for a group when planning a meal out."
 msgstr ""
+"Praat over de voedselbehoeften van een groep als u een maaltijd plant."
 
 #: coglex/dynamic/classes.py:415
 msgid "Introduce Two People"
-msgstr ""
+msgstr "Stel twee mensen voor"
 
 #: coglex/dynamic/classes.py:416
 msgid "You Two Should Meet"
-msgstr ""
+msgstr "Jullie twee zouden elkaar moeten ontmoeten"
 
 #: coglex/dynamic/classes.py:417
 msgid "Practice a natural third-party introduction between two strangers."
 msgstr ""
+"Oefen een natuurlijke introductie door een derde partij tussen twee "
+"vreemden."
 
 #: coglex/dynamic/classes.py:418
 msgid "Congratulations!"
-msgstr ""
+msgstr "Gefeliciteerd!"
 
 #: coglex/dynamic/classes.py:419
 msgid "Celebrate a Win"
@@ -1696,8 +1797,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:420
 msgid ""
-"Express congratulations warmly for life events like birthdays or "
-"promotions."
+"Express congratulations warmly for life events like birthdays or promotions."
 msgstr ""
 
 #: coglex/dynamic/classes.py:421
@@ -1817,7 +1917,8 @@ msgid "Lights Out"
 msgstr ""
 
 #: coglex/dynamic/classes.py:450
-msgid "Handle a power cut situation and communicate with neighbors or utilities."
+msgid ""
+"Handle a power cut situation and communicate with neighbors or utilities."
 msgstr ""
 
 #: coglex/dynamic/classes.py:451
@@ -1925,7 +2026,8 @@ msgid "Where to Next?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:477
-msgid "Discuss and plan an upcoming trip including destination and activities."
+msgid ""
+"Discuss and plan an upcoming trip including destination and activities."
 msgstr ""
 
 #: coglex/dynamic/classes.py:478
@@ -1961,7 +2063,8 @@ msgid "Where Are You Headed?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:486
-msgid "Talk about professional ambitions and what you aim to achieve next year."
+msgid ""
+"Talk about professional ambitions and what you aim to achieve next year."
 msgstr ""
 
 #: coglex/dynamic/classes.py:487
@@ -2071,7 +2174,8 @@ msgid "What Are You Watching?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:513
-msgid "Discuss your favorite films and shows with opinions and recommendations."
+msgid ""
+"Discuss your favorite films and shows with opinions and recommendations."
 msgstr ""
 
 #: coglex/dynamic/classes.py:514
@@ -2188,8 +2292,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:543
 msgid ""
-"Practice navigating and resolving disagreements with someone you care "
-"about."
+"Practice navigating and resolving disagreements with someone you care about."
 msgstr ""
 
 #: coglex/dynamic/classes.py:544
@@ -2201,7 +2304,8 @@ msgid "Let's Celebrate!"
 msgstr ""
 
 #: coglex/dynamic/classes.py:546
-msgid "Organize a social event by discussing guest lists themes and logistics."
+msgid ""
+"Organize a social event by discussing guest lists themes and logistics."
 msgstr ""
 
 #: coglex/dynamic/classes.py:547
@@ -2500,8 +2604,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:621
 msgid ""
-"Discuss a recent non-political news event with your conversational "
-"partner."
+"Discuss a recent non-political news event with your conversational partner."
 msgstr ""
 
 #: coglex/dynamic/classes.py:622
@@ -2645,7 +2748,8 @@ msgid "What's Your Training?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:657
-msgid "Describe a detailed exercise routine including sets reps and scheduling."
+msgid ""
+"Describe a detailed exercise routine including sets reps and scheduling."
 msgstr ""
 
 #: coglex/dynamic/classes.py:658 coglex/templates/settings.html:280
@@ -2669,7 +2773,8 @@ msgid "What Do You Eat?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:663
-msgid "Explain the principles and reasoning behind a specific dietary lifestyle."
+msgid ""
+"Explain the principles and reasoning behind a specific dietary lifestyle."
 msgstr ""
 
 #: coglex/dynamic/classes.py:664
@@ -2705,7 +2810,8 @@ msgid "Keep Going!"
 msgstr ""
 
 #: coglex/dynamic/classes.py:672
-msgid "Discuss personal strategies for maintaining motivation in life and work."
+msgid ""
+"Discuss personal strategies for maintaining motivation in life and work."
 msgstr ""
 
 #: coglex/dynamic/classes.py:673
@@ -2729,7 +2835,8 @@ msgid "What Do I Bring?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:678
-msgid "Discuss the rules and expectations around giving gifts in your culture."
+msgid ""
+"Discuss the rules and expectations around giving gifts in your culture."
 msgstr ""
 
 #: coglex/dynamic/classes.py:679
@@ -2798,8 +2905,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:696
 msgid ""
-"Diplomatically complain about a dish or service at a fine dining "
-"restaurant."
+"Diplomatically complain about a dish or service at a fine dining restaurant."
 msgstr ""
 
 #: coglex/dynamic/classes.py:697
@@ -2859,7 +2965,8 @@ msgid "Where Does It Go?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:711
-msgid "Share and compare practical strategies for cutting costs and saving more."
+msgid ""
+"Share and compare practical strategies for cutting costs and saving more."
 msgstr ""
 
 #: coglex/dynamic/classes.py:712
@@ -3016,7 +3123,8 @@ msgid "Your Biggest Win"
 msgstr ""
 
 #: coglex/dynamic/classes.py:750
-msgid "Share and reflect on something you accomplished that made you truly proud."
+msgid ""
+"Share and reflect on something you accomplished that made you truly proud."
 msgstr ""
 
 #: coglex/dynamic/classes.py:751
@@ -3028,7 +3136,8 @@ msgid "Everything Changed"
 msgstr ""
 
 #: coglex/dynamic/classes.py:753
-msgid "Describe a significant life event that altered your path or perspective."
+msgid ""
+"Describe a significant life event that altered your path or perspective."
 msgstr ""
 
 #: coglex/dynamic/classes.py:754
@@ -3148,7 +3257,8 @@ msgid "Why I Left"
 msgstr ""
 
 #: coglex/dynamic/classes.py:783
-msgid "Explain your reasoning for removing a social media app from your phone."
+msgid ""
+"Explain your reasoning for removing a social media app from your phone."
 msgstr ""
 
 #: coglex/dynamic/classes.py:784
@@ -3160,7 +3270,8 @@ msgid "Who's Watching You?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:786
-msgid "Discuss the risks of sharing personal data online and how to stay safe."
+msgid ""
+"Discuss the risks of sharing personal data online and how to stay safe."
 msgstr ""
 
 #: coglex/dynamic/classes.py:787
@@ -3292,7 +3403,8 @@ msgid "Explain Yourself"
 msgstr ""
 
 #: coglex/dynamic/classes.py:819
-msgid "Clearly explain your travel purpose and status to an immigration officer."
+msgid ""
+"Clearly explain your travel purpose and status to an immigration officer."
 msgstr ""
 
 #: coglex/dynamic/classes.py:820
@@ -3328,7 +3440,8 @@ msgid "Who Do I Ask?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:828
-msgid "Roleplay calling a public information hotline with a specific question."
+msgid ""
+"Roleplay calling a public information hotline with a specific question."
 msgstr ""
 
 #: coglex/dynamic/classes.py:829
@@ -3348,7 +3461,8 @@ msgid "Escalate Calmly"
 msgstr ""
 
 #: coglex/dynamic/classes.py:834
-msgid "Practice assertively escalating a complaint to a supervisor or manager."
+msgid ""
+"Practice assertively escalating a complaint to a supervisor or manager."
 msgstr ""
 
 #: coglex/dynamic/classes.py:835
@@ -3360,7 +3474,8 @@ msgid "How Would You Spend It?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:837
-msgid "Discuss in detail what you would do if you suddenly became very wealthy."
+msgid ""
+"Discuss in detail what you would do if you suddenly became very wealthy."
 msgstr ""
 
 #: coglex/dynamic/classes.py:838
@@ -3384,7 +3499,8 @@ msgid "What If It Went Differently?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:843
-msgid "Explore what might have happened if a key historical event had changed."
+msgid ""
+"Explore what might have happened if a key historical event had changed."
 msgstr ""
 
 #: coglex/dynamic/classes.py:844
@@ -3396,7 +3512,8 @@ msgid "One Do-Over"
 msgstr ""
 
 #: coglex/dynamic/classes.py:846
-msgid "Reflect on a single past choice you would change and explore the impact."
+msgid ""
+"Reflect on a single past choice you would change and explore the impact."
 msgstr ""
 
 #: coglex/dynamic/classes.py:847
@@ -3408,7 +3525,8 @@ msgid "The Right Thing to Do?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:849
-msgid "Respond to a morally complex hypothetical scenario with your reasoning."
+msgid ""
+"Respond to a morally complex hypothetical scenario with your reasoning."
 msgstr ""
 
 #: coglex/dynamic/classes.py:850
@@ -3420,7 +3538,8 @@ msgid "What's Coming?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:852
-msgid "Speculate and debate what society and daily life will look like in 2075."
+msgid ""
+"Speculate and debate what society and daily life will look like in 2075."
 msgstr ""
 
 #: coglex/dynamic/classes.py:853
@@ -3432,7 +3551,8 @@ msgid "You Can't Miss It"
 msgstr ""
 
 #: coglex/dynamic/classes.py:855
-msgid "Describe a route using landmarks and distance rather than street names."
+msgid ""
+"Describe a route using landmarks and distance rather than street names."
 msgstr ""
 
 #: coglex/dynamic/classes.py:856
@@ -3478,7 +3598,8 @@ msgid "I'm Torn"
 msgstr ""
 
 #: coglex/dynamic/classes.py:867
-msgid "Practice asking for and receiving advice on a genuinely tough decision."
+msgid ""
+"Practice asking for and receiving advice on a genuinely tough decision."
 msgstr ""
 
 #: coglex/dynamic/classes.py:868
@@ -3552,7 +3673,8 @@ msgid "Money Makes the World Go Round"
 msgstr ""
 
 #: coglex/dynamic/classes.py:885
-msgid "Discuss basic economic concepts like inflation unemployment and growth."
+msgid ""
+"Discuss basic economic concepts like inflation unemployment and growth."
 msgstr ""
 
 #: coglex/dynamic/classes.py:886
@@ -3577,8 +3699,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:891
 msgid ""
-"Use precise language to cast doubt question claims or challenge "
-"assumptions."
+"Use precise language to cast doubt question claims or challenge assumptions."
 msgstr ""
 
 #: coglex/dynamic/classes.py:892
@@ -3590,7 +3711,8 @@ msgid "We'll Never Agree"
 msgstr ""
 
 #: coglex/dynamic/classes.py:894
-msgid "Navigate a conversation where both sides hold firmly to opposing views."
+msgid ""
+"Navigate a conversation where both sides hold firmly to opposing views."
 msgstr ""
 
 #: coglex/dynamic/classes.py:895
@@ -3626,7 +3748,8 @@ msgid "The Road Not Taken"
 msgstr ""
 
 #: coglex/dynamic/classes.py:903
-msgid "Reflect on regret and explore the psychology of counterfactual thinking."
+msgid ""
+"Reflect on regret and explore the psychology of counterfactual thinking."
 msgstr ""
 
 #: coglex/dynamic/classes.py:904
@@ -3638,7 +3761,8 @@ msgid "What Would You Tell Them?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:906
-msgid "Roleplay offering nuanced emotional support and advice to a close friend."
+msgid ""
+"Roleplay offering nuanced emotional support and advice to a close friend."
 msgstr ""
 
 #: coglex/dynamic/classes.py:907
@@ -3662,7 +3786,8 @@ msgid "Do You Show It?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:912
-msgid "Explore how different cultures express and interpret emotions differently."
+msgid ""
+"Explore how different cultures express and interpret emotions differently."
 msgstr ""
 
 #: coglex/dynamic/classes.py:913
@@ -3686,7 +3811,8 @@ msgid "Making It Right"
 msgstr ""
 
 #: coglex/dynamic/classes.py:918
-msgid "Craft and deliver a genuine heartfelt apology in a difficult situation."
+msgid ""
+"Craft and deliver a genuine heartfelt apology in a difficult situation."
 msgstr ""
 
 #: coglex/dynamic/classes.py:919
@@ -3699,8 +3825,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:921
 msgid ""
-"Interpret and discuss the meaning and emotion behind a piece of visual "
-"art."
+"Interpret and discuss the meaning and emotion behind a piece of visual art."
 msgstr ""
 
 #: coglex/dynamic/classes.py:922
@@ -3713,8 +3838,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:924
 msgid ""
-"Discuss the key historical events that shaped your target language "
-"country."
+"Discuss the key historical events that shaped your target language country."
 msgstr ""
 
 #: coglex/dynamic/classes.py:925
@@ -3738,7 +3862,8 @@ msgid "Buildings Tell Stories"
 msgstr ""
 
 #: coglex/dynamic/classes.py:930
-msgid "Discuss notable architecture styles and what they reveal about a culture."
+msgid ""
+"Discuss notable architecture styles and what they reveal about a culture."
 msgstr ""
 
 #: coglex/dynamic/classes.py:931
@@ -3822,7 +3947,8 @@ msgid "Say It Without Hurting"
 msgstr ""
 
 #: coglex/dynamic/classes.py:951
-msgid "Deliver performance feedback that is honest but respectful and helpful."
+msgid ""
+"Deliver performance feedback that is honest but respectful and helpful."
 msgstr ""
 
 #: coglex/dynamic/classes.py:952
@@ -3846,7 +3972,8 @@ msgid "Manage the Drama"
 msgstr ""
 
 #: coglex/dynamic/classes.py:957
-msgid "Address and defuse workplace tension or rumor-spreading professionally."
+msgid ""
+"Address and defuse workplace tension or rumor-spreading professionally."
 msgstr ""
 
 #: coglex/dynamic/classes.py:958
@@ -3858,7 +3985,8 @@ msgid "Are You Okay at Work?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:960
-msgid "Have an honest conversation about overwork stress and boundaries at work."
+msgid ""
+"Have an honest conversation about overwork stress and boundaries at work."
 msgstr ""
 
 #: coglex/dynamic/classes.py:961
@@ -3962,7 +4090,8 @@ msgid "Creepy or Clever?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:987
-msgid "Examine the ethical implications of data-driven personalized advertising."
+msgid ""
+"Examine the ethical implications of data-driven personalized advertising."
 msgstr ""
 
 #: coglex/dynamic/classes.py:988
@@ -4052,7 +4181,8 @@ msgid "Who Gets the Real Experience?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1008
-msgid "Compare the experience of living in a country as an expat versus a local."
+msgid ""
+"Compare the experience of living in a country as an expat versus a local."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1009
@@ -4102,7 +4232,8 @@ msgid "Rich and Poor"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1020
-msgid "Analyze the growing economic inequality between different social groups."
+msgid ""
+"Analyze the growing economic inequality between different social groups."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1021
@@ -4127,8 +4258,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1026
 msgid ""
-"Discuss the role effectiveness and limits of protest in a modern "
-"democracy."
+"Discuss the role effectiveness and limits of protest in a modern democracy."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1027
@@ -4177,8 +4307,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1038
 msgid ""
-"Propose your agenda as a hypothetical city mayor solving real local "
-"issues."
+"Propose your agenda as a hypothetical city mayor solving real local issues."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1039
@@ -4215,8 +4344,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1047
 msgid ""
-"Debate whether reality television is exploitative or harmless "
-"entertainment."
+"Debate whether reality television is exploitative or harmless entertainment."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1048
@@ -4229,8 +4357,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1050
 msgid ""
-"Discuss the phenomenon of public cancellation and its cultural "
-"implications."
+"Discuss the phenomenon of public cancellation and its cultural implications."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1051
@@ -4242,7 +4369,8 @@ msgid "Worth Reading?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1053
-msgid "Critically evaluate a controversial piece of writing or journalistic work."
+msgid ""
+"Critically evaluate a controversial piece of writing or journalistic work."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1054
@@ -4266,7 +4394,8 @@ msgid "Is Real News Dead?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1059
-msgid "Debate the causes and consequences of declining traditional journalism."
+msgid ""
+"Debate the causes and consequences of declining traditional journalism."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1060
@@ -4317,8 +4446,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1071
 msgid ""
-"Critically discuss our cultural obsession with output efficiency and "
-"hustle."
+"Critically discuss our cultural obsession with output efficiency and hustle."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1072
@@ -4330,7 +4458,8 @@ msgid "Selling Insecurity?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1074
-msgid "Examine the ethics and impact of the multi-billion dollar diet industry."
+msgid ""
+"Examine the ethics and impact of the multi-billion dollar diet industry."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1075
@@ -4355,8 +4484,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1080
 msgid ""
-"Practice communicating a complex long-term health condition to a "
-"specialist."
+"Practice communicating a complex long-term health condition to a specialist."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1081
@@ -4369,8 +4497,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1083
 msgid ""
-"Analyze the neurological and psychological effects of excessive screen "
-"use."
+"Analyze the neurological and psychological effects of excessive screen use."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1084
@@ -4394,7 +4521,8 @@ msgid "This Is My Limit"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1089
-msgid "Practice assertively communicating personal boundaries to close family."
+msgid ""
+"Practice assertively communicating personal boundaries to close family."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1090
@@ -4407,8 +4535,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1092
 msgid ""
-"Roleplay a difficult conversation confronting a friend over a real "
-"betrayal."
+"Roleplay a difficult conversation confronting a friend over a real betrayal."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1093
@@ -4444,7 +4571,8 @@ msgid "Not Everything Is Fine"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1101
-msgid "Examine how relentless positivity can invalidate genuine emotional pain."
+msgid ""
+"Examine how relentless positivity can invalidate genuine emotional pain."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1102
@@ -4456,7 +4584,8 @@ msgid "I Really Got That Wrong"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1104
-msgid "Craft a sincere and specific apology for a serious interpersonal mistake."
+msgid ""
+"Craft a sincere and specific apology for a serious interpersonal mistake."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1105
@@ -4478,7 +4607,8 @@ msgid "Can We Get Past This?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1110
-msgid "Discuss what it takes to genuinely rebuild trust after a major mistake."
+msgid ""
+"Discuss what it takes to genuinely rebuild trust after a major mistake."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1111
@@ -4502,7 +4632,8 @@ msgid "Who's Tracking You?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1116
-msgid "Examine the trade-off between digital convenience and personal privacy."
+msgid ""
+"Examine the trade-off between digital convenience and personal privacy."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1117
@@ -4527,8 +4658,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1122
 msgid ""
-"Discuss the ethical and social implications of enhancing the human body "
-"with tech."
+"Discuss the ethical and social implications of enhancing the human body with"
+" tech."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1123
@@ -4606,7 +4737,8 @@ msgid "When Everything Goes Wrong"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1140
-msgid "Tell a story where one bad thing led to another in a chain of misfortune."
+msgid ""
+"Tell a story where one bad thing led to another in a chain of misfortune."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1141
@@ -4618,7 +4750,8 @@ msgid "You Won't Believe Who I Met"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1143
-msgid "Narrate a memorable strange or surreal encounter with an unusual person."
+msgid ""
+"Narrate a memorable strange or surreal encounter with an unusual person."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1144
@@ -4668,7 +4801,8 @@ msgid "Did That Really Happen?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1155
-msgid "Tell a gripping ghost story or local urban legend with dramatic effect."
+msgid ""
+"Tell a gripping ghost story or local urban legend with dramatic effect."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1156
@@ -4681,8 +4815,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1158
 msgid ""
-"Take a completely ordinary event and retell it with hilarious "
-"exaggeration."
+"Take a completely ordinary event and retell it with hilarious exaggeration."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1159
@@ -4706,7 +4839,8 @@ msgid "Why Does That Law Exist?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1164
-msgid "Articulate the reasoning behind a law that many people find questionable."
+msgid ""
+"Articulate the reasoning behind a law that many people find questionable."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1165
@@ -4756,7 +4890,8 @@ msgid "Where's the Line?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1176
-msgid "Debate where the boundary between free expression and harmful speech lies."
+msgid ""
+"Debate where the boundary between free expression and harmful speech lies."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1177
@@ -4768,7 +4903,8 @@ msgid "Do You Really Own It?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1179
-msgid "Question whether consumers truly own the digital content they purchase."
+msgid ""
+"Question whether consumers truly own the digital content they purchase."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1180
@@ -4819,8 +4955,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1191
 msgid ""
-"Debate the long-term financial and lifestyle trade-offs of renting versus"
-" owning."
+"Debate the long-term financial and lifestyle trade-offs of renting versus "
+"owning."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1192
@@ -4833,8 +4969,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1194
 msgid ""
-"Explore the moral questions around accumulation and use of personal "
-"wealth."
+"Explore the moral questions around accumulation and use of personal wealth."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1195
@@ -4846,7 +4981,8 @@ msgid "Protect Yourself"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1197
-msgid "Discuss how insurance and risk management protect your financial future."
+msgid ""
+"Discuss how insurance and risk management protect your financial future."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1198
@@ -4859,8 +4995,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1200
 msgid ""
-"Explain the mechanics of a financial scam so others can recognize and "
-"avoid it."
+"Explain the mechanics of a financial scam so others can recognize and avoid "
+"it."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1201
@@ -4886,7 +5022,8 @@ msgid "The Long Game"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1206
-msgid "Discuss strategies for building financial security for the distant future."
+msgid ""
+"Discuss strategies for building financial security for the distant future."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1207
@@ -4950,7 +5087,8 @@ msgid "What's the Point?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1221
-msgid "Explore different philosophical answers to the question of life's purpose."
+msgid ""
+"Explore different philosophical answers to the question of life's purpose."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1222
@@ -4962,7 +5100,8 @@ msgid "Would You Do It?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1224
-msgid "Debate the ethical and personal consequences of removing a painful memory."
+msgid ""
+"Debate the ethical and personal consequences of removing a painful memory."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1225
@@ -4974,7 +5113,8 @@ msgid "Is Anything Objective?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1227
-msgid "Explore the idea that truth can differ meaningfully between individuals."
+msgid ""
+"Explore the idea that truth can differ meaningfully between individuals."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1228
@@ -4986,7 +5126,8 @@ msgid "One Small Choice"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1230
-msgid "Trace how a tiny past decision led to major unexpected life consequences."
+msgid ""
+"Trace how a tiny past decision led to major unexpected life consequences."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1231
@@ -4999,8 +5140,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1233
 msgid ""
-"Practice delivering direct honest feedback to a friend who has acted "
-"badly."
+"Practice delivering direct honest feedback to a friend who has acted badly."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1234
@@ -5058,7 +5198,8 @@ msgid "Exit a Toxic Space"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1248
-msgid "Gracefully remove yourself from a conversation or space that is harmful."
+msgid ""
+"Gracefully remove yourself from a conversation or space that is harmful."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1249
@@ -5094,7 +5235,8 @@ msgid "Are They Serious?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1257
-msgid "Learn to recognize and correctly interpret mild sarcasm in everyday talk."
+msgid ""
+"Learn to recognize and correctly interpret mild sarcasm in everyday talk."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1258
@@ -5107,8 +5249,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1260
 msgid ""
-"Use humor about your own flaws in a way that's charming not self-"
-"defeating."
+"Use humor about your own flaws in a way that's charming not self-defeating."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1261
@@ -5120,7 +5261,8 @@ msgid "Why Did That Land?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1263
-msgid "Analyze the mechanics and cultural context that make a specific joke work."
+msgid ""
+"Analyze the mechanics and cultural context that make a specific joke work."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1264
@@ -5147,8 +5289,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1269
 msgid ""
-"Identify and discuss irony in situations that are simultaneously comic "
-"and tragic."
+"Identify and discuss irony in situations that are simultaneously comic and "
+"tragic."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1270
@@ -5175,8 +5317,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1275
 msgid ""
-"Deliver a joke or observation with a completely neutral tone and "
-"expression."
+"Deliver a joke or observation with a completely neutral tone and expression."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1276
@@ -5201,8 +5342,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1281
 msgid ""
-"Explain a culturally specific concept that has no direct English "
-"equivalent."
+"Explain a culturally specific concept that has no direct English equivalent."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1282
@@ -5223,8 +5363,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1287
 msgid ""
-"Debate when adopting elements of another culture crosses into "
-"appropriation."
+"Debate when adopting elements of another culture crosses into appropriation."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1288
@@ -5236,7 +5375,8 @@ msgid "Words Change How We Think"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1290
-msgid "Explore the Sapir-Whorf hypothesis and how language influences perception."
+msgid ""
+"Explore the Sapir-Whorf hypothesis and how language influences perception."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1291
@@ -5248,7 +5388,8 @@ msgid "What's Acceptable Here?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1293
-msgid "Discuss how norms around respectful language vary by region and culture."
+msgid ""
+"Discuss how norms around respectful language vary by region and culture."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1294
@@ -5286,7 +5427,8 @@ msgid "Lost in Translation"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1302
-msgid "Explore why perfect translation between languages is nearly impossible."
+msgid ""
+"Explore why perfect translation between languages is nearly impossible."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1303
@@ -5313,8 +5455,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1308
 msgid ""
-"Explore our cosmic position and the philosophical weight of a vast "
-"universe."
+"Explore our cosmic position and the philosophical weight of a vast universe."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1309
@@ -5353,8 +5494,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1317
 msgid ""
-"Explore how evolutionary history shapes modern human behavior and "
-"instincts."
+"Explore how evolutionary history shapes modern human behavior and instincts."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1318
@@ -5380,7 +5520,8 @@ msgid "How Do They Do It?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1323
-msgid "Discuss how humans and animals survive in deserts tundras or deep caves."
+msgid ""
+"Discuss how humans and animals survive in deserts tundras or deep caves."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1324
@@ -5407,8 +5548,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1329
 msgid ""
-"Take a widely rejected position and construct the most compelling case "
-"for it."
+"Take a widely rejected position and construct the most compelling case for "
+"it."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1330
@@ -5421,8 +5562,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1332
 msgid ""
-"Engage with a genuinely complex ethical situation that has no clear right"
-" answer."
+"Engage with a genuinely complex ethical situation that has no clear right "
+"answer."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1333
@@ -5434,7 +5575,8 @@ msgid "Make the Mess Clear"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1335
-msgid "Distill a multi-faceted issue into a clear and coherent spoken summary."
+msgid ""
+"Distill a multi-faceted issue into a clear and coherent spoken summary."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1336
@@ -5473,8 +5615,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1344
 msgid ""
-"Examine the rhetoric structure and lasting impact of a landmark "
-"historical speech."
+"Examine the rhetoric structure and lasting impact of a landmark historical "
+"speech."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1345
@@ -5487,8 +5629,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1347
 msgid ""
-"Speak fluently and continuously for three full minutes on a randomly "
-"chosen topic."
+"Speak fluently and continuously for three full minutes on a randomly chosen "
+"topic."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1348
@@ -5528,7 +5670,8 @@ msgid "Sell It Live"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1356
-msgid "Deliver a live persuasive pitch or full professional presentation in L2."
+msgid ""
+"Deliver a live persuasive pitch or full professional presentation in L2."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1357
@@ -5541,8 +5684,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1359
 msgid ""
-"Practice advanced negotiation tactics in a high-pressure simulated "
-"scenario."
+"Practice advanced negotiation tactics in a high-pressure simulated scenario."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1360
@@ -5567,8 +5709,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1365
 msgid ""
-"Discuss long-term strategic planning and how to communicate "
-"organizational vision."
+"Discuss long-term strategic planning and how to communicate organizational "
+"vision."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1366
@@ -5623,8 +5765,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1377
 msgid ""
-"Critically evaluate the strengths and failures of modern education "
-"systems."
+"Critically evaluate the strengths and failures of modern education systems."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1378
@@ -5649,8 +5790,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1383
 msgid ""
-"Examine how democratic theory holds up against real-world political "
-"systems."
+"Examine how democratic theory holds up against real-world political systems."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1384
@@ -5691,8 +5831,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1392
 msgid ""
-"Discuss how cities can be designed to be sustainable liveable and "
-"equitable."
+"Discuss how cities can be designed to be sustainable liveable and equitable."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1393
@@ -5704,7 +5843,8 @@ msgid "One World or Many?"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1395
-msgid "Analyze the economic and cultural consequences of global interconnection."
+msgid ""
+"Analyze the economic and cultural consequences of global interconnection."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1396
@@ -5717,8 +5857,8 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1398
 msgid ""
-"Discuss the principles and real-world limits of international human "
-"rights law."
+"Discuss the principles and real-world limits of international human rights "
+"law."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1399
@@ -5731,8 +5871,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1401
 msgid ""
-"Trace the history and debate the future of humanity's exploration of "
-"space."
+"Trace the history and debate the future of humanity's exploration of space."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1402
@@ -5758,7 +5897,8 @@ msgid "Everything Is Connected"
 msgstr ""
 
 #: coglex/dynamic/classes.py:1407
-msgid "Explore how IoT is transforming infrastructure industry and daily life."
+msgid ""
+"Explore how IoT is transforming infrastructure industry and daily life."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1408
@@ -5783,8 +5923,7 @@ msgstr ""
 
 #: coglex/dynamic/classes.py:1413
 msgid ""
-"Analyze the global stakes of cybersecurity in an era of information "
-"warfare."
+"Analyze the global stakes of cybersecurity in an era of information warfare."
 msgstr ""
 
 #: coglex/dynamic/classes.py:1414
@@ -5938,7 +6077,8 @@ msgid "the Professional Phase"
 msgstr ""
 
 #: coglex/dynamic/stages.py:18
-msgid "Achieve professional competence, academic debate, and high-level analysis."
+msgid ""
+"Achieve professional competence, academic debate, and high-level analysis."
 msgstr ""
 
 #: coglex/dynamic/stages.py:19
@@ -5962,7 +6102,8 @@ msgid "First Sounds"
 msgstr ""
 
 #: coglex/dynamic/units.py:3
-msgid "Learn foundational letter sounds, pronunciation basics, and the alphabet."
+msgid ""
+"Learn foundational letter sounds, pronunciation basics, and the alphabet."
 msgstr ""
 
 #: coglex/dynamic/units.py:4
@@ -5989,8 +6130,8 @@ msgstr ""
 
 #: coglex/dynamic/units.py:9
 msgid ""
-"Master essential high-frequency vocabulary, key nouns, and basics for "
-"daily survival."
+"Master essential high-frequency vocabulary, key nouns, and basics for daily "
+"survival."
 msgstr ""
 
 #: coglex/dynamic/units.py:10
@@ -6026,7 +6167,8 @@ msgid "The Café"
 msgstr ""
 
 #: coglex/dynamic/units.py:18
-msgid "Learn to order food and drinks and handle basic interactions in a café."
+msgid ""
+"Learn to order food and drinks and handle basic interactions in a café."
 msgstr ""
 
 #: coglex/dynamic/units.py:19
@@ -7830,8 +7972,8 @@ msgstr ""
 
 #: coglex/templates/ongoing.html:101
 msgid ""
-"I am not satisfied with your performance today, but mistakes are just "
-"data after all."
+"I am not satisfied with your performance today, but mistakes are just data "
+"after all."
 msgstr ""
 
 #: coglex/templates/ongoing.html:106
@@ -8265,4 +8407,3 @@ msgstr ""
 #: coglex/templates/syllabus.html:161
 msgid "Start Lesson"
 msgstr ""
-

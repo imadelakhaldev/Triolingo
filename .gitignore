@@ -17,8 +17,8 @@ service.json
 ssh-key-2026-07-24.key
 ssh-key-2026-07-24.key.pub
 
-# dynamic folders (unnessary files)
-coglex/dynamic/
+# dynamic content folders (unnessary files)
+coglex/dynamic/content
 
 # pocketbase database files
 # coglex/services/storage/pocketbase/pb_data/
