@@ -3,13 +3,16 @@
  * Connects to the Gemini Live Audio proxy via WebSocket and manages
  * microphone capture, audio playback, UI state, and call lifecycle.
  *
- * iOS notes:
- *  - Mic permission is pre-warmed on the previous page (syllabus.js) inside
- *    the "Start Lesson" tap, so getUserMedia resolves instantly here.
- *  - AudioContext is unlocked on the first natural touchstart (mute tap etc.)
- *    because iOS suspends any context created outside a user gesture.
- *  - Mic tracks are explicitly stopped on hangup / pagehide so iOS clears
- *    the red mic indicator and doesn't block future permission prompts.
+ * iOS behaviour & fixes:
+ *  - AudioContext created outside a user gesture starts suspended on iOS.
+ *  - getUserMedia called outside a user gesture is silently rejected on iOS.
+ *  - Both are retried on the first natural touchstart (mute tap, anywhere).
+ *  - Worklet wiring is idempotent so both paths safely call it.
+ *  - Mic tracks are explicitly stopped on hangup/pagehide so iOS clears
+ *    the red indicator and doesn't block future permission prompts.
+ *  - sampleRate is intentionally omitted from getUserMedia constraints;
+ *    iOS can silently reject or ignore it — the inputAudioContext is already
+ *    created at INPUT_SAMPLE_RATE so the browser resamples automatically.
  *
  * TODO: add speech/transcript visualisation for incoming AI speech
  */
@@ -52,7 +55,7 @@
   // ─── State ────────────────────────────────────────────────────────────────
 
   let ws            = null;
-  let isMuted       = false;   // mic starts ON (unmuted) once connected
+  let isMuted       = false;
   let callEnded     = false;
   let timerInterval = null;
   let timerSeconds  = 0;
@@ -69,11 +72,15 @@
   let activeSources      = [];
   let nextPlayTime       = 0;
 
+  // Worklet wiring guard — wireWorklet() is idempotent, safe to call from
+  // both ws.onopen and the touchstart fallback without double-connecting.
+  let micWired = false;
+
   // Avatar pulse
-  let analyser    = null;  // reads actual rendered audio from the output graph
+  let analyser    = null;
   let pulseRafId  = null;
-  let smoothedRms = 0;   // exponentially smoothed display value (0–1)
-  let targetRms   = 0;   // instant signal fed from each incoming PCM chunk
+  let smoothedRms = 0;
+  let targetRms   = 0;
 
   const CHUNK_MS           = 40;
   const INPUT_SAMPLE_RATE  = 16000;
@@ -170,11 +177,9 @@
     const compEl = completionSpan.querySelector("span");
     if (compEl) compEl.textContent = (completion != null) ? `${completion}%` : "—";
 
-    // Color the completion stat
     completionSpan.classList.remove("text-danger", "text-success");
     completionSpan.classList.add(isSuccess ? "text-success" : "text-danger");
 
-    // Style the continue button
     const continueBtn = document.getElementById("continue-btn");
     if (continueBtn) {
       continueBtn.classList.remove("btn-secondary", "btn-success");
@@ -190,13 +195,11 @@
   function startPulse() {
     if (pulseRafId || !avatarSpan) return;
 
-    // Pre-allocate the analyser buffer once for this loop's lifetime
     const analyserBuf = analyser ? new Uint8Array(analyser.fftSize) : null;
 
     function tick() {
       pulseRafId = requestAnimationFrame(tick);
 
-      // ─ Signal 1: AnalyserNode — reflects audio that is ACTUALLY rendering ──
       let analyserRms = 0;
       if (analyser && analyserBuf) {
         analyser.getByteTimeDomainData(analyserBuf);
@@ -208,25 +211,17 @@
         analyserRms = Math.sqrt(sum / analyserBuf.length);
       }
 
-      // ─ Signal 2: targetRms — instant reaction from incoming PCM chunks ────
-      // Decay between chunk arrivals so it doesn't ghost
       targetRms *= 0.82;
 
-      // Merge: take whichever source is louder each frame
       const effectiveRms = Math.max(analyserRms, targetRms);
-
-      // Smooth toward effective value
       smoothedRms += 0.55 * (effectiveRms - smoothedRms);
 
-      // Self-terminate when silent and nothing is queued
       if (smoothedRms < 0.001 && effectiveRms < 0.001 && activeSources.length === 0) {
         stopPulse();
         return;
       }
 
-      // Map RMS → scale (1.0 – 1.20)
       const scale = 1 + smoothedRms * 0.20;
-
       avatarSpan.style.transform = `scale(${scale.toFixed(4)})`;
     }
 
@@ -240,47 +235,52 @@
     }
     smoothedRms = 0;
     targetRms   = 0;
-    if (avatarSpan) {
-      avatarSpan.style.transform = "";
-    }
+    if (avatarSpan) avatarSpan.style.transform = "";
   }
 
-  // ─── Audio Capture ────────────────────────────────────────────────────────
+  // ─── Audio Context Setup ──────────────────────────────────────────────────
 
-  async function setupAudio() {
+  /** Create output + input AudioContexts if not already created. */
+  function createAudioContexts() {
     if (!outputAudioContext) {
       outputAudioContext = new (window.AudioContext || window.webkitAudioContext)(
         { sampleRate: OUTPUT_SAMPLE_RATE }
       );
-
-      // AnalyserNode sits between sources and the speaker.
-      // It reads what the audio engine is ACTUALLY rendering, so the pulse
-      // stays alive for the full buffer duration even after chunks stop arriving.
       analyser = outputAudioContext.createAnalyser();
-      analyser.fftSize               = 512;  // larger window = smoother amplitude
-      analyser.smoothingTimeConstant = 0;    // we do our own smoothing in JS
+      analyser.fftSize               = 512;
+      analyser.smoothingTimeConstant = 0;
       analyser.connect(outputAudioContext.destination);
     }
-    if (outputAudioContext.state === "suspended") await outputAudioContext.resume();
-
     if (!inputAudioContext) {
       inputAudioContext = new (window.AudioContext || window.webkitAudioContext)(
         { sampleRate: INPUT_SAMPLE_RATE }
       );
     }
-    if (inputAudioContext.state === "suspended") await inputAudioContext.resume();
+  }
 
-    if (mediaStream) return;
+  /** Resume any suspended AudioContexts. On iOS without a prior gesture this
+   *  may be a silent no-op — the touchstart fallback will retry. */
+  async function resumeAudioContexts() {
+    const toResume = [outputAudioContext, inputAudioContext].filter(
+      (ctx) => ctx && ctx.state === "suspended"
+    );
+    if (toResume.length) {
+      await Promise.all(toResume.map((ctx) => ctx.resume()));
+    }
+  }
+
+  /**
+   * Wire mediaStream into the AudioWorklet and start sending PCM to the server.
+   *
+   * Idempotent — guarded by micWired so it's safe to call from both
+   * ws.onopen (non-iOS / permission-cached path) and the touchstart
+   * fallback (iOS first-time-permission path). Only the first call runs.
+   */
+  async function wireWorklet() {
+    if (micWired || !mediaStream || !inputAudioContext) return;
+    micWired = true;
 
     try {
-      // Note: sampleRate is intentionally omitted from getUserMedia constraints.
-      // iOS Safari can silently reject or ignore it, causing the call to fail.
-      // The inputAudioContext is already created at INPUT_SAMPLE_RATE so the
-      // browser resamples automatically.
-      mediaStream = await navigator.mediaDevices.getUserMedia({
-        audio: { channelCount: 1, echoCancellation: true },
-      });
-
       const source = inputAudioContext.createMediaStreamSource(mediaStream);
 
       const workletCode = `
@@ -344,9 +344,77 @@
 
       source.connect(audioProcessor);
     } catch (err) {
-      console.error("Microphone setup failed:", err);
+      // Allow retry on next touch
+      micWired = false;
+      console.error("Worklet wiring failed:", err);
     }
   }
+
+  // ─── Audio Setup (called from ws.onopen) ──────────────────────────────────
+
+  /**
+   * Main audio setup path — runs in ws.onopen (not a user gesture on iOS).
+   * On desktop / Android / iOS with cached permission this completes fully.
+   * On iOS first-time, getUserMedia will fail silently; unlockOnTouch() picks
+   * it up on the next natural tap without any visible gate or extra UI.
+   */
+  async function setupAudio() {
+    createAudioContexts();
+    await resumeAudioContexts();
+
+    if (!mediaStream) {
+      try {
+        mediaStream = await navigator.mediaDevices.getUserMedia({
+          audio: { channelCount: 1, echoCancellation: true },
+        });
+      } catch (err) {
+        // Expected on iOS first-time — touchstart fallback will retry.
+        console.warn("getUserMedia deferred to user gesture:", err.name);
+        return;
+      }
+    }
+
+    await wireWorklet();
+  }
+
+  // ─── iOS Gesture Fallback ─────────────────────────────────────────────────
+
+  /**
+   * Fired on the first natural touch anywhere on the call page.
+   *
+   * Does three things in one gesture context:
+   *  1. Resumes suspended AudioContexts (iOS suspends them outside gestures).
+   *  2. Retries getUserMedia if setupAudio() couldn't get it (iOS first-time).
+   *  3. Wires the worklet if the stream is now available but not yet wired.
+   *
+   * Removes itself once the mic is fully wired, or after a denied permission
+   * (no point retrying if the user explicitly blocked the mic).
+   */
+  async function unlockOnTouch() {
+    await resumeAudioContexts();
+
+    if (!mediaStream && !callEnded) {
+      try {
+        mediaStream = await navigator.mediaDevices.getUserMedia({
+          audio: { channelCount: 1, echoCancellation: true },
+        });
+      } catch (err) {
+        console.error("Microphone permission denied:", err.name);
+        // User explicitly denied — stop listening, nothing more we can do.
+        document.body.removeEventListener("touchstart", unlockOnTouch);
+        return;
+      }
+    }
+
+    await wireWorklet();
+
+    // Self-remove once the pipeline is fully running.
+    if (micWired) {
+      document.body.removeEventListener("touchstart", unlockOnTouch);
+    }
+  }
+
+  document.body.addEventListener("touchstart", unlockOnTouch, { passive: true });
 
   // ─── Audio Playback ───────────────────────────────────────────────────────
 
@@ -364,17 +432,15 @@
     const buffer = outputAudioContext.createBuffer(1, float32.length, OUTPUT_SAMPLE_RATE);
     buffer.getChannelData(0).set(float32);
 
-    // ── Drive avatar pulse from raw PCM amplitude (before scheduling) ───────
-    // Compute RMS of this chunk directly — no AnalyserNode timing issues.
+    // Drive avatar pulse from raw PCM amplitude (before scheduling)
     let sumSq = 0;
     for (let i = 0; i < float32.length; i++) sumSq += float32[i] * float32[i];
     const chunkRms = Math.sqrt(sumSq / float32.length);
-    if (chunkRms > targetRms) targetRms = chunkRms; // fast-attack: take loudest
-    startPulse(); // idempotent — noop if loop already running
+    if (chunkRms > targetRms) targetRms = chunkRms;
+    startPulse();
 
     const source = outputAudioContext.createBufferSource();
     source.buffer = buffer;
-    // Route through the analyser → destination so amplitude is always measurable
     source.connect(analyser);
 
     const now = outputAudioContext.currentTime;
@@ -423,14 +489,12 @@
         return;
       }
 
-      // Setup handshake acknowledgement
       if (data.setupComplete !== undefined) {
         console.log("Session setup complete.");
         return;
       }
 
-      // Tool call — store scores but do NOT close the socket.
-      // The server will finish speaking and close the connection itself.
+      // Tool call — store scores, let server close the connection itself.
       if (data.toolCall && Array.isArray(data.toolCall.functionCalls)) {
         data.toolCall.functionCalls.forEach((fn) => {
           if (fn.name === "submit_scores") {
@@ -441,7 +505,6 @@
         return;
       }
 
-      // Realtime server content
       if (data.serverContent) {
         const sc = data.serverContent;
 
@@ -470,8 +533,6 @@
       stopTimer();
       stopAudio();
       ws = null;
-
-      // Use scores from toolCall if we got them, otherwise show failure
       handleCallEnd(pendingExperience, pendingCompletion);
     };
 
@@ -487,41 +548,19 @@
     callEnded = true;
 
     isMuted = true;
-    if (mediaStream) {
-      mediaStream.getTracks().forEach((t) => t.stop());
-    }
-
+    stopMicTracks();
     stopAudio();
     showAfterCall(experience, completion);
   }
 
-  // ─── iOS AudioContext Unlock ───────────────────────────────────────────────
-  // iOS suspends any AudioContext created outside a direct user gesture.
-  // ws.onopen is a network callback, not a gesture, so both contexts may start
-  // suspended. The first natural tap on the page (mute button, anywhere)
-  // triggers this and resumes them silently. No UX change on Android/desktop.
-
-  function unlockAudioContexts() {
-    const toResume = [outputAudioContext, inputAudioContext].filter(
-      (ctx) => ctx && ctx.state === "suspended"
-    );
-    if (!toResume.length) {
-      document.body.removeEventListener("touchstart", unlockAudioContexts);
-      return;
-    }
-    Promise.all(toResume.map((ctx) => ctx.resume())).then(() => {
-      document.body.removeEventListener("touchstart", unlockAudioContexts);
-    });
-  }
-  document.body.addEventListener("touchstart", unlockAudioContexts, { passive: true });
-
   // ─── Mic Track Cleanup ────────────────────────────────────────────────────
-  // Explicitly stop mic tracks when leaving the page so iOS clears the red
-  // microphone indicator in the status bar and doesn't block future prompts.
-  // Covers both the hang-up button (click) and any other navigation (pagehide).
+  // Stop tracks on hangup or any page exit so iOS clears the red mic indicator
+  // in the status bar and doesn't block future permission prompts.
 
   function stopMicTracks() {
-    if (mediaStream) mediaStream.getTracks().forEach((t) => t.stop());
+    if (mediaStream) {
+      mediaStream.getTracks().forEach((t) => t.stop());
+    }
   }
 
   document.querySelector('a[href*="/syllabus/"]')
@@ -531,9 +570,7 @@
 
   // ─── Boot ─────────────────────────────────────────────────────────────────
 
-  // Set initial mic icon (muted=false so show mic-on)
   updateMuteButton();
-
   connect();
 
 })();
