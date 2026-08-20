@@ -3,12 +3,12 @@
     "name": "Triolingo",
     "icons": [
         {
-        "src":"https://triolingo.zapto.org/assets/img/icons/favicon-192.png",
+        "src":"https://triolingo.zapto.org/static/img/icons/favicon-192.png",
         "type":"image/png",
         "sizes":"192x192"
         },
         {
-            "src":"https://triolingo.zapto.org/assets/img/icons/favicon-512.png",
+            "src":"https://triolingo.zapto.org/static/img/icons/favicon-512.png",
             "type":"image/png",
             "sizes":"512x512"
         }
