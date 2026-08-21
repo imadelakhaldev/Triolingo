@@ -3,16 +3,14 @@
  * Connects to the Gemini Live Audio proxy via WebSocket and manages
  * microphone capture, audio playback, UI state, and call lifecycle.
  *
- * iOS behaviour & fixes:
- *  - AudioContext created outside a user gesture starts suspended on iOS.
- *  - getUserMedia called outside a user gesture is silently rejected on iOS.
- *  - Both are retried on the first natural touchstart (mute tap, anywhere).
- *  - Worklet wiring is idempotent so both paths safely call it.
- *  - Mic tracks are explicitly stopped on hangup/pagehide so iOS clears
- *    the red indicator and doesn't block future permission prompts.
- *  - sampleRate is intentionally omitted from getUserMedia constraints;
- *    iOS can silently reject or ignore it — the inputAudioContext is already
- *    created at INPUT_SAMPLE_RATE so the browser resamples automatically.
+ * iOS strategy:
+ *  - getUserMedia and AudioContext.resume() must be called inside a real user
+ *    gesture. ws.onopen is a network callback — iOS silently rejects both.
+ *  - On iOS we start muted and gate the entire connection behind the mute
+ *    button tap. That tap IS a genuine gesture, so permission + audio context
+ *    priming happen reliably there before the WebSocket is even opened.
+ *  - On all other platforms the existing behaviour is preserved: connect
+ *    immediately on page load, mic live from the start.
  *
  * TODO: add speech/transcript visualisation for incoming AI speech
  */
@@ -51,11 +49,25 @@
   const successSection = document.getElementById("success-section");
   const experienceSpan = document.getElementById("experience-span");
   const completionSpan = document.getElementById("completion-span");
+  const iosMicHint     = document.getElementById("ios-mic-hint");
 
   // ─── State ────────────────────────────────────────────────────────────────
 
-  let ws            = null;
-  let isMuted       = false;
+  // Covers iPhone, iPod, pre-iOS-13 iPad, and iOS-13+ iPad (which lies and
+  // reports itself as MacIntel but has maxTouchPoints > 1).
+  // 'ontouchend' in document is the key differentiator: true on iOS Safari,
+  // false on macOS Safari even with a Magic Trackpad (which also has
+  // maxTouchPoints > 1, causing false positives without this extra check).
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+                (navigator.platform === "MacIntel" &&
+                 navigator.maxTouchPoints > 1 &&
+                 "ontouchend" in document);
+
+  // On iOS the call only starts when the user taps the mute button (a real
+  // user gesture). iosReady flips to true at that point.
+  let iosReady = !isIOS;
+
+  let isMuted       = isIOS;  // iOS: start muted (tap-to-start); others: live
   let callEnded     = false;
   let timerInterval = null;
   let timerSeconds  = 0;
@@ -63,6 +75,9 @@
   // Pending scores from toolCall — applied when server actually closes
   let pendingExperience = null;
   let pendingCompletion = null;
+
+  // WebSocket
+  let ws = null;
 
   // Audio
   let inputAudioContext  = null;
@@ -73,7 +88,7 @@
   let nextPlayTime       = 0;
 
   // Worklet wiring guard — wireWorklet() is idempotent, safe to call from
-  // both ws.onopen and the touchstart fallback without double-connecting.
+  // both ws.onopen and the iOS mute-button tap path.
   let micWired = false;
 
   // Avatar pulse
@@ -156,7 +171,38 @@
     muteBtn.setAttribute("title", isMuted ? "Unmute microphone" : "Mute microphone");
   }
 
-  muteBtn.addEventListener("click", () => {
+  muteBtn.addEventListener("click", async () => {
+    if (!iosReady) {
+      // ── iOS first tap: prime the entire audio pipeline ──────────────────
+      // We are guaranteed to be inside a real user gesture here, so both
+      // AudioContext.resume() and getUserMedia() will work on iOS.
+
+      if (iosMicHint) iosMicHint.classList.add("d-none");
+
+      createAudioContexts();
+      await resumeAudioContexts();
+
+      try {
+        mediaStream = await navigator.mediaDevices.getUserMedia({
+          audio: { channelCount: 1, echoCancellation: true },
+        });
+      } catch (err) {
+        // Permission denied or hardware unavailable — put the hint back so
+        // the user can try again (e.g. after granting permission in Settings).
+        console.error("Microphone permission denied:", err.name);
+        if (iosMicHint) iosMicHint.classList.remove("d-none");
+        return;
+      }
+
+      iosReady = true;
+      // Connect now — ws.onopen will call setupAudio() which will find
+      // mediaStream already set and jump straight to wireWorklet().
+      connect();
+      // Do not toggle isMuted here; ws.onopen sets isMuted=false on connect.
+      return;
+    }
+
+    // ── Normal mute toggle ────────────────────────────────────────────────
     isMuted = !isMuted;
     updateMuteButton();
   });
@@ -238,7 +284,7 @@
     if (avatarSpan) avatarSpan.style.transform = "";
   }
 
-  // ─── Audio Context Setup ──────────────────────────────────────────────────
+  // ─── Audio Context Helpers ────────────────────────────────────────────────
 
   /** Create output + input AudioContexts if not already created. */
   function createAudioContexts() {
@@ -258,8 +304,7 @@
     }
   }
 
-  /** Resume any suspended AudioContexts. On iOS without a prior gesture this
-   *  may be a silent no-op — the touchstart fallback will retry. */
+  /** Resume any suspended AudioContexts. */
   async function resumeAudioContexts() {
     const toResume = [outputAudioContext, inputAudioContext].filter(
       (ctx) => ctx && ctx.state === "suspended"
@@ -270,11 +315,8 @@
   }
 
   /**
-   * Wire mediaStream into the AudioWorklet and start sending PCM to the server.
-   *
-   * Idempotent — guarded by micWired so it's safe to call from both
-   * ws.onopen (non-iOS / permission-cached path) and the touchstart
-   * fallback (iOS first-time-permission path). Only the first call runs.
+   * Wire mediaStream into the AudioWorklet.
+   * Idempotent — guarded by micWired, safe to call from multiple paths.
    */
   async function wireWorklet() {
     if (micWired || !mediaStream || !inputAudioContext) return;
@@ -344,8 +386,7 @@
 
       source.connect(audioProcessor);
     } catch (err) {
-      // Allow retry on next touch
-      micWired = false;
+      micWired = false; // allow retry
       console.error("Worklet wiring failed:", err);
     }
   }
@@ -353,10 +394,9 @@
   // ─── Audio Setup (called from ws.onopen) ──────────────────────────────────
 
   /**
-   * Main audio setup path — runs in ws.onopen (not a user gesture on iOS).
-   * On desktop / Android / iOS with cached permission this completes fully.
-   * On iOS first-time, getUserMedia will fail silently; unlockOnTouch() picks
-   * it up on the next natural tap without any visible gate or extra UI.
+   * Called from ws.onopen. On non-iOS this does the full setup. On iOS,
+   * createAudioContexts/resumeAudioContexts/getUserMedia have already been
+   * called inside the mute-button tap gesture, so this just wires the worklet.
    */
   async function setupAudio() {
     createAudioContexts();
@@ -364,57 +404,19 @@
 
     if (!mediaStream) {
       try {
+        // sampleRate intentionally omitted — iOS ignores/rejects it.
+        // inputAudioContext is already at INPUT_SAMPLE_RATE; browser resamples.
         mediaStream = await navigator.mediaDevices.getUserMedia({
           audio: { channelCount: 1, echoCancellation: true },
         });
       } catch (err) {
-        // Expected on iOS first-time — touchstart fallback will retry.
-        console.warn("getUserMedia deferred to user gesture:", err.name);
+        console.error("Microphone setup failed:", err);
         return;
       }
     }
 
     await wireWorklet();
   }
-
-  // ─── iOS Gesture Fallback ─────────────────────────────────────────────────
-
-  /**
-   * Fired on the first natural touch anywhere on the call page.
-   *
-   * Does three things in one gesture context:
-   *  1. Resumes suspended AudioContexts (iOS suspends them outside gestures).
-   *  2. Retries getUserMedia if setupAudio() couldn't get it (iOS first-time).
-   *  3. Wires the worklet if the stream is now available but not yet wired.
-   *
-   * Removes itself once the mic is fully wired, or after a denied permission
-   * (no point retrying if the user explicitly blocked the mic).
-   */
-  async function unlockOnTouch() {
-    await resumeAudioContexts();
-
-    if (!mediaStream && !callEnded) {
-      try {
-        mediaStream = await navigator.mediaDevices.getUserMedia({
-          audio: { channelCount: 1, echoCancellation: true },
-        });
-      } catch (err) {
-        console.error("Microphone permission denied:", err.name);
-        // User explicitly denied — stop listening, nothing more we can do.
-        document.body.removeEventListener("touchstart", unlockOnTouch);
-        return;
-      }
-    }
-
-    await wireWorklet();
-
-    // Self-remove once the pipeline is fully running.
-    if (micWired) {
-      document.body.removeEventListener("touchstart", unlockOnTouch);
-    }
-  }
-
-  document.body.addEventListener("touchstart", unlockOnTouch, { passive: true });
 
   // ─── Audio Playback ───────────────────────────────────────────────────────
 
@@ -555,12 +557,10 @@
 
   // ─── Mic Track Cleanup ────────────────────────────────────────────────────
   // Stop tracks on hangup or any page exit so iOS clears the red mic indicator
-  // in the status bar and doesn't block future permission prompts.
+  // and doesn't block future permission prompts.
 
   function stopMicTracks() {
-    if (mediaStream) {
-      mediaStream.getTracks().forEach((t) => t.stop());
-    }
+    if (mediaStream) mediaStream.getTracks().forEach((t) => t.stop());
   }
 
   document.querySelector('a[href*="/syllabus/"]')
@@ -571,6 +571,14 @@
   // ─── Boot ─────────────────────────────────────────────────────────────────
 
   updateMuteButton();
-  connect();
+
+  if (isIOS && iosMicHint) {
+    iosMicHint.classList.remove("d-none");
+  }
+
+  if (!isIOS) {
+    connect(); // non-iOS: connect immediately, mic live from ws.onopen
+  }
+  // iOS: connection is deferred until the mute button tap above.
 
 })();
