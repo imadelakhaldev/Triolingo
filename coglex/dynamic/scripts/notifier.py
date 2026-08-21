@@ -16,7 +16,7 @@ HEADERS = {
 
 def schedule_daily_notifications():
     print(f"[{datetime.datetime.now()}] Waking up to schedule today's notifications...")
-    
+
     # We use a try-except block so that if your server loses internet,
     # the script won't crash and will survive to run again tomorrow.
     try:
@@ -46,7 +46,7 @@ def schedule_daily_notifications():
                 print(f"  ✅ Scheduled: {formatted_name} for {notif['time_of_day']} (User Timezone)")
             else:
                 print(f"  ❌ Failed to schedule {formatted_name}. Error: {response.text}")
-                
+
     except Exception as e:
         print(f"  ⚠️ Critical Error during scheduling: {e}")
 
@@ -64,7 +64,7 @@ print("The script is now alive and waiting for 00:01 AM.")
 while True:
     # Checks if there are any scheduled tasks pending at this exact minute
     schedule.run_pending()
-    
+
     # Put the script to sleep for 60 seconds before checking again.
     # This prevents the script from maxing out your CPU!
     time.sleep(60)
