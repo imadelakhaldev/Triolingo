@@ -66,7 +66,7 @@ def schedule_daily_notifications():
 schedule.every().day.at("00:01").do(schedule_daily_notifications)
 
 # UNCOMMENT THE LINE BELOW to test it immediately right now when you run the script!
-schedule_daily_notifications()
+# schedule_daily_notifications()
 
 print("Starting OneSignal Automation Script...")
 print("Waiting for 00:01 AM...")
