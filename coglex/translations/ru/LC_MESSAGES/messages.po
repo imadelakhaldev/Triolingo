@@ -212,7 +212,7 @@ msgstr "Описать объект"
 
 #: coglex/dynamic/content/classes.py:47
 msgid "Combine What You Know"
-msgstr ""
+msgstr "Объедините то, что вы знаете"
 
 #: coglex/dynamic/content/classes.py:48
 msgid "Combine color and size to describe a simple everyday object."
@@ -284,7 +284,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:64
 msgid "Order a Drink"
-msgstr ""
+msgstr "Заказать напиток"
 
 #: coglex/dynamic/content/classes.py:65
 msgid "Coffee or Tea?"
@@ -449,7 +449,7 @@ msgstr "Проверить"
 #: coglex/dynamic/content/classes.py:104
 #: coglex/dynamic/content/classes.py:1247
 msgid "Time to Leave"
-msgstr ""
+msgstr "Время уходить"
 
 #: coglex/dynamic/content/classes.py:105
 msgid "Roleplay the full check-out process including settling the bill."
@@ -1324,7 +1324,7 @@ msgstr "Открыть банковский счет"
 
 #: coglex/dynamic/content/classes.py:314
 msgid "Get Set Up Locally"
-msgstr ""
+msgstr "Настройте локально"
 
 #: coglex/dynamic/content/classes.py:315
 msgid "Roleplay the process of opening a bank account in a new country."
@@ -1349,7 +1349,7 @@ msgstr "Государственные формы"
 
 #: coglex/dynamic/content/classes.py:320
 msgid "Fill It In"
-msgstr ""
+msgstr "Заполните это"
 
 #: coglex/dynamic/content/classes.py:321
 msgid "Learn the vocabulary needed to complete basic official documents."
@@ -1373,7 +1373,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:325
 msgid "Renew Your ID"
-msgstr ""
+msgstr "Обновите свой идентификатор"
 
 #: coglex/dynamic/content/classes.py:326
 msgid "Official Errand"
@@ -1429,7 +1429,7 @@ msgstr "У портного"
 
 #: coglex/dynamic/content/classes.py:338
 msgid "Adjust the Fit"
-msgstr ""
+msgstr "Отрегулируйте посадку"
 
 #: coglex/dynamic/content/classes.py:339
 msgid "Ask a tailor to make specific adjustments to your clothes."
@@ -1437,7 +1437,7 @@ msgstr "Попросите портного внести определенны�
 
 #: coglex/dynamic/content/classes.py:340
 msgid "Send a Package"
-msgstr ""
+msgstr "Отправить посылку"
 
 #: coglex/dynamic/content/classes.py:341
 msgid "At the Post Office"
@@ -1445,7 +1445,7 @@ msgstr "В почтовом отделении"
 
 #: coglex/dynamic/content/classes.py:342
 msgid "Roleplay sending a package and asking about delivery options."
-msgstr ""
+msgstr "Ролевая игра: отправка посылки и вопрос о вариантах доставки."
 
 #: coglex/dynamic/content/classes.py:343
 msgid "Join the Gym"
@@ -1453,7 +1453,7 @@ msgstr "Присоединяйтесь к тренажерному залу"
 
 #: coglex/dynamic/content/classes.py:344
 msgid "New Member"
-msgstr ""
+msgstr "Новый участник"
 
 #: coglex/dynamic/content/classes.py:345
 msgid "Inquire about and sign up for a gym membership at a local gym."
@@ -1549,6 +1549,7 @@ msgstr "Что я на самом деле делаю"
 #: coglex/dynamic/content/classes.py:366
 msgid "Explain in more detail what your specific work tasks involve."
 msgstr ""
+"Расскажите подробнее, в чем заключаются ваши конкретные рабочие задачи."
 
 #: coglex/dynamic/content/classes.py:367
 msgid "View an Apartment"
@@ -1615,7 +1616,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:382
 msgid "Trash & Recycling"
-msgstr ""
+msgstr "Мусор и переработка"
 
 #: coglex/dynamic/content/classes.py:383
 msgid "Keep It Clean"
@@ -1676,6 +1677,8 @@ msgstr "Выйти наружу"
 #: coglex/dynamic/content/classes.py:396
 msgid "Talk about hiking camping or other outdoor activities you enjoy."
 msgstr ""
+"Поговорите о походах, кемпинге или других мероприятиях на свежем воздухе, "
+"которые вам нравятся."
 
 #: coglex/dynamic/content/classes.py:397
 msgid "Music Preferences"
@@ -2154,7 +2157,7 @@ msgstr "Поблагодарите кого-нибудь"
 
 #: coglex/dynamic/content/classes.py:506
 msgid "I Really Appreciate It"
-msgstr ""
+msgstr "Я действительно ценю это"
 
 #: coglex/dynamic/content/classes.py:507
 msgid "Express genuine gratitude to someone who helped or guided you."
@@ -2167,7 +2170,7 @@ msgstr "Встреча с другом"
 
 #: coglex/dynamic/content/classes.py:509
 msgid "Life Lately"
-msgstr ""
+msgstr "Жизнь в последнее время"
 
 #: coglex/dynamic/content/classes.py:510
 msgid ""
@@ -3284,7 +3287,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:769
 msgid "Extreme Weather"
-msgstr ""
+msgstr "Экстремальная погода"
 
 #: coglex/dynamic/content/classes.py:770
 msgid "When Nature Hits Hard"
@@ -3292,7 +3295,7 @@ msgstr "Когда природа бьет сильно"
 
 #: coglex/dynamic/content/classes.py:771
 msgid "Describe the impact of extreme weather events in your local area."
-msgstr ""
+msgstr "Опишите влияние экстремальных погодных явлений в вашем районе."
 
 #: coglex/dynamic/content/classes.py:772
 msgid "A Local Change"
@@ -3324,11 +3327,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:778
 msgid "Improve the Neighborhood"
-msgstr ""
+msgstr "Улучшите район"
 
 #: coglex/dynamic/content/classes.py:779
 msgid "Your Vision for Change"
-msgstr ""
+msgstr "Ваше видение перемен"
 
 #: coglex/dynamic/content/classes.py:780
 msgid "Propose and debate practical ideas to make your local area better."
@@ -3383,7 +3386,7 @@ msgstr "Объясни мем"
 
 #: coglex/dynamic/content/classes.py:791
 msgid "Why Is This Funny?"
-msgstr ""
+msgstr "Почему это смешно?"
 
 #: coglex/dynamic/content/classes.py:792
 msgid "Try to explain an internet meme or joke to someone unfamiliar with it."

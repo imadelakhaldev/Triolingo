@@ -10,205 +10,205 @@ msgstr ""
 "POT-Creation-Date: 2026-08-21 02:24+0100\n"
 "PO-Revision-Date: 2026-07-23 03:51+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: ja\n"
 "Language-Team: ja <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: coglex/dynamic/content/classes.py:1
 msgid "Hello & Goodbye"
-msgstr ""
+msgstr "ハロー&グッバイ"
 
 #: coglex/dynamic/content/classes.py:2
 msgid "Your First Words"
-msgstr ""
+msgstr "あなたの最初の言葉"
 
 #: coglex/dynamic/content/classes.py:3
 msgid "Mimic and repeat the most basic greetings in your target language."
-msgstr ""
+msgstr "ターゲット言語で最も基本的な挨拶を真似して繰り返します。"
 
 #: coglex/dynamic/content/classes.py:4
 msgid "Yes No & Please"
-msgstr ""
+msgstr "はい、いいえ、お願いします"
 
 #: coglex/dynamic/content/classes.py:5
 msgid "Three Magic Words"
-msgstr ""
+msgstr "3つの魔法の言葉"
 
 #: coglex/dynamic/content/classes.py:6
 msgid "Learn the three most essential words for any beginner interaction."
-msgstr ""
+msgstr "初心者向けのやり取りに最も重要な 3 つの単語を学びましょう。"
 
 #: coglex/dynamic/content/classes.py:7
 msgid "The Hardest Sounds"
-msgstr ""
+msgstr "最も難しい音"
 
 #: coglex/dynamic/content/classes.py:8
 msgid "Drill & Repeat"
-msgstr ""
+msgstr "ドリル＆リピート"
 
 #: coglex/dynamic/content/classes.py:9
 msgid "The AI targets the 3 trickiest sounds in your target language."
-msgstr ""
+msgstr "AI は、ターゲット言語の中で最も扱いにくい 3 つの音をターゲットにします。"
 
 #: coglex/dynamic/content/classes.py:10
 msgid "I Don't Understand"
-msgstr ""
+msgstr "理解できない"
 
 #: coglex/dynamic/content/classes.py:11
 msgid "Your Safety Phrases"
-msgstr ""
+msgstr "あなたの安全に関するフレーズ"
 
 #: coglex/dynamic/content/classes.py:12
 msgid "Learn to signal confusion and ask for help immediately."
-msgstr ""
+msgstr "混乱を知らせ、すぐに助けを求める方法を学びましょう。"
 
 #: coglex/dynamic/content/classes.py:13
 msgid "I Am"
-msgstr ""
+msgstr "私は"
 
 #: coglex/dynamic/content/classes.py:14
 msgid "Introduce Yourself"
-msgstr ""
+msgstr "自己紹介"
 
 #: coglex/dynamic/content/classes.py:15
 msgid "Say your name out loud in your target language for the first time."
-msgstr ""
+msgstr "初めてターゲット言語で自分の名前を大声で言います。"
 
 #: coglex/dynamic/content/classes.py:16
 msgid "You Are"
-msgstr ""
+msgstr "あなたは"
 
 #: coglex/dynamic/content/classes.py:17
 msgid "Name the World Around You"
-msgstr ""
+msgstr "あなたの周りの世界に名前を付けてください"
 
 #: coglex/dynamic/content/classes.py:18
 msgid "Practice labeling people using simple identity phrases."
-msgstr ""
+msgstr "簡単なアイデンティティフレーズを使用して人々にラベルを付ける練習をしてください。"
 
 #: coglex/dynamic/content/classes.py:19
 msgid "Where Are You From?"
-msgstr ""
+msgstr "どこの出身ですか？"
 
 #: coglex/dynamic/content/classes.py:20
 msgid "Ask & Answer"
-msgstr ""
+msgstr "質問と回答"
 
 #: coglex/dynamic/content/classes.py:21
 msgid "Learn to ask and answer the most common small-talk question."
-msgstr ""
+msgstr "最も一般的な世間話の質問と答えを学びましょう。"
 
 #: coglex/dynamic/content/classes.py:22
 msgid "First Introduction"
-msgstr ""
+msgstr "最初の紹介"
 
 #: coglex/dynamic/content/classes.py:23
 msgid "Mini Roleplay"
-msgstr ""
+msgstr "ミニロールプレイ"
 
 #: coglex/dynamic/content/classes.py:24
 msgid "Put it all together in a short guided introduction with the AI."
-msgstr ""
+msgstr "AI を使用した短いガイド付きの紹介文にすべてをまとめます。"
 
 #: coglex/dynamic/content/classes.py:25
 msgid "Water Food Bathroom"
-msgstr ""
+msgstr "水 食べ物 バスルーム"
 
 #: coglex/dynamic/content/classes.py:26
 msgid "Stay Alive Vocabulary"
-msgstr ""
+msgstr "ステイアライブの語彙"
 
 #: coglex/dynamic/content/classes.py:27
 msgid "The three nouns you need to survive anywhere in the world."
-msgstr ""
+msgstr "世界のどこにいても生き残るために必要な 3 つの名詞。"
 
 #: coglex/dynamic/content/classes.py:28
 msgid "Taxi Hotel Airport"
-msgstr ""
+msgstr "タクシー ホテル 空港"
 
 #: coglex/dynamic/content/classes.py:29
 msgid "Get Around Anywhere"
-msgstr ""
+msgstr "どこでも移動可能"
 
 #: coglex/dynamic/content/classes.py:30
 msgid "Essential travel nouns for navigating any new city."
-msgstr ""
+msgstr "新しい都市を移動するために不可欠な旅行名詞。"
 
 #: coglex/dynamic/content/classes.py:31
 msgid "Numbers 1–10"
-msgstr ""
+msgstr "1 ～ 10 の数字"
 
 #: coglex/dynamic/content/classes.py:32
 msgid "Count Out Loud"
-msgstr ""
+msgstr "大声で数えましょう"
 
 #: coglex/dynamic/content/classes.py:33
 msgid "Learn to say and recognize numbers one through ten."
-msgstr ""
+msgstr "1 から 10 までの数字を言い、認識することを学びましょう。"
 
 #: coglex/dynamic/content/classes.py:34
 msgid "This & That"
-msgstr ""
+msgstr "あれこれ"
 
 #: coglex/dynamic/content/classes.py:35
 msgid "Point at Everything"
-msgstr ""
+msgstr "すべてを指さす"
 
 #: coglex/dynamic/content/classes.py:36
 msgid "Use the two most useful pointer words to communicate instantly."
-msgstr ""
+msgstr "最も便利な 2 つの指示語を使用して、即座にコミュニケーションを図ります。"
 
 #: coglex/dynamic/content/classes.py:37
 msgid "Red Blue Green"
-msgstr ""
+msgstr "赤青緑"
 
 #: coglex/dynamic/content/classes.py:38
 msgid "Color the World"
-msgstr ""
+msgstr "世界を彩る"
 
 #: coglex/dynamic/content/classes.py:39
 msgid "Learn the primary colors with visual cues on screen."
-msgstr ""
+msgstr "画面上の視覚的な手がかりを使って原色を学びます。"
 
 #: coglex/dynamic/content/classes.py:40
 msgid "Big vs. Small"
-msgstr ""
+msgstr "大きいものと小さいもの"
 
 #: coglex/dynamic/content/classes.py:41
 msgid "Describe Size"
-msgstr ""
+msgstr "サイズの説明"
 
 #: coglex/dynamic/content/classes.py:42
 msgid "Compare objects using the two most fundamental size words."
-msgstr ""
+msgstr "2 つの最も基本的なサイズ ワードを使用してオブジェクトを比較します。"
 
 #: coglex/dynamic/content/classes.py:43
 msgid "Hot vs. Cold"
-msgstr ""
+msgstr "熱いものと冷たいもの"
 
 #: coglex/dynamic/content/classes.py:44
 msgid "Describe Temperature"
-msgstr ""
+msgstr "温度の説明"
 
 #: coglex/dynamic/content/classes.py:45
 msgid "Use contrast to learn two essential descriptive words."
-msgstr ""
+msgstr "コントラストを使用して、2 つの重要な説明単語を学習します。"
 
 #: coglex/dynamic/content/classes.py:46
 msgid "Describe an Object"
-msgstr ""
+msgstr "オブジェクトの説明"
 
 #: coglex/dynamic/content/classes.py:47
 msgid "Combine What You Know"
-msgstr ""
+msgstr "知っていることを組み合わせる"
 
 #: coglex/dynamic/content/classes.py:48
 msgid "Combine color and size to describe a simple everyday object."
-msgstr ""
+msgstr "色とサイズを組み合わせて、日常のシンプルなオブジェクトを表現します。"
 
 #: coglex/dynamic/content/classes.py:49
 msgid "Mom & Dad"
@@ -430,7 +430,8 @@ msgstr ""
 msgid "Check Out"
 msgstr ""
 
-#: coglex/dynamic/content/classes.py:104 coglex/dynamic/content/classes.py:1247
+#: coglex/dynamic/content/classes.py:104
+#: coglex/dynamic/content/classes.py:1247
 msgid "Time to Leave"
 msgstr ""
 
@@ -723,7 +724,8 @@ msgid "At the Register"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:177
-msgid "Handle the final steps of a supermarket visit including bags and receipts."
+msgid ""
+"Handle the final steps of a supermarket visit including bags and receipts."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:178
@@ -1696,8 +1698,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:420
 msgid ""
-"Express congratulations warmly for life events like birthdays or "
-"promotions."
+"Express congratulations warmly for life events like birthdays or promotions."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:421
@@ -1817,7 +1818,8 @@ msgid "Lights Out"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:450
-msgid "Handle a power cut situation and communicate with neighbors or utilities."
+msgid ""
+"Handle a power cut situation and communicate with neighbors or utilities."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:451
@@ -1925,7 +1927,8 @@ msgid "Where to Next?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:477
-msgid "Discuss and plan an upcoming trip including destination and activities."
+msgid ""
+"Discuss and plan an upcoming trip including destination and activities."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:478
@@ -1961,7 +1964,8 @@ msgid "Where Are You Headed?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:486
-msgid "Talk about professional ambitions and what you aim to achieve next year."
+msgid ""
+"Talk about professional ambitions and what you aim to achieve next year."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:487
@@ -2071,7 +2075,8 @@ msgid "What Are You Watching?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:513
-msgid "Discuss your favorite films and shows with opinions and recommendations."
+msgid ""
+"Discuss your favorite films and shows with opinions and recommendations."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:514
@@ -2188,8 +2193,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:543
 msgid ""
-"Practice navigating and resolving disagreements with someone you care "
-"about."
+"Practice navigating and resolving disagreements with someone you care about."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:544
@@ -2201,7 +2205,8 @@ msgid "Let's Celebrate!"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:546
-msgid "Organize a social event by discussing guest lists themes and logistics."
+msgid ""
+"Organize a social event by discussing guest lists themes and logistics."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:547
@@ -2408,7 +2413,8 @@ msgstr ""
 msgid "Embarrassing Travel Story"
 msgstr ""
 
-#: coglex/dynamic/content/classes.py:599 coglex/dynamic/content/classes.py:1106
+#: coglex/dynamic/content/classes.py:599
+#: coglex/dynamic/content/classes.py:1106
 msgid "What Went Wrong?"
 msgstr ""
 
@@ -2500,8 +2506,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:621
 msgid ""
-"Discuss a recent non-political news event with your conversational "
-"partner."
+"Discuss a recent non-political news event with your conversational partner."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:622
@@ -2645,7 +2650,8 @@ msgid "What's Your Training?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:657
-msgid "Describe a detailed exercise routine including sets reps and scheduling."
+msgid ""
+"Describe a detailed exercise routine including sets reps and scheduling."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:658 coglex/templates/settings.html:285
@@ -2669,7 +2675,8 @@ msgid "What Do You Eat?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:663
-msgid "Explain the principles and reasoning behind a specific dietary lifestyle."
+msgid ""
+"Explain the principles and reasoning behind a specific dietary lifestyle."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:664
@@ -2705,7 +2712,8 @@ msgid "Keep Going!"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:672
-msgid "Discuss personal strategies for maintaining motivation in life and work."
+msgid ""
+"Discuss personal strategies for maintaining motivation in life and work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:673
@@ -2729,7 +2737,8 @@ msgid "What Do I Bring?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:678
-msgid "Discuss the rules and expectations around giving gifts in your culture."
+msgid ""
+"Discuss the rules and expectations around giving gifts in your culture."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:679
@@ -2798,8 +2807,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:696
 msgid ""
-"Diplomatically complain about a dish or service at a fine dining "
-"restaurant."
+"Diplomatically complain about a dish or service at a fine dining restaurant."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:697
@@ -2859,7 +2867,8 @@ msgid "Where Does It Go?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:711
-msgid "Share and compare practical strategies for cutting costs and saving more."
+msgid ""
+"Share and compare practical strategies for cutting costs and saving more."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:712
@@ -3016,7 +3025,8 @@ msgid "Your Biggest Win"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:750
-msgid "Share and reflect on something you accomplished that made you truly proud."
+msgid ""
+"Share and reflect on something you accomplished that made you truly proud."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:751
@@ -3028,7 +3038,8 @@ msgid "Everything Changed"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:753
-msgid "Describe a significant life event that altered your path or perspective."
+msgid ""
+"Describe a significant life event that altered your path or perspective."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:754
@@ -3148,7 +3159,8 @@ msgid "Why I Left"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:783
-msgid "Explain your reasoning for removing a social media app from your phone."
+msgid ""
+"Explain your reasoning for removing a social media app from your phone."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:784
@@ -3160,7 +3172,8 @@ msgid "Who's Watching You?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:786
-msgid "Discuss the risks of sharing personal data online and how to stay safe."
+msgid ""
+"Discuss the risks of sharing personal data online and how to stay safe."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:787
@@ -3292,7 +3305,8 @@ msgid "Explain Yourself"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:819
-msgid "Clearly explain your travel purpose and status to an immigration officer."
+msgid ""
+"Clearly explain your travel purpose and status to an immigration officer."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:820
@@ -3328,7 +3342,8 @@ msgid "Who Do I Ask?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:828
-msgid "Roleplay calling a public information hotline with a specific question."
+msgid ""
+"Roleplay calling a public information hotline with a specific question."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:829
@@ -3348,7 +3363,8 @@ msgid "Escalate Calmly"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:834
-msgid "Practice assertively escalating a complaint to a supervisor or manager."
+msgid ""
+"Practice assertively escalating a complaint to a supervisor or manager."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:835
@@ -3360,7 +3376,8 @@ msgid "How Would You Spend It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:837
-msgid "Discuss in detail what you would do if you suddenly became very wealthy."
+msgid ""
+"Discuss in detail what you would do if you suddenly became very wealthy."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:838
@@ -3384,7 +3401,8 @@ msgid "What If It Went Differently?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:843
-msgid "Explore what might have happened if a key historical event had changed."
+msgid ""
+"Explore what might have happened if a key historical event had changed."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:844
@@ -3396,7 +3414,8 @@ msgid "One Do-Over"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:846
-msgid "Reflect on a single past choice you would change and explore the impact."
+msgid ""
+"Reflect on a single past choice you would change and explore the impact."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:847
@@ -3408,7 +3427,8 @@ msgid "The Right Thing to Do?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:849
-msgid "Respond to a morally complex hypothetical scenario with your reasoning."
+msgid ""
+"Respond to a morally complex hypothetical scenario with your reasoning."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:850
@@ -3420,7 +3440,8 @@ msgid "What's Coming?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:852
-msgid "Speculate and debate what society and daily life will look like in 2075."
+msgid ""
+"Speculate and debate what society and daily life will look like in 2075."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:853
@@ -3432,7 +3453,8 @@ msgid "You Can't Miss It"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:855
-msgid "Describe a route using landmarks and distance rather than street names."
+msgid ""
+"Describe a route using landmarks and distance rather than street names."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:856
@@ -3478,7 +3500,8 @@ msgid "I'm Torn"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:867
-msgid "Practice asking for and receiving advice on a genuinely tough decision."
+msgid ""
+"Practice asking for and receiving advice on a genuinely tough decision."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:868
@@ -3552,7 +3575,8 @@ msgid "Money Makes the World Go Round"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:885
-msgid "Discuss basic economic concepts like inflation unemployment and growth."
+msgid ""
+"Discuss basic economic concepts like inflation unemployment and growth."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:886
@@ -3577,8 +3601,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:891
 msgid ""
-"Use precise language to cast doubt question claims or challenge "
-"assumptions."
+"Use precise language to cast doubt question claims or challenge assumptions."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:892
@@ -3590,7 +3613,8 @@ msgid "We'll Never Agree"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:894
-msgid "Navigate a conversation where both sides hold firmly to opposing views."
+msgid ""
+"Navigate a conversation where both sides hold firmly to opposing views."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:895
@@ -3626,7 +3650,8 @@ msgid "The Road Not Taken"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:903
-msgid "Reflect on regret and explore the psychology of counterfactual thinking."
+msgid ""
+"Reflect on regret and explore the psychology of counterfactual thinking."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:904
@@ -3638,7 +3663,8 @@ msgid "What Would You Tell Them?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:906
-msgid "Roleplay offering nuanced emotional support and advice to a close friend."
+msgid ""
+"Roleplay offering nuanced emotional support and advice to a close friend."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:907
@@ -3662,7 +3688,8 @@ msgid "Do You Show It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:912
-msgid "Explore how different cultures express and interpret emotions differently."
+msgid ""
+"Explore how different cultures express and interpret emotions differently."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:913
@@ -3686,7 +3713,8 @@ msgid "Making It Right"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:918
-msgid "Craft and deliver a genuine heartfelt apology in a difficult situation."
+msgid ""
+"Craft and deliver a genuine heartfelt apology in a difficult situation."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:919
@@ -3699,8 +3727,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:921
 msgid ""
-"Interpret and discuss the meaning and emotion behind a piece of visual "
-"art."
+"Interpret and discuss the meaning and emotion behind a piece of visual art."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:922
@@ -3713,8 +3740,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:924
 msgid ""
-"Discuss the key historical events that shaped your target language "
-"country."
+"Discuss the key historical events that shaped your target language country."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:925
@@ -3738,7 +3764,8 @@ msgid "Buildings Tell Stories"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:930
-msgid "Discuss notable architecture styles and what they reveal about a culture."
+msgid ""
+"Discuss notable architecture styles and what they reveal about a culture."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:931
@@ -3822,7 +3849,8 @@ msgid "Say It Without Hurting"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:951
-msgid "Deliver performance feedback that is honest but respectful and helpful."
+msgid ""
+"Deliver performance feedback that is honest but respectful and helpful."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:952
@@ -3846,7 +3874,8 @@ msgid "Manage the Drama"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:957
-msgid "Address and defuse workplace tension or rumor-spreading professionally."
+msgid ""
+"Address and defuse workplace tension or rumor-spreading professionally."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:958
@@ -3858,7 +3887,8 @@ msgid "Are You Okay at Work?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:960
-msgid "Have an honest conversation about overwork stress and boundaries at work."
+msgid ""
+"Have an honest conversation about overwork stress and boundaries at work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:961
@@ -3962,7 +3992,8 @@ msgid "Creepy or Clever?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:987
-msgid "Examine the ethical implications of data-driven personalized advertising."
+msgid ""
+"Examine the ethical implications of data-driven personalized advertising."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:988
@@ -4052,7 +4083,8 @@ msgid "Who Gets the Real Experience?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1008
-msgid "Compare the experience of living in a country as an expat versus a local."
+msgid ""
+"Compare the experience of living in a country as an expat versus a local."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1009
@@ -4102,7 +4134,8 @@ msgid "Rich and Poor"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1020
-msgid "Analyze the growing economic inequality between different social groups."
+msgid ""
+"Analyze the growing economic inequality between different social groups."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1021
@@ -4127,8 +4160,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1026
 msgid ""
-"Discuss the role effectiveness and limits of protest in a modern "
-"democracy."
+"Discuss the role effectiveness and limits of protest in a modern democracy."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1027
@@ -4177,8 +4209,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1038
 msgid ""
-"Propose your agenda as a hypothetical city mayor solving real local "
-"issues."
+"Propose your agenda as a hypothetical city mayor solving real local issues."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1039
@@ -4215,8 +4246,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1047
 msgid ""
-"Debate whether reality television is exploitative or harmless "
-"entertainment."
+"Debate whether reality television is exploitative or harmless entertainment."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1048
@@ -4229,8 +4259,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1050
 msgid ""
-"Discuss the phenomenon of public cancellation and its cultural "
-"implications."
+"Discuss the phenomenon of public cancellation and its cultural implications."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1051
@@ -4242,7 +4271,8 @@ msgid "Worth Reading?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1053
-msgid "Critically evaluate a controversial piece of writing or journalistic work."
+msgid ""
+"Critically evaluate a controversial piece of writing or journalistic work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1054
@@ -4266,7 +4296,8 @@ msgid "Is Real News Dead?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1059
-msgid "Debate the causes and consequences of declining traditional journalism."
+msgid ""
+"Debate the causes and consequences of declining traditional journalism."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1060
@@ -4317,8 +4348,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1071
 msgid ""
-"Critically discuss our cultural obsession with output efficiency and "
-"hustle."
+"Critically discuss our cultural obsession with output efficiency and hustle."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1072
@@ -4330,7 +4360,8 @@ msgid "Selling Insecurity?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1074
-msgid "Examine the ethics and impact of the multi-billion dollar diet industry."
+msgid ""
+"Examine the ethics and impact of the multi-billion dollar diet industry."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1075
@@ -4355,8 +4386,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1080
 msgid ""
-"Practice communicating a complex long-term health condition to a "
-"specialist."
+"Practice communicating a complex long-term health condition to a specialist."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1081
@@ -4369,8 +4399,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1083
 msgid ""
-"Analyze the neurological and psychological effects of excessive screen "
-"use."
+"Analyze the neurological and psychological effects of excessive screen use."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1084
@@ -4394,7 +4423,8 @@ msgid "This Is My Limit"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1089
-msgid "Practice assertively communicating personal boundaries to close family."
+msgid ""
+"Practice assertively communicating personal boundaries to close family."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1090
@@ -4407,8 +4437,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1092
 msgid ""
-"Roleplay a difficult conversation confronting a friend over a real "
-"betrayal."
+"Roleplay a difficult conversation confronting a friend over a real betrayal."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1093
@@ -4444,7 +4473,8 @@ msgid "Not Everything Is Fine"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1101
-msgid "Examine how relentless positivity can invalidate genuine emotional pain."
+msgid ""
+"Examine how relentless positivity can invalidate genuine emotional pain."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1102
@@ -4456,7 +4486,8 @@ msgid "I Really Got That Wrong"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1104
-msgid "Craft a sincere and specific apology for a serious interpersonal mistake."
+msgid ""
+"Craft a sincere and specific apology for a serious interpersonal mistake."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1105
@@ -4478,7 +4509,8 @@ msgid "Can We Get Past This?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1110
-msgid "Discuss what it takes to genuinely rebuild trust after a major mistake."
+msgid ""
+"Discuss what it takes to genuinely rebuild trust after a major mistake."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1111
@@ -4502,7 +4534,8 @@ msgid "Who's Tracking You?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1116
-msgid "Examine the trade-off between digital convenience and personal privacy."
+msgid ""
+"Examine the trade-off between digital convenience and personal privacy."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1117
@@ -4527,8 +4560,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1122
 msgid ""
-"Discuss the ethical and social implications of enhancing the human body "
-"with tech."
+"Discuss the ethical and social implications of enhancing the human body with"
+" tech."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1123
@@ -4606,7 +4639,8 @@ msgid "When Everything Goes Wrong"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1140
-msgid "Tell a story where one bad thing led to another in a chain of misfortune."
+msgid ""
+"Tell a story where one bad thing led to another in a chain of misfortune."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1141
@@ -4618,7 +4652,8 @@ msgid "You Won't Believe Who I Met"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1143
-msgid "Narrate a memorable strange or surreal encounter with an unusual person."
+msgid ""
+"Narrate a memorable strange or surreal encounter with an unusual person."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1144
@@ -4668,7 +4703,8 @@ msgid "Did That Really Happen?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1155
-msgid "Tell a gripping ghost story or local urban legend with dramatic effect."
+msgid ""
+"Tell a gripping ghost story or local urban legend with dramatic effect."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1156
@@ -4681,8 +4717,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1158
 msgid ""
-"Take a completely ordinary event and retell it with hilarious "
-"exaggeration."
+"Take a completely ordinary event and retell it with hilarious exaggeration."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1159
@@ -4706,7 +4741,8 @@ msgid "Why Does That Law Exist?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1164
-msgid "Articulate the reasoning behind a law that many people find questionable."
+msgid ""
+"Articulate the reasoning behind a law that many people find questionable."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1165
@@ -4757,7 +4793,8 @@ msgid "Where's the Line?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1176
-msgid "Debate where the boundary between free expression and harmful speech lies."
+msgid ""
+"Debate where the boundary between free expression and harmful speech lies."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1177
@@ -4769,7 +4806,8 @@ msgid "Do You Really Own It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1179
-msgid "Question whether consumers truly own the digital content they purchase."
+msgid ""
+"Question whether consumers truly own the digital content they purchase."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1180
@@ -4820,8 +4858,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1191
 msgid ""
-"Debate the long-term financial and lifestyle trade-offs of renting versus"
-" owning."
+"Debate the long-term financial and lifestyle trade-offs of renting versus "
+"owning."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1192
@@ -4834,8 +4872,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1194
 msgid ""
-"Explore the moral questions around accumulation and use of personal "
-"wealth."
+"Explore the moral questions around accumulation and use of personal wealth."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1195
@@ -4847,7 +4884,8 @@ msgid "Protect Yourself"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1197
-msgid "Discuss how insurance and risk management protect your financial future."
+msgid ""
+"Discuss how insurance and risk management protect your financial future."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1198
@@ -4860,8 +4898,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1200
 msgid ""
-"Explain the mechanics of a financial scam so others can recognize and "
-"avoid it."
+"Explain the mechanics of a financial scam so others can recognize and avoid "
+"it."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1201
@@ -4887,7 +4925,8 @@ msgid "The Long Game"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1206
-msgid "Discuss strategies for building financial security for the distant future."
+msgid ""
+"Discuss strategies for building financial security for the distant future."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1207
@@ -4951,7 +4990,8 @@ msgid "What's the Point?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1221
-msgid "Explore different philosophical answers to the question of life's purpose."
+msgid ""
+"Explore different philosophical answers to the question of life's purpose."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1222
@@ -4963,7 +5003,8 @@ msgid "Would You Do It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1224
-msgid "Debate the ethical and personal consequences of removing a painful memory."
+msgid ""
+"Debate the ethical and personal consequences of removing a painful memory."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1225
@@ -4975,7 +5016,8 @@ msgid "Is Anything Objective?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1227
-msgid "Explore the idea that truth can differ meaningfully between individuals."
+msgid ""
+"Explore the idea that truth can differ meaningfully between individuals."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1228
@@ -4987,7 +5029,8 @@ msgid "One Small Choice"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1230
-msgid "Trace how a tiny past decision led to major unexpected life consequences."
+msgid ""
+"Trace how a tiny past decision led to major unexpected life consequences."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1231
@@ -5000,8 +5043,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1233
 msgid ""
-"Practice delivering direct honest feedback to a friend who has acted "
-"badly."
+"Practice delivering direct honest feedback to a friend who has acted badly."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1234
@@ -5059,7 +5101,8 @@ msgid "Exit a Toxic Space"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1248
-msgid "Gracefully remove yourself from a conversation or space that is harmful."
+msgid ""
+"Gracefully remove yourself from a conversation or space that is harmful."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1249
@@ -5095,7 +5138,8 @@ msgid "Are They Serious?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1257
-msgid "Learn to recognize and correctly interpret mild sarcasm in everyday talk."
+msgid ""
+"Learn to recognize and correctly interpret mild sarcasm in everyday talk."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1258
@@ -5108,8 +5152,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1260
 msgid ""
-"Use humor about your own flaws in a way that's charming not self-"
-"defeating."
+"Use humor about your own flaws in a way that's charming not self-defeating."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1261
@@ -5121,7 +5164,8 @@ msgid "Why Did That Land?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1263
-msgid "Analyze the mechanics and cultural context that make a specific joke work."
+msgid ""
+"Analyze the mechanics and cultural context that make a specific joke work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1264
@@ -5148,8 +5192,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1269
 msgid ""
-"Identify and discuss irony in situations that are simultaneously comic "
-"and tragic."
+"Identify and discuss irony in situations that are simultaneously comic and "
+"tragic."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1270
@@ -5176,8 +5220,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1275
 msgid ""
-"Deliver a joke or observation with a completely neutral tone and "
-"expression."
+"Deliver a joke or observation with a completely neutral tone and expression."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1276
@@ -5202,8 +5245,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1281
 msgid ""
-"Explain a culturally specific concept that has no direct English "
-"equivalent."
+"Explain a culturally specific concept that has no direct English equivalent."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1282
@@ -5224,8 +5266,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1287
 msgid ""
-"Debate when adopting elements of another culture crosses into "
-"appropriation."
+"Debate when adopting elements of another culture crosses into appropriation."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1288
@@ -5237,7 +5278,8 @@ msgid "Words Change How We Think"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1290
-msgid "Explore the Sapir-Whorf hypothesis and how language influences perception."
+msgid ""
+"Explore the Sapir-Whorf hypothesis and how language influences perception."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1291
@@ -5249,7 +5291,8 @@ msgid "What's Acceptable Here?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1293
-msgid "Discuss how norms around respectful language vary by region and culture."
+msgid ""
+"Discuss how norms around respectful language vary by region and culture."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1294
@@ -5288,7 +5331,8 @@ msgid "Lost in Translation"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1302
-msgid "Explore why perfect translation between languages is nearly impossible."
+msgid ""
+"Explore why perfect translation between languages is nearly impossible."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1303
@@ -5315,8 +5359,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1308
 msgid ""
-"Explore our cosmic position and the philosophical weight of a vast "
-"universe."
+"Explore our cosmic position and the philosophical weight of a vast universe."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1309
@@ -5355,8 +5398,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1317
 msgid ""
-"Explore how evolutionary history shapes modern human behavior and "
-"instincts."
+"Explore how evolutionary history shapes modern human behavior and instincts."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1318
@@ -5382,7 +5424,8 @@ msgid "How Do They Do It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1323
-msgid "Discuss how humans and animals survive in deserts tundras or deep caves."
+msgid ""
+"Discuss how humans and animals survive in deserts tundras or deep caves."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1324
@@ -5409,8 +5452,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1329
 msgid ""
-"Take a widely rejected position and construct the most compelling case "
-"for it."
+"Take a widely rejected position and construct the most compelling case for "
+"it."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1330
@@ -5423,8 +5466,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1332
 msgid ""
-"Engage with a genuinely complex ethical situation that has no clear right"
-" answer."
+"Engage with a genuinely complex ethical situation that has no clear right "
+"answer."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1333
@@ -5436,7 +5479,8 @@ msgid "Make the Mess Clear"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1335
-msgid "Distill a multi-faceted issue into a clear and coherent spoken summary."
+msgid ""
+"Distill a multi-faceted issue into a clear and coherent spoken summary."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1336
@@ -5475,8 +5519,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1344
 msgid ""
-"Examine the rhetoric structure and lasting impact of a landmark "
-"historical speech."
+"Examine the rhetoric structure and lasting impact of a landmark historical "
+"speech."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1345
@@ -5489,8 +5533,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1347
 msgid ""
-"Speak fluently and continuously for three full minutes on a randomly "
-"chosen topic."
+"Speak fluently and continuously for three full minutes on a randomly chosen "
+"topic."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1348
@@ -5530,7 +5574,8 @@ msgid "Sell It Live"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1356
-msgid "Deliver a live persuasive pitch or full professional presentation in L2."
+msgid ""
+"Deliver a live persuasive pitch or full professional presentation in L2."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1357
@@ -5543,8 +5588,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1359
 msgid ""
-"Practice advanced negotiation tactics in a high-pressure simulated "
-"scenario."
+"Practice advanced negotiation tactics in a high-pressure simulated scenario."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1360
@@ -5569,8 +5613,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1365
 msgid ""
-"Discuss long-term strategic planning and how to communicate "
-"organizational vision."
+"Discuss long-term strategic planning and how to communicate organizational "
+"vision."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1366
@@ -5625,8 +5669,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1377
 msgid ""
-"Critically evaluate the strengths and failures of modern education "
-"systems."
+"Critically evaluate the strengths and failures of modern education systems."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1378
@@ -5651,8 +5694,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1383
 msgid ""
-"Examine how democratic theory holds up against real-world political "
-"systems."
+"Examine how democratic theory holds up against real-world political systems."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1384
@@ -5693,8 +5735,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1392
 msgid ""
-"Discuss how cities can be designed to be sustainable liveable and "
-"equitable."
+"Discuss how cities can be designed to be sustainable liveable and equitable."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1393
@@ -5706,7 +5747,8 @@ msgid "One World or Many?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1395
-msgid "Analyze the economic and cultural consequences of global interconnection."
+msgid ""
+"Analyze the economic and cultural consequences of global interconnection."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1396
@@ -5719,8 +5761,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1398
 msgid ""
-"Discuss the principles and real-world limits of international human "
-"rights law."
+"Discuss the principles and real-world limits of international human rights "
+"law."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1399
@@ -5733,8 +5775,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1401
 msgid ""
-"Trace the history and debate the future of humanity's exploration of "
-"space."
+"Trace the history and debate the future of humanity's exploration of space."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1402
@@ -5760,7 +5801,8 @@ msgid "Everything Is Connected"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1407
-msgid "Explore how IoT is transforming infrastructure industry and daily life."
+msgid ""
+"Explore how IoT is transforming infrastructure industry and daily life."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1408
@@ -5785,8 +5827,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1413
 msgid ""
-"Analyze the global stakes of cybersecurity in an era of information "
-"warfare."
+"Analyze the global stakes of cybersecurity in an era of information warfare."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1414
@@ -5940,7 +5981,8 @@ msgid "the Professional Phase"
 msgstr ""
 
 #: coglex/dynamic/content/stages.py:18
-msgid "Achieve professional competence, academic debate, and high-level analysis."
+msgid ""
+"Achieve professional competence, academic debate, and high-level analysis."
 msgstr ""
 
 #: coglex/dynamic/content/stages.py:19
@@ -5964,7 +6006,8 @@ msgid "First Sounds"
 msgstr ""
 
 #: coglex/dynamic/content/units.py:3
-msgid "Learn foundational letter sounds, pronunciation basics, and the alphabet."
+msgid ""
+"Learn foundational letter sounds, pronunciation basics, and the alphabet."
 msgstr ""
 
 #: coglex/dynamic/content/units.py:4
@@ -5991,8 +6034,8 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:9
 msgid ""
-"Master essential high-frequency vocabulary, key nouns, and basics for "
-"daily survival."
+"Master essential high-frequency vocabulary, key nouns, and basics for daily "
+"survival."
 msgstr ""
 
 #: coglex/dynamic/content/units.py:10
@@ -6028,7 +6071,8 @@ msgid "The Café"
 msgstr ""
 
 #: coglex/dynamic/content/units.py:18
-msgid "Learn to order food and drinks and handle basic interactions in a café."
+msgid ""
+"Learn to order food and drinks and handle basic interactions in a café."
 msgstr ""
 
 #: coglex/dynamic/content/units.py:19
@@ -7836,8 +7880,8 @@ msgstr ""
 
 #: coglex/templates/ongoing.html:110
 msgid ""
-"I am not satisfied with your performance today, but mistakes are just "
-"data after all."
+"I am not satisfied with your performance today, but mistakes are just data "
+"after all."
 msgstr ""
 
 #: coglex/templates/ongoing.html:115
@@ -8271,4 +8315,3 @@ msgstr ""
 #: coglex/templates/syllabus.html:166
 msgid "Start Lesson"
 msgstr ""
-

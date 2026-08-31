@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-08-21 02:24+0100\n"
 "PO-Revision-Date: 2026-07-23 03:51+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: id\n"
 "Language-Team: id <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: coglex/dynamic/content/classes.py:1
@@ -60,7 +60,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:11
 msgid "Your Safety Phrases"
-msgstr ""
+msgstr "Frase Keamanan Anda"
 
 #: coglex/dynamic/content/classes.py:12
 msgid "Learn to signal confusion and ask for help immediately."
@@ -104,7 +104,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:22
 msgid "First Introduction"
-msgstr ""
+msgstr "Perkenalan Pertama"
 
 #: coglex/dynamic/content/classes.py:23
 msgid "Mini Roleplay"
@@ -120,7 +120,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:26
 msgid "Stay Alive Vocabulary"
-msgstr ""
+msgstr "Kosakata Tetap Hidup"
 
 #: coglex/dynamic/content/classes.py:27
 msgid "The three nouns you need to survive anywhere in the world."
@@ -128,11 +128,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:28
 msgid "Taxi Hotel Airport"
-msgstr ""
+msgstr "Bandara Hotel Taksi"
 
 #: coglex/dynamic/content/classes.py:29
 msgid "Get Around Anywhere"
-msgstr ""
+msgstr "Berkeliling Ke Mana Saja"
 
 #: coglex/dynamic/content/classes.py:30
 msgid "Essential travel nouns for navigating any new city."
@@ -152,67 +152,71 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:34
 msgid "This & That"
-msgstr ""
+msgstr "Ini & Itu"
 
 #: coglex/dynamic/content/classes.py:35
 msgid "Point at Everything"
-msgstr ""
+msgstr "Tunjuk Segalanya"
 
 #: coglex/dynamic/content/classes.py:36
 msgid "Use the two most useful pointer words to communicate instantly."
 msgstr ""
+"Gunakan dua kata penunjuk yang paling berguna untuk berkomunikasi secara "
+"instan."
 
 #: coglex/dynamic/content/classes.py:37
 msgid "Red Blue Green"
-msgstr ""
+msgstr "Merah Biru Hijau"
 
 #: coglex/dynamic/content/classes.py:38
 msgid "Color the World"
-msgstr ""
+msgstr "Warnai Dunia"
 
 #: coglex/dynamic/content/classes.py:39
 msgid "Learn the primary colors with visual cues on screen."
-msgstr ""
+msgstr "Pelajari warna primer dengan isyarat visual di layar."
 
 #: coglex/dynamic/content/classes.py:40
 msgid "Big vs. Small"
-msgstr ""
+msgstr "Besar vs Kecil"
 
 #: coglex/dynamic/content/classes.py:41
 msgid "Describe Size"
-msgstr ""
+msgstr "Jelaskan Ukuran"
 
 #: coglex/dynamic/content/classes.py:42
 msgid "Compare objects using the two most fundamental size words."
-msgstr ""
+msgstr "Bandingkan objek menggunakan dua kata ukuran paling mendasar."
 
 #: coglex/dynamic/content/classes.py:43
 msgid "Hot vs. Cold"
-msgstr ""
+msgstr "Panas vs. Dingin"
 
 #: coglex/dynamic/content/classes.py:44
 msgid "Describe Temperature"
-msgstr ""
+msgstr "Jelaskan Suhu"
 
 #: coglex/dynamic/content/classes.py:45
 msgid "Use contrast to learn two essential descriptive words."
-msgstr ""
+msgstr "Gunakan kontras untuk mempelajari dua kata deskriptif penting."
 
 #: coglex/dynamic/content/classes.py:46
 msgid "Describe an Object"
-msgstr ""
+msgstr "Jelaskan suatu Objek"
 
 #: coglex/dynamic/content/classes.py:47
 msgid "Combine What You Know"
-msgstr ""
+msgstr "Gabungkan Apa yang Anda Ketahui"
 
 #: coglex/dynamic/content/classes.py:48
 msgid "Combine color and size to describe a simple everyday object."
 msgstr ""
+"Gabungkan warna dan ukuran untuk mendeskripsikan objek sederhana sehari-"
+"hari."
 
 #: coglex/dynamic/content/classes.py:49
 msgid "Mom & Dad"
-msgstr ""
+msgstr "Ibu & Ayah"
 
 #: coglex/dynamic/content/classes.py:50
 msgid "Your Closest People"
@@ -220,7 +224,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:51
 msgid "Learn the words for the two most universal family members."
-msgstr ""
+msgstr "Pelajari kata-kata untuk dua anggota keluarga yang paling universal."
 
 #: coglex/dynamic/content/classes.py:52
 msgid "Brother & Sister"
@@ -276,7 +280,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:65
 msgid "Coffee or Tea?"
-msgstr ""
+msgstr "Kopi atau Teh?"
 
 #: coglex/dynamic/content/classes.py:66
 msgid "Roleplay ordering your first hot drink in the target language."
@@ -353,122 +357,127 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:84
 msgid "Roleplay hailing and communicating with a taxi or rideshare driver."
 msgstr ""
+"Permainan peran memanggil dan berkomunikasi dengan pengemudi taksi atau "
+"rideshare."
 
 #: coglex/dynamic/content/classes.py:85
 msgid "Buy a Ticket"
-msgstr ""
+msgstr "Beli Tiket"
 
 #: coglex/dynamic/content/classes.py:86
 msgid "At the Counter"
-msgstr ""
+msgstr "Di Konter"
 
 #: coglex/dynamic/content/classes.py:87
 msgid "Practice purchasing a transport ticket at a booth or machine."
-msgstr ""
+msgstr "Berlatihlah membeli tiket transportasi di loket atau mesin."
 
 #: coglex/dynamic/content/classes.py:88
 msgid "Stop Here Please"
-msgstr ""
+msgstr "Tolong Berhenti Di Sini"
 
 #: coglex/dynamic/content/classes.py:89
 msgid "Your Exit"
-msgstr ""
+msgstr "Pintu Keluar Anda"
 
 #: coglex/dynamic/content/classes.py:90
 msgid "Tell a driver exactly where to let you off."
-msgstr ""
+msgstr "Beri tahu pengemudi di mana tepatnya Anda harus turun."
 
 #: coglex/dynamic/content/classes.py:91
 msgid "Check In"
-msgstr ""
+msgstr "Lapor Masuk"
 
 #: coglex/dynamic/content/classes.py:92
 msgid "Welcome to the Hotel"
-msgstr ""
+msgstr "Selamat datang di Hotel"
 
 #: coglex/dynamic/content/classes.py:93
 msgid "Roleplay the standard hotel check-in process step by step."
-msgstr ""
+msgstr "Mainkan proses check-in hotel standar langkah demi langkah."
 
 #: coglex/dynamic/content/classes.py:94
 msgid "Room Problem"
-msgstr ""
+msgstr "Masalah Kamar"
 
 #: coglex/dynamic/content/classes.py:95
 msgid "Report an Issue"
-msgstr ""
+msgstr "Laporkan Masalah"
 
 #: coglex/dynamic/content/classes.py:96
 msgid "Report a common hotel room problem clearly and politely."
-msgstr ""
+msgstr "Laporkan masalah umum kamar hotel dengan jelas dan sopan."
 
 #: coglex/dynamic/content/classes.py:97
 msgid "Ask for Wi-Fi"
-msgstr ""
+msgstr "Minta Wi-Fi"
 
 #: coglex/dynamic/content/classes.py:98
 msgid "Get Connected"
-msgstr ""
+msgstr "Terhubung"
 
 #: coglex/dynamic/content/classes.py:99
 msgid "Learn to ask for the Wi-Fi name and password at any hotel."
-msgstr ""
+msgstr "Pelajari cara menanyakan nama dan kata sandi Wi-Fi di hotel mana pun."
 
 #: coglex/dynamic/content/classes.py:100
 msgid "Breakfast Times"
-msgstr ""
+msgstr "Waktu Sarapan"
 
 #: coglex/dynamic/content/classes.py:101
 msgid "When Do You Serve?"
-msgstr ""
+msgstr "Kapan Anda Melayani?"
 
 #: coglex/dynamic/content/classes.py:102
 msgid "Ask about and understand hotel breakfast hours."
-msgstr ""
+msgstr "Tanyakan tentang dan pahami jam sarapan hotel."
 
 #: coglex/dynamic/content/classes.py:103
 msgid "Check Out"
-msgstr ""
+msgstr "Memeriksa"
 
-#: coglex/dynamic/content/classes.py:104 coglex/dynamic/content/classes.py:1247
+#: coglex/dynamic/content/classes.py:104
+#: coglex/dynamic/content/classes.py:1247
 msgid "Time to Leave"
-msgstr ""
+msgstr "Saatnya Pergi"
 
 #: coglex/dynamic/content/classes.py:105
 msgid "Roleplay the full check-out process including settling the bill."
-msgstr ""
+msgstr "Mainkan proses check-out lengkap termasuk penyelesaian tagihan."
 
 #: coglex/dynamic/content/classes.py:106
 msgid "Do You Speak?"
-msgstr ""
+msgstr "Apakah Anda Berbicara?"
 
 #: coglex/dynamic/content/classes.py:107
 msgid "Find Common Ground"
-msgstr ""
+msgstr "Temukan Kesamaan"
 
 #: coglex/dynamic/content/classes.py:108
 msgid "Ask if someone shares a language before diving into conversation."
-msgstr ""
+msgstr "Tanyakan apakah seseorang berbagi bahasa sebelum memulai percakapan."
 
 #: coglex/dynamic/content/classes.py:109
 msgid "Give a Compliment"
-msgstr ""
+msgstr "Berikan Pujian"
 
 #: coglex/dynamic/content/classes.py:110
 msgid "Break the Ice"
-msgstr ""
+msgstr "Pecahkan Kebekuan"
 
 #: coglex/dynamic/content/classes.py:111
 msgid "Learn to give simple friendly compliments to strangers or new friends."
 msgstr ""
+"Belajarlah untuk memberikan pujian ramah yang sederhana kepada orang asing "
+"atau teman baru."
 
 #: coglex/dynamic/content/classes.py:112
 msgid "Why? Because"
-msgstr ""
+msgstr "Mengapa? Karena"
 
 #: coglex/dynamic/content/classes.py:113
 msgid "Reason & Explain"
-msgstr ""
+msgstr "Alasan & Penjelasan"
 
 #: coglex/dynamic/content/classes.py:114
 msgid "Use the two most important connective words to give simple reasons."
@@ -569,10 +578,11 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:138
 msgid "Read and say the time using hours and minutes in your target language."
 msgstr ""
+"Baca dan ucapkan waktu menggunakan jam dan menit dalam bahasa target Anda."
 
 #: coglex/dynamic/content/classes.py:139
 msgid "Days of the Week"
-msgstr ""
+msgstr "Hari dalam Seminggu"
 
 #: coglex/dynamic/content/classes.py:140
 msgid "Plan Your Week"
@@ -588,7 +598,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:143
 msgid "Mark Your Calendar"
-msgstr ""
+msgstr "Tandai Kalender Anda"
 
 #: coglex/dynamic/content/classes.py:144
 msgid "Say and understand months and full calendar dates."
@@ -608,11 +618,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:148
 msgid "Make a Reservation"
-msgstr ""
+msgstr "Buat Reservasi"
 
 #: coglex/dynamic/content/classes.py:149
 msgid "Book Your Spot"
-msgstr ""
+msgstr "Pesan Tempat Anda"
 
 #: coglex/dynamic/content/classes.py:150
 msgid "Roleplay booking a table appointment or room over the phone."
@@ -629,10 +639,12 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:153
 msgid "Ask locals or staff where to find the right stop or platform."
 msgstr ""
+"Tanyakan kepada penduduk setempat atau staf di mana menemukan pemberhentian "
+"atau peron yang tepat."
 
 #: coglex/dynamic/content/classes.py:154
 msgid "Read the Schedule"
-msgstr ""
+msgstr "Baca Jadwalnya"
 
 #: coglex/dynamic/content/classes.py:155
 msgid "Departures & Arrivals"
@@ -640,7 +652,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:156
 msgid "Practice interpreting a simple public transport timetable."
-msgstr ""
+msgstr "Berlatih menafsirkan jadwal angkutan umum sederhana."
 
 #: coglex/dynamic/content/classes.py:157
 msgid "Which Train?"
@@ -656,7 +668,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:160
 msgid "Validate Your Ticket"
-msgstr ""
+msgstr "Validasi Tiket Anda"
 
 #: coglex/dynamic/content/classes.py:161
 msgid "Don't Get Fined"
@@ -716,14 +728,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:175
 msgid "Bags & Receipts"
-msgstr ""
+msgstr "Tas & Kwitansi"
 
 #: coglex/dynamic/content/classes.py:176
 msgid "At the Register"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:177
-msgid "Handle the final steps of a supermarket visit including bags and receipts."
+msgid ""
+"Handle the final steps of a supermarket visit including bags and receipts."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:178
@@ -776,7 +789,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:190
 msgid "Know the Rules"
-msgstr ""
+msgstr "Ketahui Aturannya"
 
 #: coglex/dynamic/content/classes.py:191
 msgid "Photography OK?"
@@ -816,7 +829,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:200
 msgid "Low Battery?"
-msgstr ""
+msgstr "Baterai lemah?"
 
 #: coglex/dynamic/content/classes.py:201
 msgid "Ask to borrow a phone charger or locate the right wall adapter."
@@ -848,7 +861,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:208
 msgid "Use a Public Outlet"
-msgstr ""
+msgstr "Gunakan Outlet Umum"
 
 #: coglex/dynamic/content/classes.py:209
 msgid "Can I Plug In?"
@@ -872,7 +885,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:214
 msgid "Rain Snow Sun Wind"
-msgstr ""
+msgstr "Hujan Salju Angin Matahari"
 
 #: coglex/dynamic/content/classes.py:215
 msgid "Weather Words"
@@ -896,7 +909,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:220
 msgid "Too Hot or Too Cold"
-msgstr ""
+msgstr "Terlalu Panas atau Terlalu Dingin"
 
 #: coglex/dynamic/content/classes.py:221
 msgid "Express Discomfort"
@@ -908,15 +921,16 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:223
 msgid "Umbrella or Jacket?"
-msgstr ""
+msgstr "Payung atau Jaket?"
 
 #: coglex/dynamic/content/classes.py:224
 msgid "Be Prepared"
-msgstr ""
+msgstr "Dipersiapkan"
 
 #: coglex/dynamic/content/classes.py:225
 msgid "Ask for weather gear when caught unprepared by the elements."
 msgstr ""
+"Mintalah perlengkapan cuaca jika Anda tidak siap menghadapi cuaca buruk."
 
 #: coglex/dynamic/content/classes.py:226
 msgid "Find an ATM"
@@ -928,11 +942,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:228
 msgid "Ask where the nearest ATM or bank branch is located."
-msgstr ""
+msgstr "Tanyakan di mana letak ATM atau cabang bank terdekat."
 
 #: coglex/dynamic/content/classes.py:229
 msgid "Exchange Currency"
-msgstr ""
+msgstr "Pertukaran Mata Uang"
 
 #: coglex/dynamic/content/classes.py:230
 msgid "Swap Your Money"
@@ -940,11 +954,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:231
 msgid "Roleplay exchanging foreign currency at a bureau or bank."
-msgstr ""
+msgstr "Roleplay penukaran mata uang asing di biro atau bank."
 
 #: coglex/dynamic/content/classes.py:232
 msgid "Cash or Card?"
-msgstr ""
+msgstr "Uang Tunai atau Kartu?"
 
 #: coglex/dynamic/content/classes.py:233
 msgid "How Do You Pay?"
@@ -976,7 +990,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:240
 msgid "Handle a basic banking problem like a card swallowed by an ATM."
-msgstr ""
+msgstr "Tangani masalah dasar perbankan seperti kartu yang ditelan ATM."
 
 #: coglex/dynamic/content/classes.py:241
 msgid "Morning Routine"
@@ -1016,11 +1030,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:250
 msgid "Evening Wind-Down"
-msgstr ""
+msgstr "Istirahat Sore"
 
 #: coglex/dynamic/content/classes.py:251
 msgid "End Your Day"
-msgstr ""
+msgstr "Akhiri Hari Anda"
 
 #: coglex/dynamic/content/classes.py:252
 msgid "Describe what you typically do to relax after work or school."
@@ -1060,7 +1074,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:261
 msgid "Learn the names of rooms and key furniture items in a home."
-msgstr ""
+msgstr "Pelajari nama-nama ruangan dan perabot utama di sebuah rumah."
 
 #: coglex/dynamic/content/classes.py:262
 msgid "Kitchen Appliances"
@@ -1076,7 +1090,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:265
 msgid "Cleaning & Chores"
-msgstr ""
+msgstr "Pembersihan & Pekerjaan Rumah"
 
 #: coglex/dynamic/content/classes.py:266 coglex/dynamic/content/classes.py:812
 msgid "Who Does What?"
@@ -1085,10 +1099,12 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:267
 msgid "Talk about household chores and who is responsible for them."
 msgstr ""
+"Bicarakan tentang pekerjaan rumah tangga dan siapa yang bertanggung jawab "
+"atasnya."
 
 #: coglex/dynamic/content/classes.py:268
 msgid "Find the Lost Item"
-msgstr ""
+msgstr "Temukan Barang yang Hilang"
 
 #: coglex/dynamic/content/classes.py:269
 msgid "Where Did I Put It?"
@@ -1097,58 +1113,63 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:270
 msgid "Describe where you last saw something and ask for help finding it."
 msgstr ""
+"Jelaskan di mana terakhir kali Anda melihat sesuatu dan mintalah bantuan "
+"untuk menemukannya."
 
 #: coglex/dynamic/content/classes.py:271
 msgid "Invite a Guest"
-msgstr ""
+msgstr "Undang Tamu"
 
 #: coglex/dynamic/content/classes.py:272
 msgid "Come Over!"
-msgstr ""
+msgstr "Datang!"
 
 #: coglex/dynamic/content/classes.py:273
 msgid "Practice inviting someone to your home and planning the visit."
 msgstr ""
+"Berlatihlah mengundang seseorang ke rumah Anda dan merencanakan "
+"kunjungannya."
 
 #: coglex/dynamic/content/classes.py:274
 msgid "Rent & Bills"
-msgstr ""
+msgstr "Sewa & Tagihan"
 
 #: coglex/dynamic/content/classes.py:275
 msgid "Cover the Costs"
-msgstr ""
+msgstr "Tutupi Biayanya"
 
 #: coglex/dynamic/content/classes.py:276
 msgid "Discuss rent amounts utility bills and payment schedules."
-msgstr ""
+msgstr "Diskusikan jumlah sewa tagihan utilitas dan jadwal pembayaran."
 
 #: coglex/dynamic/content/classes.py:277
 msgid "Body Parts"
-msgstr ""
+msgstr "Bagian Tubuh"
 
 #: coglex/dynamic/content/classes.py:278
 msgid "Name Your Body"
-msgstr ""
+msgstr "Beri Nama Tubuh Anda"
 
 #: coglex/dynamic/content/classes.py:279
 msgid "Learn the essential vocabulary for parts of the human body."
-msgstr ""
+msgstr "Pelajari kosakata penting untuk bagian tubuh manusia."
 
 #: coglex/dynamic/content/classes.py:280
 msgid "I Feel Sick"
-msgstr ""
+msgstr "Saya merasa sakit"
 
 #: coglex/dynamic/content/classes.py:281
 msgid "Describe Symptoms"
-msgstr ""
+msgstr "Jelaskan Gejalanya"
 
 #: coglex/dynamic/content/classes.py:282
 msgid "Describe common illness symptoms clearly to a doctor or pharmacist."
 msgstr ""
+"Jelaskan gejala umum penyakit dengan jelas kepada dokter atau apoteker."
 
 #: coglex/dynamic/content/classes.py:283
 msgid "At the Pharmacy"
-msgstr ""
+msgstr "Di Apotek"
 
 #: coglex/dynamic/content/classes.py:284
 msgid "Get Medicine"
@@ -1188,7 +1209,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:293
 msgid "What Can You Eat?"
-msgstr ""
+msgstr "Apa yang Bisa Kamu Makan?"
 
 #: coglex/dynamic/content/classes.py:294
 msgid "Talk about dietary choices restrictions and food allergies."
@@ -1361,14 +1382,15 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:336
 msgid "Roleplay dropping off clothes and asking about dry-cleaning services."
 msgstr ""
+"Roleplay mengantarkan pakaian dan menanyakan tentang layanan dry-cleaning."
 
 #: coglex/dynamic/content/classes.py:337
 msgid "At the Tailor"
-msgstr ""
+msgstr "Di Penjahit"
 
 #: coglex/dynamic/content/classes.py:338
 msgid "Adjust the Fit"
-msgstr ""
+msgstr "Sesuaikan Kesesuaiannya"
 
 #: coglex/dynamic/content/classes.py:339
 msgid "Ask a tailor to make specific adjustments to your clothes."
@@ -1376,7 +1398,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:340
 msgid "Send a Package"
-msgstr ""
+msgstr "Kirim Paket"
 
 #: coglex/dynamic/content/classes.py:341
 msgid "At the Post Office"
@@ -1384,87 +1406,91 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:342
 msgid "Roleplay sending a package and asking about delivery options."
-msgstr ""
+msgstr "Roleplay mengirim paket dan menanyakan tentang opsi pengiriman."
 
 #: coglex/dynamic/content/classes.py:343
 msgid "Join the Gym"
-msgstr ""
+msgstr "Bergabunglah dengan Gimnasium"
 
 #: coglex/dynamic/content/classes.py:344
 msgid "New Member"
-msgstr ""
+msgstr "Anggota Baru"
 
 #: coglex/dynamic/content/classes.py:345
 msgid "Inquire about and sign up for a gym membership at a local gym."
-msgstr ""
+msgstr "Tanyakan tentang dan daftar keanggotaan gym di gym lokal."
 
 #: coglex/dynamic/content/classes.py:346
 msgid "Hire Help at Home"
-msgstr ""
+msgstr "Sewa Bantuan di Rumah"
 
 #: coglex/dynamic/content/classes.py:347
 msgid "Fix It or Clean It"
-msgstr ""
+msgstr "Perbaiki atau Bersihkan"
 
 #: coglex/dynamic/content/classes.py:348
 msgid "Discuss hiring someone to repair or clean something in your home."
 msgstr ""
+"Diskusikan mempekerjakan seseorang untuk memperbaiki atau membersihkan "
+"sesuatu di rumah Anda."
 
 #: coglex/dynamic/content/classes.py:349
 msgid "Daily Commute"
-msgstr ""
+msgstr "Perjalanan Harian"
 
 #: coglex/dynamic/content/classes.py:350
 msgid "How Do You Get There?"
-msgstr ""
+msgstr "Bagaimana Anda Sampai di Sana?"
 
 #: coglex/dynamic/content/classes.py:351
 msgid "Describe how you travel to work and how long it takes."
 msgstr ""
+"Jelaskan bagaimana Anda melakukan perjalanan ke tempat kerja dan berapa lama"
+" waktu yang dibutuhkan."
 
 #: coglex/dynamic/content/classes.py:352
 msgid "Meet the Team"
-msgstr ""
+msgstr "Temui Tim"
 
 #: coglex/dynamic/content/classes.py:353
 msgid "New at Work"
-msgstr ""
+msgstr "Baru di Tempat Kerja"
 
 #: coglex/dynamic/content/classes.py:354
 msgid "Practice a natural self-introduction when starting a new job."
-msgstr ""
+msgstr "Latihlah pengenalan diri secara alami saat memulai pekerjaan baru."
 
 #: coglex/dynamic/content/classes.py:355
 msgid "Request Time Off"
-msgstr ""
+msgstr "Minta Waktu Istirahat"
 
 #: coglex/dynamic/content/classes.py:356
 msgid "I Need a Day Off"
-msgstr ""
+msgstr "Saya Butuh Hari Libur"
 
 #: coglex/dynamic/content/classes.py:357
 msgid "Learn how to politely ask for annual leave or sick leave."
-msgstr ""
+msgstr "Pelajari cara meminta cuti tahunan atau cuti sakit dengan sopan."
 
 #: coglex/dynamic/content/classes.py:358
 msgid "Report a Tech Problem"
-msgstr ""
+msgstr "Laporkan Masalah Teknologi"
 
 #: coglex/dynamic/content/classes.py:359
 msgid "Something's Broken"
-msgstr ""
+msgstr "Ada yang Rusak"
 
 #: coglex/dynamic/content/classes.py:360
 msgid "Report a common office equipment problem to a colleague or IT."
-msgstr ""
+msgstr "Laporkan masalah umum peralatan kantor kepada kolega atau TI."
 
 #: coglex/dynamic/content/classes.py:361
 msgid "Coffee Machine Chat"
-msgstr ""
+msgstr "Obrolan Mesin Kopi"
 
 #: coglex/dynamic/content/classes.py:362
 msgid "Casual Office Talk"
-msgstr ""
+msgstr "Obrolan Kantor Santai"
 
 #: coglex/dynamic/content/classes.py:363
 msgid "Practice natural small talk with colleagues during a break."
@@ -1472,7 +1498,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:364
 msgid "My Job Responsibilities"
-msgstr ""
+msgstr "Tanggung Jawab Pekerjaan Saya"
 
 #: coglex/dynamic/content/classes.py:365
 msgid "What I Actually Do"
@@ -1577,6 +1603,7 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:390
 msgid "Discuss playing language-based digital games as a learning tool."
 msgstr ""
+"Diskusikan bermain game digital berbasis bahasa sebagai alat pembelajaran."
 
 #: coglex/dynamic/content/classes.py:391
 msgid "My Side Project"
@@ -1584,7 +1611,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:392
 msgid "What Are You Building?"
-msgstr ""
+msgstr "Apa yang Sedang Anda Bangun?"
 
 #: coglex/dynamic/content/classes.py:393
 msgid "Describe a personal project you are working on outside of work."
@@ -1596,149 +1623,161 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:395
 msgid "Get Outside"
-msgstr ""
+msgstr "Keluar"
 
 #: coglex/dynamic/content/classes.py:396
 msgid "Talk about hiking camping or other outdoor activities you enjoy."
 msgstr ""
+"Bicarakan tentang hiking, berkemah, atau aktivitas luar ruangan lainnya yang"
+" Anda sukai."
 
 #: coglex/dynamic/content/classes.py:397
 msgid "Music Preferences"
-msgstr ""
+msgstr "Preferensi Musik"
 
 #: coglex/dynamic/content/classes.py:398
 msgid "What Do You Listen To?"
-msgstr ""
+msgstr "Apa yang Anda Dengarkan?"
 
 #: coglex/dynamic/content/classes.py:399
 msgid "Discuss your favorite music genres artists and listening habits."
 msgstr ""
+"Diskusikan artis genre musik favorit Anda dan kebiasaan mendengarkannya."
 
 #: coglex/dynamic/content/classes.py:400
 msgid "Recommend a Hobby"
-msgstr ""
+msgstr "Rekomendasikan Hobi"
 
 #: coglex/dynamic/content/classes.py:401
 msgid "Try This!"
-msgstr ""
+msgstr "Coba Ini!"
 
 #: coglex/dynamic/content/classes.py:402
 msgid "Suggest a hobby you love to a friend and explain why they'd enjoy it."
 msgstr ""
+"Sarankan hobi yang Anda sukai kepada teman dan jelaskan mengapa mereka "
+"menikmatinya."
 
 #: coglex/dynamic/content/classes.py:403
 msgid "Invite Friends Out"
-msgstr ""
+msgstr "Undang Teman Keluar"
 
 #: coglex/dynamic/content/classes.py:404
 msgid "Weekend Plans?"
-msgstr ""
+msgstr "Rencana Akhir Pekan?"
 
 #: coglex/dynamic/content/classes.py:405
 msgid "Plan and suggest a weekend outing with a group of friends."
-msgstr ""
+msgstr "Rencanakan dan sarankan tamasya akhir pekan bersama sekelompok teman."
 
 #: coglex/dynamic/content/classes.py:406
 msgid "Accept or Decline"
-msgstr ""
+msgstr "Terima atau Tolak"
 
 #: coglex/dynamic/content/classes.py:407
 msgid "In or Out?"
-msgstr ""
+msgstr "Masuk atau Keluar?"
 
 #: coglex/dynamic/content/classes.py:408
 msgid "Respond to a social invitation gracefully whether yes or no."
-msgstr ""
+msgstr "Tanggapi undangan sosial dengan anggun, baik ya atau tidak."
 
 #: coglex/dynamic/content/classes.py:409
 msgid "Split the Bill"
-msgstr ""
+msgstr "Pisahkan RUU itu"
 
 #: coglex/dynamic/content/classes.py:410
 msgid "Who Owes What?"
-msgstr ""
+msgstr "Siapa yang Berutang Apa?"
 
 #: coglex/dynamic/content/classes.py:411
 msgid "Navigate dividing a restaurant bill between multiple people."
-msgstr ""
+msgstr "Navigasikan pembagian tagihan restoran kepada beberapa orang."
 
 #: coglex/dynamic/content/classes.py:412
 msgid "Dietary Restrictions"
-msgstr ""
+msgstr "Pembatasan Diet"
 
 #: coglex/dynamic/content/classes.py:413
 msgid "Can Everyone Eat?"
-msgstr ""
+msgstr "Bolehkah Semua Orang Makan?"
 
 #: coglex/dynamic/content/classes.py:414
 msgid "Talk about food needs for a group when planning a meal out."
 msgstr ""
+"Bicarakan tentang kebutuhan makanan untuk suatu kelompok saat merencanakan "
+"makan di luar."
 
 #: coglex/dynamic/content/classes.py:415
 msgid "Introduce Two People"
-msgstr ""
+msgstr "Perkenalkan Dua Orang"
 
 #: coglex/dynamic/content/classes.py:416
 msgid "You Two Should Meet"
-msgstr ""
+msgstr "Kalian berdua harus bertemu"
 
 #: coglex/dynamic/content/classes.py:417
 msgid "Practice a natural third-party introduction between two strangers."
-msgstr ""
+msgstr "Latih perkenalan pihak ketiga yang alami antara dua orang asing."
 
 #: coglex/dynamic/content/classes.py:418
 msgid "Congratulations!"
-msgstr ""
+msgstr "Selamat!"
 
 #: coglex/dynamic/content/classes.py:419
 msgid "Celebrate a Win"
-msgstr ""
+msgstr "Rayakan Kemenangan"
 
 #: coglex/dynamic/content/classes.py:420
 msgid ""
-"Express congratulations warmly for life events like birthdays or "
-"promotions."
+"Express congratulations warmly for life events like birthdays or promotions."
 msgstr ""
+"Sampaikan ucapan selamat dengan hangat atas peristiwa kehidupan seperti "
+"ulang tahun atau promosi."
 
 #: coglex/dynamic/content/classes.py:421
 msgid "Upgrade Your Plan"
-msgstr ""
+msgstr "Tingkatkan Paket Anda"
 
 #: coglex/dynamic/content/classes.py:422
 msgid "Better Data Deal?"
-msgstr ""
+msgstr "Kesepakatan Data yang Lebih Baik?"
 
 #: coglex/dynamic/content/classes.py:423
 msgid "Roleplay visiting a phone store to upgrade your device or plan."
 msgstr ""
+"Roleplay mengunjungi toko telepon untuk meningkatkan perangkat atau paket "
+"Anda."
 
 #: coglex/dynamic/content/classes.py:424
 msgid "Broken Screen"
-msgstr ""
+msgstr "Layar Rusak"
 
 #: coglex/dynamic/content/classes.py:425
 msgid "Get It Fixed"
-msgstr ""
+msgstr "Perbaiki"
 
 #: coglex/dynamic/content/classes.py:426
 msgid "Describe a device problem and ask about repair options."
-msgstr ""
+msgstr "Jelaskan masalah perangkat dan tanyakan tentang opsi perbaikan."
 
 #: coglex/dynamic/content/classes.py:427
 msgid "Speak More Slowly"
-msgstr ""
+msgstr "Bicaralah Lebih Lambat"
 
 #: coglex/dynamic/content/classes.py:428
 msgid "Slow Down Please"
-msgstr ""
+msgstr "Tolong pelan-pelan"
 
 #: coglex/dynamic/content/classes.py:429
 msgid "Politely ask someone to slow down or repeat themselves on a call."
 msgstr ""
+"Dengan sopan mintalah seseorang untuk memperlambat atau mengulangi "
+"panggilannya."
 
 #: coglex/dynamic/content/classes.py:430
 msgid "Leave a Voicemail"
-msgstr ""
+msgstr "Tinggalkan Pesan Suara"
 
 #: coglex/dynamic/content/classes.py:431
 msgid "After the Beep"
@@ -1746,15 +1785,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:432
 msgid "Practice leaving a clear and natural voicemail message."
-msgstr ""
+msgstr "Berlatihlah meninggalkan pesan suara yang jelas dan alami."
 
 #: coglex/dynamic/content/classes.py:433
 msgid "Shop for Tech"
-msgstr ""
+msgstr "Belanja Teknologi"
 
 #: coglex/dynamic/content/classes.py:434
 msgid "Find the Right Device"
-msgstr ""
+msgstr "Temukan Perangkat yang Tepat"
 
 #: coglex/dynamic/content/classes.py:435
 msgid "Navigate a tech store and ask about specific components or devices."
@@ -1762,159 +1801,176 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:436
 msgid "Explain an App Feature"
-msgstr ""
+msgstr "Jelaskan Fitur Aplikasi"
 
 #: coglex/dynamic/content/classes.py:437
 msgid "How Does This Work?"
-msgstr ""
+msgstr "Bagaimana Cara Kerjanya?"
 
 #: coglex/dynamic/content/classes.py:438
 msgid "Describe how a specific app or software feature works to someone."
 msgstr ""
+"Jelaskan cara kerja fitur aplikasi atau perangkat lunak tertentu bagi "
+"seseorang."
 
 #: coglex/dynamic/content/classes.py:439
 msgid "Report Lost Item"
-msgstr ""
+msgstr "Laporkan Barang Hilang"
 
 #: coglex/dynamic/content/classes.py:440
 msgid "It's Gone!"
-msgstr ""
+msgstr "Sudah Hilang!"
 
 #: coglex/dynamic/content/classes.py:441
 msgid "Report a lost or stolen object to a store employee or authority."
 msgstr ""
+"Laporkan benda yang hilang atau dicuri kepada pegawai atau otoritas toko."
 
 #: coglex/dynamic/content/classes.py:442
 msgid "Car Won't Start"
-msgstr ""
+msgstr "Mobil Tidak Mau Hidup"
 
 #: coglex/dynamic/content/classes.py:443
 msgid "Engine Trouble"
-msgstr ""
+msgstr "Masalah Mesin"
 
 #: coglex/dynamic/content/classes.py:444
 msgid "Describe a car problem and ask for roadside or mechanical help."
 msgstr ""
+"Jelaskan masalah mobil dan mintalah bantuan pinggir jalan atau mekanik."
 
 #: coglex/dynamic/content/classes.py:445
 msgid "Call the Plumber"
-msgstr ""
+msgstr "Hubungi Tukang Ledeng"
 
 #: coglex/dynamic/content/classes.py:446
 msgid "Water Everywhere"
-msgstr ""
+msgstr "Air Dimana-mana"
 
 #: coglex/dynamic/content/classes.py:447
 msgid "Roleplay calling a plumber and describing an urgent water leak."
 msgstr ""
+"Permainan peran memanggil tukang ledeng dan menjelaskan kebocoran air yang "
+"mendesak."
 
 #: coglex/dynamic/content/classes.py:448
 msgid "Power Outage"
-msgstr ""
+msgstr "Pemadaman Listrik"
 
 #: coglex/dynamic/content/classes.py:449
 msgid "Lights Out"
-msgstr ""
+msgstr "Lampu padam"
 
 #: coglex/dynamic/content/classes.py:450
-msgid "Handle a power cut situation and communicate with neighbors or utilities."
+msgid ""
+"Handle a power cut situation and communicate with neighbors or utilities."
 msgstr ""
+"Tangani situasi pemadaman listrik dan komunikasikan dengan tetangga atau "
+"utilitas."
 
 #: coglex/dynamic/content/classes.py:451
 msgid "Reschedule a Meeting"
-msgstr ""
+msgstr "Menjadwalkan Ulang Rapat"
 
 #: coglex/dynamic/content/classes.py:452
 msgid "Change of Plans"
-msgstr ""
+msgstr "Perubahan Rencana"
 
 #: coglex/dynamic/content/classes.py:453
 msgid "Politely reschedule a meeting or appointment at short notice."
 msgstr ""
+"Jadwalkan ulang rapat atau janji temu dengan sopan dalam waktu singkat."
 
 #: coglex/dynamic/content/classes.py:454
 msgid "First Aid Basics"
-msgstr ""
+msgstr "Dasar-dasar Pertolongan Pertama"
 
 #: coglex/dynamic/content/classes.py:455
 msgid "In Case of Emergency"
-msgstr ""
+msgstr "Dalam Keadaan Darurat"
 
 #: coglex/dynamic/content/classes.py:456
 msgid "Learn the key vocabulary for describing and responding to injuries."
-msgstr ""
+msgstr "Pelajari kosakata kunci untuk mendeskripsikan dan merespons cedera."
 
 #: coglex/dynamic/content/classes.py:457
 msgid "Preferences"
-msgstr ""
+msgstr "Preferensi"
 
 #: coglex/dynamic/content/classes.py:458
 msgid "I Like This Better"
-msgstr ""
+msgstr "Saya Lebih Suka Ini"
 
 #: coglex/dynamic/content/classes.py:459
 msgid "Express a clear preference between two options with simple reasoning."
 msgstr ""
+"Nyatakan preferensi yang jelas antara dua pilihan dengan alasan sederhana."
 
 #: coglex/dynamic/content/classes.py:460
 msgid "Compare Two Places"
-msgstr ""
+msgstr "Bandingkan Dua Tempat"
 
 #: coglex/dynamic/content/classes.py:461
 msgid "City vs. City"
-msgstr ""
+msgstr "Kota vs. Kota"
 
 #: coglex/dynamic/content/classes.py:462
 msgid "Discuss the differences between two cities or neighborhoods."
-msgstr ""
+msgstr "Diskusikan perbedaan antara dua kota atau lingkungan."
 
 #: coglex/dynamic/content/classes.py:463
 msgid "Express a Mild Dislike"
-msgstr ""
+msgstr "Ekspresikan Ketidaksukaan Ringan"
 
 #: coglex/dynamic/content/classes.py:464
 msgid "Not Really My Thing"
-msgstr ""
+msgstr "Sebenarnya Bukan Kesukaanku"
 
 #: coglex/dynamic/content/classes.py:465
 msgid "Politely express that something isn't to your taste or preference."
 msgstr ""
+"Nyatakan dengan sopan bahwa ada sesuatu yang tidak sesuai dengan selera atau"
+" preferensi Anda."
 
 #: coglex/dynamic/content/classes.py:466
 msgid "Agree with Someone"
-msgstr ""
+msgstr "Setuju dengan Seseorang"
 
 #: coglex/dynamic/content/classes.py:467
 msgid "You're Right!"
-msgstr ""
+msgstr "Anda Benar!"
 
 #: coglex/dynamic/content/classes.py:468
 msgid "Practice phrases for expressing agreement naturally in conversation."
 msgstr ""
+"Latih frasa untuk menyatakan persetujuan secara alami dalam percakapan."
 
 #: coglex/dynamic/content/classes.py:469
 msgid "Polite Disagreement"
-msgstr ""
+msgstr "Ketidaksepakatan yang Sopan"
 
 #: coglex/dynamic/content/classes.py:470
 msgid "I See It Differently"
-msgstr ""
+msgstr "Saya Melihatnya Secara Berbeda"
 
 #: coglex/dynamic/content/classes.py:471
 msgid "Disagree with someone's view without being rude or abrupt."
 msgstr ""
+"Tidak setuju dengan pandangan seseorang tanpa bersikap kasar atau tiba-tiba."
 
 #: coglex/dynamic/content/classes.py:472
 msgid "Write a Review"
-msgstr ""
+msgstr "Tulis Ulasan"
 
 #: coglex/dynamic/content/classes.py:473
 msgid "Share Your Experience"
-msgstr ""
+msgstr "Bagikan Pengalaman Anda"
 
 #: coglex/dynamic/content/classes.py:474
 msgid "Practice giving a simple spoken review of a place or product."
 msgstr ""
+"Berlatihlah memberikan ulasan lisan sederhana tentang suatu tempat atau "
+"produk."
 
 #: coglex/dynamic/content/classes.py:475
 msgid "Plan Your Holiday"
@@ -1925,7 +1981,8 @@ msgid "Where to Next?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:477
-msgid "Discuss and plan an upcoming trip including destination and activities."
+msgid ""
+"Discuss and plan an upcoming trip including destination and activities."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:478
@@ -1961,7 +2018,8 @@ msgid "Where Are You Headed?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:486
-msgid "Talk about professional ambitions and what you aim to achieve next year."
+msgid ""
+"Talk about professional ambitions and what you aim to achieve next year."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:487
@@ -2071,7 +2129,8 @@ msgid "What Are You Watching?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:513
-msgid "Discuss your favorite films and shows with opinions and recommendations."
+msgid ""
+"Discuss your favorite films and shows with opinions and recommendations."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:514
@@ -2104,7 +2163,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:521
 msgid "Player One"
-msgstr ""
+msgstr "Pemain Satu"
 
 #: coglex/dynamic/content/classes.py:522
 msgid "Talk about gaming habits tech interests and favorite platforms."
@@ -2117,6 +2176,7 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:525
 msgid "Discuss outdoor hobbies like hiking cycling or nature activities."
 msgstr ""
+"Diskusikan hobi luar ruangan seperti hiking, bersepeda, atau aktivitas alam."
 
 #: coglex/dynamic/content/classes.py:526
 msgid "Explain Game Rules"
@@ -2124,11 +2184,13 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:527
 msgid "How Do You Play?"
-msgstr ""
+msgstr "Bagaimana Cara Anda Bermain?"
 
 #: coglex/dynamic/content/classes.py:528
 msgid "Describe the rules of a game clearly to someone who has never played."
 msgstr ""
+"Jelaskan aturan permainan dengan jelas kepada seseorang yang belum pernah "
+"bermain."
 
 #: coglex/dynamic/content/classes.py:529
 msgid "Dating & Romance"
@@ -2148,23 +2210,26 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:533
 msgid "Your Inner Circle"
-msgstr ""
+msgstr "Lingkaran Dalam Anda"
 
 #: coglex/dynamic/content/classes.py:534
 msgid "Discuss what makes a good friend and how friendships work."
 msgstr ""
+"Diskusikan apa yang membuat seorang teman baik dan bagaimana persahabatan "
+"bekerja."
 
 #: coglex/dynamic/content/classes.py:535
 msgid "Personality Traits"
-msgstr ""
+msgstr "Ciri-ciri Kepribadian"
 
 #: coglex/dynamic/content/classes.py:536
 msgid "What Are They Like?"
-msgstr ""
+msgstr "Seperti Apa Mereka?"
 
 #: coglex/dynamic/content/classes.py:537
 msgid "Describe someone's character using a range of personality adjectives."
 msgstr ""
+"Jelaskan karakter seseorang menggunakan serangkaian kata sifat kepribadian."
 
 #: coglex/dynamic/content/classes.py:538
 msgid "Family Traditions"
@@ -2172,24 +2237,23 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:539
 msgid "What Does Your Family Do?"
-msgstr ""
+msgstr "Apa yang Keluarga Anda Lakukan?"
 
 #: coglex/dynamic/content/classes.py:540
 msgid "Share and discuss cultural and personal traditions within families."
-msgstr ""
+msgstr "Bagikan dan diskusikan tradisi budaya dan pribadi dalam keluarga."
 
 #: coglex/dynamic/content/classes.py:541
 msgid "Resolve a Conflict"
-msgstr ""
+msgstr "Menyelesaikan Konflik"
 
 #: coglex/dynamic/content/classes.py:542
 msgid "Work It Out"
-msgstr ""
+msgstr "Selesaikan"
 
 #: coglex/dynamic/content/classes.py:543
 msgid ""
-"Practice navigating and resolving disagreements with someone you care "
-"about."
+"Practice navigating and resolving disagreements with someone you care about."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:544
@@ -2201,12 +2265,13 @@ msgid "Let's Celebrate!"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:546
-msgid "Organize a social event by discussing guest lists themes and logistics."
+msgid ""
+"Organize a social event by discussing guest lists themes and logistics."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:547
 msgid "Job Interview"
-msgstr ""
+msgstr "Wawancara Kerja"
 
 #: coglex/dynamic/content/classes.py:548
 msgid "Land the Job"
@@ -2222,11 +2287,12 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:551
 msgid "What Can You Do?"
-msgstr ""
+msgstr "Apa yang Dapat Anda Lakukan?"
 
 #: coglex/dynamic/content/classes.py:552
 msgid "Articulate your professional strengths and abilities with confidence."
 msgstr ""
+"Ekspresikan kekuatan dan kemampuan profesional Anda dengan percaya diri."
 
 #: coglex/dynamic/content/classes.py:553
 msgid "Office Small Talk"
@@ -2234,7 +2300,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:554
 msgid "Water Cooler Chat"
-msgstr ""
+msgstr "Obrolan Pendingin Air"
 
 #: coglex/dynamic/content/classes.py:555
 msgid "Navigate casual workplace conversation including light office chatter."
@@ -2246,11 +2312,12 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:557
 msgid "Put It in Writing"
-msgstr ""
+msgstr "Tuliskan"
 
 #: coglex/dynamic/content/classes.py:558
 msgid "Dictate a professional email covering a real workplace scenario."
 msgstr ""
+"Mendiktekan email profesional yang mencakup skenario tempat kerja nyata."
 
 #: coglex/dynamic/content/classes.py:559
 msgid "Ask for a Raise"
@@ -2258,7 +2325,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:560
 msgid "Make Your Case"
-msgstr ""
+msgstr "Buat Kasus Anda"
 
 #: coglex/dynamic/content/classes.py:561
 msgid "Roleplay asking your manager for a salary increase or extended leave."
@@ -2274,141 +2341,153 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:565
 msgid "Lost Wallet or Passport"
-msgstr ""
+msgstr "Dompet atau Paspor Hilang"
 
 #: coglex/dynamic/content/classes.py:566
 msgid "Panic Mode"
-msgstr ""
+msgstr "Modus Panik"
 
 #: coglex/dynamic/content/classes.py:567
 msgid "Handle the urgent situation of losing a wallet or passport abroad."
 msgstr ""
+"Tangani situasi mendesak kehilangan dompet atau paspor di luar negeri."
 
 #: coglex/dynamic/content/classes.py:568
 msgid "Car Breakdown"
-msgstr ""
+msgstr "Kerusakan Mobil"
 
 #: coglex/dynamic/content/classes.py:569
 msgid "Roadside Crisis"
-msgstr ""
+msgstr "Krisis Pinggir Jalan"
 
 #: coglex/dynamic/content/classes.py:570
 msgid "Describe a car accident or breakdown and seek appropriate help."
 msgstr ""
+"Jelaskan kecelakaan atau kerusakan mobil dan carilah bantuan yang tepat."
 
 #: coglex/dynamic/content/classes.py:571
 msgid "Call for Help"
-msgstr ""
+msgstr "Hubungi Bantuan"
 
 #: coglex/dynamic/content/classes.py:572
 msgid "Emergency Call"
-msgstr ""
+msgstr "Panggilan Darurat"
 
 #: coglex/dynamic/content/classes.py:573
 msgid "Practice making an emergency call to police or ambulance services."
 msgstr ""
+"Berlatihlah melakukan panggilan darurat ke polisi atau layanan ambulans."
 
 #: coglex/dynamic/content/classes.py:574
 msgid "Clear a Misunderstanding"
-msgstr ""
+msgstr "Hapus Kesalahpahaman"
 
 #: coglex/dynamic/content/classes.py:575
 msgid "That's Not What I Meant"
-msgstr ""
+msgstr "Bukan Itu Yang Saya Maksud"
 
 #: coglex/dynamic/content/classes.py:576
 msgid "Clarify and resolve a communication misunderstanding diplomatically."
 msgstr ""
+"Mengklarifikasi dan menyelesaikan kesalahpahaman komunikasi secara "
+"diplomatis."
 
 #: coglex/dynamic/content/classes.py:577
 msgid "Customer Complaint"
-msgstr ""
+msgstr "Keluhan Pelanggan"
 
 #: coglex/dynamic/content/classes.py:578 coglex/dynamic/content/classes.py:695
 msgid "This Isn't Right"
-msgstr ""
+msgstr "Ini Tidak Benar"
 
 #: coglex/dynamic/content/classes.py:579
 msgid "Escalate a complaint to customer service clearly and assertively."
-msgstr ""
+msgstr "Sampaikan keluhan ke layanan pelanggan dengan jelas dan tegas."
 
 #: coglex/dynamic/content/classes.py:580
 msgid "Fix a Computer Issue"
-msgstr ""
+msgstr "Perbaiki Masalah Komputer"
 
 #: coglex/dynamic/content/classes.py:581
 msgid "Tech to the Rescue"
-msgstr ""
+msgstr "Teknologi untuk Menyelamatkan"
 
 #: coglex/dynamic/content/classes.py:582
 msgid "Describe and troubleshoot a computer or software problem with support."
 msgstr ""
+"Jelaskan dan pecahkan masalah komputer atau perangkat lunak dengan dukungan."
 
 #: coglex/dynamic/content/classes.py:583
 msgid "A Memorable Trip"
-msgstr ""
+msgstr "Perjalanan yang Berkesan"
 
 #: coglex/dynamic/content/classes.py:584
 msgid "Tell Me Everything"
-msgstr ""
+msgstr "Ceritakan Semuanya padaku"
 
 #: coglex/dynamic/content/classes.py:585
 msgid "Narrate a significant past travel experience with vivid detail."
 msgstr ""
+"Ceritakan pengalaman perjalanan masa lalu yang signifikan dengan detail yang"
+" jelas."
 
 #: coglex/dynamic/content/classes.py:586
 msgid "Travel Delays"
-msgstr ""
+msgstr "Penundaan Perjalanan"
 
 #: coglex/dynamic/content/classes.py:587
 msgid "Stuck at the Station"
-msgstr ""
+msgstr "Terjebak di Stasiun"
 
 #: coglex/dynamic/content/classes.py:588
 msgid "Handle and discuss the frustration of delayed transport."
 msgstr ""
+"Tangani dan diskusikan rasa frustrasi karena transportasi yang tertunda."
 
 #: coglex/dynamic/content/classes.py:589
 msgid "Hidden Gems"
-msgstr ""
+msgstr "Permata Tersembunyi"
 
 #: coglex/dynamic/content/classes.py:590
 msgid "The Insider's Guide"
-msgstr ""
+msgstr "Panduan Orang Dalam"
 
 #: coglex/dynamic/content/classes.py:591
 msgid "Share off-the-beaten-path places that tourists often miss."
-msgstr ""
+msgstr "Bagikan tempat-tempat terpencil yang sering dilewatkan wisatawan."
 
 #: coglex/dynamic/content/classes.py:592
 msgid "Book an Airbnb"
-msgstr ""
+msgstr "Pesan Airbnb"
 
 #: coglex/dynamic/content/classes.py:593
 msgid "Beyond the Hotel"
-msgstr ""
+msgstr "Di luar Hotel"
 
 #: coglex/dynamic/content/classes.py:594
 msgid "Discuss and roleplay booking a non-hotel stay like an Airbnb."
 msgstr ""
+"Diskusikan dan mainkan peran pemesanan penginapan non-hotel seperti Airbnb."
 
 #: coglex/dynamic/content/classes.py:595
 msgid "Local Customs"
-msgstr ""
+msgstr "Adat Istiadat Setempat"
 
 #: coglex/dynamic/content/classes.py:596
 msgid "Don't Get It Wrong"
-msgstr ""
+msgstr "Jangan Salah"
 
 #: coglex/dynamic/content/classes.py:597
 msgid "Describe local etiquette and cultural norms to an incoming visitor."
 msgstr ""
+"Jelaskan etiket dan norma budaya setempat kepada pengunjung yang datang."
 
 #: coglex/dynamic/content/classes.py:598
 msgid "Embarrassing Travel Story"
 msgstr ""
 
-#: coglex/dynamic/content/classes.py:599 coglex/dynamic/content/classes.py:1106
+#: coglex/dynamic/content/classes.py:599
+#: coglex/dynamic/content/classes.py:1106
 msgid "What Went Wrong?"
 msgstr ""
 
@@ -2422,7 +2501,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:602
 msgid "Make Your Stance Clear"
-msgstr ""
+msgstr "Perjelas Pendirian Anda"
 
 #: coglex/dynamic/content/classes.py:603
 msgid ""
@@ -2456,7 +2535,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:610
 msgid "Defend Your Favorite"
-msgstr ""
+msgstr "Pertahankan Favorit Anda"
 
 #: coglex/dynamic/content/classes.py:611
 msgid "Make the Case"
@@ -2500,8 +2579,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:621
 msgid ""
-"Discuss a recent non-political news event with your conversational "
-"partner."
+"Discuss a recent non-political news event with your conversational partner."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:622
@@ -2522,7 +2600,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:626
 msgid "What Was It About?"
-msgstr ""
+msgstr "Tentang Apa Itu?"
 
 #: coglex/dynamic/content/classes.py:627
 msgid "Give a detailed summary of a documentary you recently watched."
@@ -2538,7 +2616,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:630
 msgid "Practice naturally sharing a piece of interesting news with a friend."
-msgstr ""
+msgstr "Berlatihlah secara alami berbagi berita menarik dengan teman."
 
 #: coglex/dynamic/content/classes.py:631
 msgid "Fact-Check a Rumor"
@@ -2546,7 +2624,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:632
 msgid "Is That Actually True?"
-msgstr ""
+msgstr "Apakah Itu Benar?"
 
 #: coglex/dynamic/content/classes.py:633
 msgid "Evaluate the truth of a circulating rumor in conversation."
@@ -2554,7 +2632,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:634
 msgid "Tech & Youth"
-msgstr ""
+msgstr "Teknologi & Pemuda"
 
 #: coglex/dynamic/content/classes.py:635
 msgid "Screen Time Crisis?"
@@ -2574,11 +2652,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:639
 msgid "Reflect on and share stories from your school or university years."
-msgstr ""
+msgstr "Renungkan dan bagikan cerita dari masa sekolah atau universitas Anda."
 
 #: coglex/dynamic/content/classes.py:640
 msgid "Your Education System"
-msgstr ""
+msgstr "Sistem Pendidikan Anda"
 
 #: coglex/dynamic/content/classes.py:641
 msgid "How Does It Work?"
@@ -2645,7 +2723,8 @@ msgid "What's Your Training?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:657
-msgid "Describe a detailed exercise routine including sets reps and scheduling."
+msgid ""
+"Describe a detailed exercise routine including sets reps and scheduling."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:658 coglex/templates/settings.html:285
@@ -2669,7 +2748,8 @@ msgid "What Do You Eat?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:663
-msgid "Explain the principles and reasoning behind a specific dietary lifestyle."
+msgid ""
+"Explain the principles and reasoning behind a specific dietary lifestyle."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:664
@@ -2705,7 +2785,8 @@ msgid "Keep Going!"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:672
-msgid "Discuss personal strategies for maintaining motivation in life and work."
+msgid ""
+"Discuss personal strategies for maintaining motivation in life and work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:673
@@ -2729,8 +2810,10 @@ msgid "What Do I Bring?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:678
-msgid "Discuss the rules and expectations around giving gifts in your culture."
+msgid ""
+"Discuss the rules and expectations around giving gifts in your culture."
 msgstr ""
+"Diskusikan aturan dan harapan seputar pemberian hadiah dalam budaya Anda."
 
 #: coglex/dynamic/content/classes.py:679
 msgid "What's Considered Rude?"
@@ -2798,8 +2881,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:696
 msgid ""
-"Diplomatically complain about a dish or service at a fine dining "
-"restaurant."
+"Diplomatically complain about a dish or service at a fine dining restaurant."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:697
@@ -2859,7 +2941,8 @@ msgid "Where Does It Go?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:711
-msgid "Share and compare practical strategies for cutting costs and saving more."
+msgid ""
+"Share and compare practical strategies for cutting costs and saving more."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:712
@@ -2893,7 +2976,7 @@ msgstr ""
 #: coglex/dynamic/content/classes.py:719 coglex/dynamic/content/classes.py:830
 #: coglex/dynamic/content/classes.py:970
 msgid "Read the Fine Print"
-msgstr ""
+msgstr "Baca Cetakan Kecilnya"
 
 #: coglex/dynamic/content/classes.py:720
 msgid "Practice negotiating the terms of a contract like a phone plan or gym."
@@ -3016,7 +3099,8 @@ msgid "Your Biggest Win"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:750
-msgid "Share and reflect on something you accomplished that made you truly proud."
+msgid ""
+"Share and reflect on something you accomplished that made you truly proud."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:751
@@ -3028,7 +3112,8 @@ msgid "Everything Changed"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:753
-msgid "Describe a significant life event that altered your path or perspective."
+msgid ""
+"Describe a significant life event that altered your path or perspective."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:754
@@ -3085,7 +3170,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:767
 msgid "Do Your Part"
-msgstr ""
+msgstr "Lakukan Bagian Anda"
 
 #: coglex/dynamic/content/classes.py:768
 msgid "Discuss what you do and what society should do for sustainability."
@@ -3093,7 +3178,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:769
 msgid "Extreme Weather"
-msgstr ""
+msgstr "Cuaca Ekstrim"
 
 #: coglex/dynamic/content/classes.py:770
 msgid "When Nature Hits Hard"
@@ -3141,15 +3226,17 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:781
 msgid "I Deleted the App"
-msgstr ""
+msgstr "Saya Menghapus Aplikasi"
 
 #: coglex/dynamic/content/classes.py:782
 msgid "Why I Left"
-msgstr ""
+msgstr "Mengapa Saya Pergi"
 
 #: coglex/dynamic/content/classes.py:783
-msgid "Explain your reasoning for removing a social media app from your phone."
+msgid ""
+"Explain your reasoning for removing a social media app from your phone."
 msgstr ""
+"Jelaskan alasan Anda menghapus aplikasi media sosial dari ponsel Anda."
 
 #: coglex/dynamic/content/classes.py:784
 msgid "Online Privacy"
@@ -3160,16 +3247,17 @@ msgid "Who's Watching You?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:786
-msgid "Discuss the risks of sharing personal data online and how to stay safe."
+msgid ""
+"Discuss the risks of sharing personal data online and how to stay safe."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:787
 msgid "Teach Tech to Family"
-msgstr ""
+msgstr "Ajarkan Teknologi kepada Keluarga"
 
 #: coglex/dynamic/content/classes.py:788
 msgid "Let Me Show You"
-msgstr ""
+msgstr "Biarkan Saya Tunjukkan kepada Anda"
 
 #: coglex/dynamic/content/classes.py:789
 msgid "Walk an older family member through using a smartphone feature."
@@ -3177,31 +3265,34 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:790
 msgid "Explain a Meme"
-msgstr ""
+msgstr "Jelaskan Meme"
 
 #: coglex/dynamic/content/classes.py:791
 msgid "Why Is This Funny?"
-msgstr ""
+msgstr "Mengapa Ini Lucu?"
 
 #: coglex/dynamic/content/classes.py:792
 msgid "Try to explain an internet meme or joke to someone unfamiliar with it."
 msgstr ""
+"Cobalah untuk menjelaskan meme atau lelucon internet kepada seseorang yang "
+"tidak mengenalnya."
 
 #: coglex/dynamic/content/classes.py:793
 msgid "Dating App Life"
-msgstr ""
+msgstr "Kehidupan Aplikasi Kencan"
 
 #: coglex/dynamic/content/classes.py:794
 msgid "Swipe Right?"
-msgstr ""
+msgstr "Geser ke Kanan?"
 
 #: coglex/dynamic/content/classes.py:795
 msgid "Discuss the experience of using dating apps and building a profile."
 msgstr ""
+"Diskusikan pengalaman menggunakan aplikasi kencan dan membangun profil."
 
 #: coglex/dynamic/content/classes.py:796
 msgid "Too Much Screen Time"
-msgstr ""
+msgstr "Terlalu Banyak Waktu Layar"
 
 #: coglex/dynamic/content/classes.py:797
 msgid "Digital Detox?"
@@ -3212,6 +3303,8 @@ msgid ""
 "Reflect on and discuss your own relationship with screen time and social "
 "media."
 msgstr ""
+"Renungkan dan diskusikan hubungan Anda sendiri dengan waktu pemakaian "
+"perangkat dan media sosial."
 
 #: coglex/dynamic/content/classes.py:799
 msgid "Coordinate a Group Trip"
@@ -3229,15 +3322,16 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:802
 msgid "Rent a Car"
-msgstr ""
+msgstr "Sewa Mobil"
 
 #: coglex/dynamic/content/classes.py:803
 msgid "What's Covered?"
-msgstr ""
+msgstr "Apa yang Dicakup?"
 
 #: coglex/dynamic/content/classes.py:804
 msgid "Roleplay renting a car and discussing insurance and coverage options."
 msgstr ""
+"Roleplay menyewa mobil dan mendiskusikan opsi asuransi dan pertanggungan."
 
 #: coglex/dynamic/content/classes.py:805
 msgid "Surprise Party"
@@ -3292,7 +3386,8 @@ msgid "Explain Yourself"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:819
-msgid "Clearly explain your travel purpose and status to an immigration officer."
+msgid ""
+"Clearly explain your travel purpose and status to an immigration officer."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:820
@@ -3328,8 +3423,10 @@ msgid "Who Do I Ask?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:828
-msgid "Roleplay calling a public information hotline with a specific question."
+msgid ""
+"Roleplay calling a public information hotline with a specific question."
 msgstr ""
+"Roleplay menelepon hotline informasi publik dengan pertanyaan spesifik."
 
 #: coglex/dynamic/content/classes.py:829
 msgid "Fill Out Official Forms"
@@ -3348,24 +3445,28 @@ msgid "Escalate Calmly"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:834
-msgid "Practice assertively escalating a complaint to a supervisor or manager."
+msgid ""
+"Practice assertively escalating a complaint to a supervisor or manager."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:835
 msgid "Win the Lottery"
-msgstr ""
+msgstr "Menangkan Lotere"
 
 #: coglex/dynamic/content/classes.py:836
 msgid "How Would You Spend It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:837
-msgid "Discuss in detail what you would do if you suddenly became very wealthy."
+msgid ""
+"Discuss in detail what you would do if you suddenly became very wealthy."
 msgstr ""
+"Diskusikan secara rinci apa yang akan Anda lakukan jika Anda tiba-tiba "
+"menjadi sangat kaya."
 
 #: coglex/dynamic/content/classes.py:838
 msgid "Live Anywhere"
-msgstr ""
+msgstr "Tinggal Di Mana Saja"
 
 #: coglex/dynamic/content/classes.py:839
 msgid "Your Ideal Country"
@@ -3381,85 +3482,99 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:842
 msgid "What If It Went Differently?"
-msgstr ""
+msgstr "Bagaimana Jika Jalannya Berbeda?"
 
 #: coglex/dynamic/content/classes.py:843
-msgid "Explore what might have happened if a key historical event had changed."
+msgid ""
+"Explore what might have happened if a key historical event had changed."
 msgstr ""
+"Jelajahi apa yang mungkin terjadi jika peristiwa sejarah penting berubah."
 
 #: coglex/dynamic/content/classes.py:844
 msgid "Change the Past"
-msgstr ""
+msgstr "Ubah Masa Lalu"
 
 #: coglex/dynamic/content/classes.py:845
 msgid "One Do-Over"
-msgstr ""
+msgstr "Satu Pengulangan"
 
 #: coglex/dynamic/content/classes.py:846
-msgid "Reflect on a single past choice you would change and explore the impact."
+msgid ""
+"Reflect on a single past choice you would change and explore the impact."
 msgstr ""
+"Renungkan satu pilihan masa lalu yang ingin Anda ubah dan jelajahi "
+"dampaknya."
 
 #: coglex/dynamic/content/classes.py:847
 msgid "Ethical Dilemma"
-msgstr ""
+msgstr "Dilema Etis"
 
 #: coglex/dynamic/content/classes.py:848
 msgid "The Right Thing to Do?"
-msgstr ""
+msgstr "Hal yang Benar untuk Dilakukan?"
 
 #: coglex/dynamic/content/classes.py:849
-msgid "Respond to a morally complex hypothetical scenario with your reasoning."
+msgid ""
+"Respond to a morally complex hypothetical scenario with your reasoning."
 msgstr ""
+"Tanggapi skenario hipotetis yang kompleks secara moral dengan alasan Anda."
 
 #: coglex/dynamic/content/classes.py:850
 msgid "The World in 50 Years"
-msgstr ""
+msgstr "Dunia dalam 50 Tahun"
 
 #: coglex/dynamic/content/classes.py:851
 msgid "What's Coming?"
-msgstr ""
+msgstr "Apa yang Akan Datang?"
 
 #: coglex/dynamic/content/classes.py:852
-msgid "Speculate and debate what society and daily life will look like in 2075."
+msgid ""
+"Speculate and debate what society and daily life will look like in 2075."
 msgstr ""
+"Berspekulasi dan berdebat seperti apa masyarakat dan kehidupan sehari-hari "
+"di tahun 2075."
 
 #: coglex/dynamic/content/classes.py:853
 msgid "Give Directions"
-msgstr ""
+msgstr "Berikan Petunjuk"
 
 #: coglex/dynamic/content/classes.py:854
 msgid "You Can't Miss It"
-msgstr ""
+msgstr "Anda Tidak Bisa Melewatkannya"
 
 #: coglex/dynamic/content/classes.py:855
-msgid "Describe a route using landmarks and distance rather than street names."
-msgstr ""
+msgid ""
+"Describe a route using landmarks and distance rather than street names."
+msgstr "Jelaskan rute menggunakan landmark dan jarak, bukan nama jalan."
 
 #: coglex/dynamic/content/classes.py:856
 msgid "Explain Assembly"
-msgstr ""
+msgstr "Jelaskan Majelis"
 
 #: coglex/dynamic/content/classes.py:858
 msgid "Describe how to build or assemble something clearly and logically."
 msgstr ""
+"Menjelaskan cara membangun atau merakit sesuatu dengan jelas dan logis."
 
 #: coglex/dynamic/content/classes.py:859
 msgid "Relationship Advice"
-msgstr ""
+msgstr "Saran Hubungan"
 
 #: coglex/dynamic/content/classes.py:860
 msgid "What Should I Do?"
-msgstr ""
+msgstr "Apa yang Harus Saya Lakukan?"
 
 #: coglex/dynamic/content/classes.py:861
 msgid ""
 "Offer thoughtful and compassionate advice about a friend's relationship "
 "problem."
 msgstr ""
+"Berikan nasihat yang bijaksana dan penuh kasih sayang tentang masalah "
+"hubungan seorang teman."
 
 #: coglex/dynamic/content/classes.py:862
 msgid "Mentor a Colleague"
-msgstr ""
+msgstr "Mentor Rekan"
 
 #: coglex/dynamic/content/classes.py:863
 msgid "Pass It On"
@@ -3471,23 +3586,24 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:865
 msgid "Ask for Advice"
-msgstr ""
+msgstr "Mintalah Saran"
 
 #: coglex/dynamic/content/classes.py:866
 msgid "I'm Torn"
-msgstr ""
+msgstr "aku robek"
 
 #: coglex/dynamic/content/classes.py:867
-msgid "Practice asking for and receiving advice on a genuinely tough decision."
+msgid ""
+"Practice asking for and receiving advice on a genuinely tough decision."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:868
 msgid "The Dinner Party Disaster"
-msgstr ""
+msgstr "Bencana Pesta Makan Malam"
 
 #: coglex/dynamic/content/classes.py:869
 msgid "From Chaos to Comedy"
-msgstr ""
+msgstr "Dari Kekacauan hingga Komedi"
 
 #: coglex/dynamic/content/classes.py:870
 msgid ""
@@ -3497,121 +3613,129 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:871
 msgid "Read the News"
-msgstr ""
+msgstr "Baca Berita"
 
 #: coglex/dynamic/content/classes.py:872
 msgid "What's Happening?"
-msgstr ""
+msgstr "Apa yang sedang terjadi?"
 
 #: coglex/dynamic/content/classes.py:873
 msgid "Discuss a current news story and share your analysis and reaction."
-msgstr ""
+msgstr "Diskusikan berita terkini dan bagikan analisis serta reaksi Anda."
 
 #: coglex/dynamic/content/classes.py:874
 msgid "Environment & Climate"
-msgstr ""
+msgstr "Lingkungan & Iklim"
 
 #: coglex/dynamic/content/classes.py:875
 msgid "Our Planet in Crisis"
-msgstr ""
+msgstr "Planet Kita Sedang Krisis"
 
 #: coglex/dynamic/content/classes.py:876
 msgid "Debate environmental issues policies and your personal responsibility."
 msgstr ""
+"Perdebatkan kebijakan masalah lingkungan dan tanggung jawab pribadi Anda."
 
 #: coglex/dynamic/content/classes.py:877
 msgid "Technology & AI"
-msgstr ""
+msgstr "Teknologi & AI"
 
 #: coglex/dynamic/content/classes.py:878
 msgid "The Machine Age"
-msgstr ""
+msgstr "Era Mesin"
 
 #: coglex/dynamic/content/classes.py:879
 msgid "Discuss the impact of emerging technology and AI on daily life."
-msgstr ""
+msgstr "Diskusikan dampak teknologi baru dan AI dalam kehidupan sehari-hari."
 
 #: coglex/dynamic/content/classes.py:880
 msgid "Social Media Trends"
-msgstr ""
+msgstr "Tren Media Sosial"
 
 #: coglex/dynamic/content/classes.py:881
 msgid "What's Everyone Talking About?"
-msgstr ""
+msgstr "Apa yang Semua Orang Bicarakan?"
 
 #: coglex/dynamic/content/classes.py:882
 msgid "Analyze a current social media trend and its cultural impact."
-msgstr ""
+msgstr "Analisis tren media sosial saat ini dan dampak budayanya."
 
 #: coglex/dynamic/content/classes.py:883
 msgid "The Economy"
-msgstr ""
+msgstr "Perekonomian"
 
 #: coglex/dynamic/content/classes.py:884
 msgid "Money Makes the World Go Round"
-msgstr ""
+msgstr "Uang Membuat Dunia Berputar"
 
 #: coglex/dynamic/content/classes.py:885
-msgid "Discuss basic economic concepts like inflation unemployment and growth."
+msgid ""
+"Discuss basic economic concepts like inflation unemployment and growth."
 msgstr ""
+"Diskusikan konsep dasar ekonomi seperti inflasi, pengangguran dan "
+"pertumbuhan."
 
 #: coglex/dynamic/content/classes.py:886
 msgid "Celebrity Culture"
-msgstr ""
+msgstr "Budaya Selebriti"
 
 #: coglex/dynamic/content/classes.py:887
 msgid "Famous for What?"
-msgstr ""
+msgstr "Terkenal karena Apa?"
 
 #: coglex/dynamic/content/classes.py:888
 msgid "Debate the role and impact of celebrity in modern society."
-msgstr ""
+msgstr "Perdebatkan peran dan dampak selebriti dalam masyarakat modern."
 
 #: coglex/dynamic/content/classes.py:889
 msgid "Express Skepticism"
-msgstr ""
+msgstr "Ekspresikan Skeptisisme"
 
 #: coglex/dynamic/content/classes.py:890
 msgid "Are You Sure About That?"
-msgstr ""
+msgstr "Apakah Anda Yakin Tentang Itu?"
 
 #: coglex/dynamic/content/classes.py:891
 msgid ""
-"Use precise language to cast doubt question claims or challenge "
-"assumptions."
+"Use precise language to cast doubt question claims or challenge assumptions."
 msgstr ""
+"Gunakan bahasa yang tepat untuk melontarkan keraguan, mempertanyakan klaim, "
+"atau menantang asumsi."
 
 #: coglex/dynamic/content/classes.py:892
 msgid "Agree to Disagree"
-msgstr ""
+msgstr "Setuju untuk Tidak Setuju"
 
 #: coglex/dynamic/content/classes.py:893
 msgid "We'll Never Agree"
-msgstr ""
+msgstr "Kami Tidak Akan Pernah Setuju"
 
 #: coglex/dynamic/content/classes.py:894
-msgid "Navigate a conversation where both sides hold firmly to opposing views."
+msgid ""
+"Navigate a conversation where both sides hold firmly to opposing views."
 msgstr ""
+"Arahkan percakapan di mana kedua belah pihak berpegang teguh pada pandangan "
+"yang berlawanan."
 
 #: coglex/dynamic/content/classes.py:895
 msgid "Stress & Anxiety"
-msgstr ""
+msgstr "Stres & Kecemasan"
 
 #: coglex/dynamic/content/classes.py:896
 msgid "Under Pressure"
-msgstr ""
+msgstr "Dibawah tekanan"
 
 #: coglex/dynamic/content/classes.py:897
 msgid "Articulate the causes and effects of stress and how you cope with it."
-msgstr ""
+msgstr "Jelaskan penyebab dan dampak stres serta cara mengatasinya."
 
 #: coglex/dynamic/content/classes.py:898
 msgid "Joy & Celebration"
-msgstr ""
+msgstr "Sukacita & Perayaan"
 
 #: coglex/dynamic/content/classes.py:899
 msgid "What Makes You Happy?"
-msgstr ""
+msgstr "Apa yang Membuatmu Bahagia?"
 
 #: coglex/dynamic/content/classes.py:900
 msgid "Describe moments of deep joy and how you celebrate life's wins."
@@ -3619,251 +3743,281 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:901
 msgid "Regret & What If"
-msgstr ""
+msgstr "Penyesalan & Bagaimana Jika"
 
 #: coglex/dynamic/content/classes.py:902
 msgid "The Road Not Taken"
-msgstr ""
+msgstr "Jalan Tidak Diambil"
 
 #: coglex/dynamic/content/classes.py:903
-msgid "Reflect on regret and explore the psychology of counterfactual thinking."
-msgstr ""
+msgid ""
+"Reflect on regret and explore the psychology of counterfactual thinking."
+msgstr "Renungkan penyesalan dan jelajahi psikologi pemikiran kontrafaktual."
 
 #: coglex/dynamic/content/classes.py:904
 msgid "Advice for a Friend"
-msgstr ""
+msgstr "Nasihat untuk Teman"
 
 #: coglex/dynamic/content/classes.py:905
 msgid "What Would You Tell Them?"
-msgstr ""
+msgstr "Apa yang Akan Anda Katakan pada Mereka?"
 
 #: coglex/dynamic/content/classes.py:906
-msgid "Roleplay offering nuanced emotional support and advice to a close friend."
+msgid ""
+"Roleplay offering nuanced emotional support and advice to a close friend."
 msgstr ""
+"Permainan peran yang menawarkan dukungan emosional dan nasihat yang berbeda "
+"kepada teman dekat."
 
 #: coglex/dynamic/content/classes.py:907
 msgid "Interpret a Dream"
-msgstr ""
+msgstr "Tafsirkan Mimpi"
 
 #: coglex/dynamic/content/classes.py:908
 msgid "What Did It Mean?"
-msgstr ""
+msgstr "Apa Artinya?"
 
 #: coglex/dynamic/content/classes.py:909
 msgid "Discuss and analyze what a dream might symbolically represent."
 msgstr ""
+"Diskusikan dan analisis apa yang mungkin dilambangkan secara simbolis oleh "
+"mimpi."
 
 #: coglex/dynamic/content/classes.py:910
 msgid "Emotion Across Cultures"
-msgstr ""
+msgstr "Emosi Lintas Budaya"
 
 #: coglex/dynamic/content/classes.py:911
 msgid "Do You Show It?"
-msgstr ""
+msgstr "Apakah Anda Menunjukkannya?"
 
 #: coglex/dynamic/content/classes.py:912
-msgid "Explore how different cultures express and interpret emotions differently."
+msgid ""
+"Explore how different cultures express and interpret emotions differently."
 msgstr ""
+"Jelajahi bagaimana budaya yang berbeda mengekspresikan dan menafsirkan emosi"
+" secara berbeda."
 
 #: coglex/dynamic/content/classes.py:913
 msgid "The Art of Persuasion"
-msgstr ""
+msgstr "Seni Persuasi"
 
 #: coglex/dynamic/content/classes.py:914
 msgid "Change My Mind"
-msgstr ""
+msgstr "Ubah Pikiran Saya"
 
 #: coglex/dynamic/content/classes.py:915
 msgid "Practice using logic evidence and emotion to persuade someone."
 msgstr ""
+"Berlatihlah menggunakan bukti logika dan emosi untuk membujuk seseorang."
 
 #: coglex/dynamic/content/classes.py:916
 msgid "Sincere Apology"
-msgstr ""
+msgstr "Permintaan Maaf yang Tulus"
 
 #: coglex/dynamic/content/classes.py:917
 msgid "Making It Right"
-msgstr ""
+msgstr "Melakukannya dengan Benar"
 
 #: coglex/dynamic/content/classes.py:918
-msgid "Craft and deliver a genuine heartfelt apology in a difficult situation."
+msgid ""
+"Craft and deliver a genuine heartfelt apology in a difficult situation."
 msgstr ""
+"Rancang dan sampaikan permintaan maaf yang tulus dan tulus dalam situasi "
+"sulit."
 
 #: coglex/dynamic/content/classes.py:919
 msgid "Discuss a Painting"
-msgstr ""
+msgstr "Diskusikan Sebuah Lukisan"
 
 #: coglex/dynamic/content/classes.py:920
 msgid "What Do You See?"
-msgstr ""
+msgstr "Apa yang Anda Lihat?"
 
 #: coglex/dynamic/content/classes.py:921
 msgid ""
-"Interpret and discuss the meaning and emotion behind a piece of visual "
-"art."
+"Interpret and discuss the meaning and emotion behind a piece of visual art."
 msgstr ""
+"Tafsirkan dan diskusikan makna dan emosi di balik sebuah karya seni visual."
 
 #: coglex/dynamic/content/classes.py:922
 msgid "Country's History"
-msgstr ""
+msgstr "Sejarah Negara"
 
 #: coglex/dynamic/content/classes.py:923
 msgid "The Story of a Nation"
-msgstr ""
+msgstr "Kisah Suatu Bangsa"
 
 #: coglex/dynamic/content/classes.py:924
 msgid ""
-"Discuss the key historical events that shaped your target language "
-"country."
+"Discuss the key historical events that shaped your target language country."
 msgstr ""
+"Diskusikan peristiwa sejarah penting yang membentuk negara bahasa target "
+"Anda."
 
 #: coglex/dynamic/content/classes.py:925
 msgid "Literature Basics"
-msgstr ""
+msgstr "Dasar-Dasar Sastra"
 
 #: coglex/dynamic/content/classes.py:926
 msgid "Great Books & Writers"
-msgstr ""
+msgstr "Buku & Penulis Hebat"
 
 #: coglex/dynamic/content/classes.py:927
 msgid "Talk about significant works of literature from the target culture."
-msgstr ""
+msgstr "Bicarakan tentang karya sastra yang penting dari budaya sasaran."
 
 #: coglex/dynamic/content/classes.py:928
 msgid "Architecture"
-msgstr ""
+msgstr "Arsitektur"
 
 #: coglex/dynamic/content/classes.py:929
 msgid "Buildings Tell Stories"
-msgstr ""
+msgstr "Bangunan Bercerita"
 
 #: coglex/dynamic/content/classes.py:930
-msgid "Discuss notable architecture styles and what they reveal about a culture."
+msgid ""
+"Discuss notable architecture styles and what they reveal about a culture."
 msgstr ""
+"Diskusikan gaya arsitektur terkenal dan apa yang diungkapkannya tentang "
+"suatu budaya."
 
 #: coglex/dynamic/content/classes.py:931
 msgid "Food Culture & History"
-msgstr ""
+msgstr "Budaya & Sejarah Makanan"
 
 #: coglex/dynamic/content/classes.py:932
 msgid "More Than Just a Meal"
-msgstr ""
+msgstr "Lebih Dari Sekadar Makan"
 
 #: coglex/dynamic/content/classes.py:933
 msgid "Explore the cultural and historical roots of a cuisine."
-msgstr ""
+msgstr "Jelajahi akar budaya dan sejarah suatu masakan."
 
 #: coglex/dynamic/content/classes.py:934
 msgid "Humor & Jokes"
-msgstr ""
+msgstr "Humor & Lelucon"
 
 #: coglex/dynamic/content/classes.py:935
 msgid "Make Them Laugh"
-msgstr ""
+msgstr "Buat Mereka Tertawa"
 
 #: coglex/dynamic/content/classes.py:936
 msgid "Attempt to understand and tell jokes in your target language."
 msgstr ""
+"Cobalah untuk memahami dan menceritakan lelucon dalam bahasa target Anda."
 
 #: coglex/dynamic/content/classes.py:937
 msgid "Slang & Idioms"
-msgstr ""
+msgstr "Bahasa Gaul & Idiom"
 
 #: coglex/dynamic/content/classes.py:938
 msgid "Talk Like a Local"
-msgstr ""
+msgstr "Bicara Seperti Orang Lokal"
 
 #: coglex/dynamic/content/classes.py:939
 msgid "Learn and use informal expressions idioms and slang naturally."
 msgstr ""
+"Pelajari dan gunakan ekspresi informal idiom dan bahasa gaul secara alami."
 
 #: coglex/dynamic/content/classes.py:940
 msgid "Stereotypes"
-msgstr ""
+msgstr "Stereotip"
 
 #: coglex/dynamic/content/classes.py:941
 msgid "True or False?"
-msgstr ""
+msgstr "Benar atau Salah?"
 
 #: coglex/dynamic/content/classes.py:942
 msgid "Challenge and discuss cultural stereotypes and where they come from."
-msgstr ""
+msgstr "Tantang dan diskusikan stereotip budaya dan dari mana asalnya."
 
 #: coglex/dynamic/content/classes.py:943
 msgid "Lead a Project Meeting"
-msgstr ""
+msgstr "Pimpin Rapat Proyek"
 
 #: coglex/dynamic/content/classes.py:944
 msgid "You're Running It"
-msgstr ""
+msgstr "Anda Menjalankannya"
 
 #: coglex/dynamic/content/classes.py:945
 msgid "Practice leading a team update meeting with clarity and confidence."
 msgstr ""
+"Berlatihlah memimpin rapat pembaruan tim dengan jelas dan percaya diri."
 
 #: coglex/dynamic/content/classes.py:946
 msgid "Pitch a New Idea"
-msgstr ""
+msgstr "Ajukan Ide Baru"
 
 #: coglex/dynamic/content/classes.py:947
 msgid "Sell the Vision"
-msgstr ""
+msgstr "Jual Visi"
 
 #: coglex/dynamic/content/classes.py:948
 msgid "Persuade stakeholders to buy into a new and unproven concept."
 msgstr ""
+"Membujuk pemangku kepentingan untuk menerima konsep baru dan belum terbukti."
 
 #: coglex/dynamic/content/classes.py:949
 msgid "Give Constructive Feedback"
-msgstr ""
+msgstr "Berikan Umpan Balik yang Konstruktif"
 
 #: coglex/dynamic/content/classes.py:950
 msgid "Say It Without Hurting"
-msgstr ""
+msgstr "Katakan Tanpa Menyakiti"
 
 #: coglex/dynamic/content/classes.py:951
-msgid "Deliver performance feedback that is honest but respectful and helpful."
+msgid ""
+"Deliver performance feedback that is honest but respectful and helpful."
 msgstr ""
+"Memberikan umpan balik kinerja yang jujur ​​namun penuh hormat dan "
+"bermanfaat."
 
 #: coglex/dynamic/content/classes.py:952
 msgid "Defend Your Decision"
-msgstr ""
+msgstr "Pertahankan Keputusan Anda"
 
 #: coglex/dynamic/content/classes.py:953
 msgid "Stand Your Ground"
-msgstr ""
+msgstr "Pertahankan Posisi Anda"
 
 #: coglex/dynamic/content/classes.py:954
 msgid "Justify a professional decision you made to a skeptical colleague."
 msgstr ""
+"Benarkan keputusan profesional yang Anda buat kepada rekan kerja yang "
+"skeptis."
 
 #: coglex/dynamic/content/classes.py:955
 msgid "Workplace Conflict"
-msgstr ""
+msgstr "Konflik di Tempat Kerja"
 
 #: coglex/dynamic/content/classes.py:956
 msgid "Manage the Drama"
-msgstr ""
+msgstr "Kelola Drama"
 
 #: coglex/dynamic/content/classes.py:957
-msgid "Address and defuse workplace tension or rumor-spreading professionally."
+msgid ""
+"Address and defuse workplace tension or rumor-spreading professionally."
 msgstr ""
+"Atasi dan redakan ketegangan di tempat kerja atau penyebaran rumor secara "
+"profesional."
 
 #: coglex/dynamic/content/classes.py:958
 msgid "Burnout & Balance"
-msgstr ""
+msgstr "Kelelahan & Keseimbangan"
 
 #: coglex/dynamic/content/classes.py:959
 msgid "Are You Okay at Work?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:960
-msgid "Have an honest conversation about overwork stress and boundaries at work."
+msgid ""
+"Have an honest conversation about overwork stress and boundaries at work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:961
 msgid "Negotiate Deadlines"
-msgstr ""
+msgstr "Negosiasikan Batas Waktu"
 
 #: coglex/dynamic/content/classes.py:962
 msgid "Buy More Time"
@@ -3879,7 +4033,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:965
 msgid "Pass On Your Knowledge"
-msgstr ""
+msgstr "Sampaikan Pengetahuan Anda"
 
 #: coglex/dynamic/content/classes.py:966
 msgid "Guide a less experienced colleague with specific actionable advice."
@@ -3891,7 +4045,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:968
 msgid "This Needs to Go Higher"
-msgstr ""
+msgstr "Ini Perlu Lebih Tinggi"
 
 #: coglex/dynamic/content/classes.py:969
 msgid "Push a serious complaint past the front line to get real results."
@@ -3962,7 +4116,8 @@ msgid "Creepy or Clever?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:987
-msgid "Examine the ethical implications of data-driven personalized advertising."
+msgid ""
+"Examine the ethical implications of data-driven personalized advertising."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:988
@@ -4052,7 +4207,8 @@ msgid "Who Gets the Real Experience?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1008
-msgid "Compare the experience of living in a country as an expat versus a local."
+msgid ""
+"Compare the experience of living in a country as an expat versus a local."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1009
@@ -4091,27 +4247,30 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1017
 msgid "Debate the effectiveness of specific local policies and their impact."
-msgstr ""
+msgstr "Perdebatkan efektivitas kebijakan lokal tertentu dan dampaknya."
 
 #: coglex/dynamic/content/classes.py:1018
 msgid "The Wealth Gap"
-msgstr ""
+msgstr "Kesenjangan Kekayaan"
 
 #: coglex/dynamic/content/classes.py:1019
 msgid "Rich and Poor"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1020
-msgid "Analyze the growing economic inequality between different social groups."
+msgid ""
+"Analyze the growing economic inequality between different social groups."
 msgstr ""
+"Menganalisis meningkatnya kesenjangan ekonomi antara kelompok sosial yang "
+"berbeda."
 
 #: coglex/dynamic/content/classes.py:1021
 msgid "Gentrification"
-msgstr ""
+msgstr "Gentrifikasi"
 
 #: coglex/dynamic/content/classes.py:1022
 msgid "Progress or Displacement?"
-msgstr ""
+msgstr "Kemajuan atau Perpindahan?"
 
 #: coglex/dynamic/content/classes.py:1023
 msgid "Debate whether gentrification benefits or harms existing communities."
@@ -4119,25 +4278,25 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1024
 msgid "Modern Protests"
-msgstr ""
+msgstr "Protes Moden"
 
 #: coglex/dynamic/content/classes.py:1025
 msgid "Does It Work?"
-msgstr ""
+msgstr "Apakah Ini Berhasil?"
 
 #: coglex/dynamic/content/classes.py:1026
 msgid ""
-"Discuss the role effectiveness and limits of protest in a modern "
-"democracy."
+"Discuss the role effectiveness and limits of protest in a modern democracy."
 msgstr ""
+"Diskusikan efektivitas peran dan batasan protes dalam demokrasi modern."
 
 #: coglex/dynamic/content/classes.py:1027
 msgid "Public vs. Private Healthcare"
-msgstr ""
+msgstr "Layanan Kesehatan Pemerintah vs. Swasta"
 
 #: coglex/dynamic/content/classes.py:1028
 msgid "Who Should Pay?"
-msgstr ""
+msgstr "Siapa yang Harus Membayar?"
 
 #: coglex/dynamic/content/classes.py:1029
 msgid "Argue the merits of publicly funded versus private healthcare systems."
@@ -4145,318 +4304,350 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1030
 msgid "Education System Flaws"
-msgstr ""
+msgstr "Cacat Sistem Pendidikan"
 
 #: coglex/dynamic/content/classes.py:1031
 msgid "Is School Broken?"
-msgstr ""
+msgstr "Apakah Sekolah Rusak?"
 
 #: coglex/dynamic/content/classes.py:1032
 msgid "Critically examine the failures and gaps in modern education systems."
 msgstr ""
+"Periksa secara kritis kegagalan dan kesenjangan dalam sistem pendidikan "
+"modern."
 
 #: coglex/dynamic/content/classes.py:1033
 msgid "Civil Rights & Liberties"
-msgstr ""
+msgstr "Hak & Kebebasan Sipil"
 
 #: coglex/dynamic/content/classes.py:1034
 msgid "Your Rights Matter"
-msgstr ""
+msgstr "Hak Anda Penting"
 
 #: coglex/dynamic/content/classes.py:1035
 msgid "Discuss fundamental civil rights and where they are threatened today."
 msgstr ""
+"Diskusikan hak-hak sipil yang mendasar dan di mana hak-hak tersebut terancam"
+" saat ini."
 
 #: coglex/dynamic/content/classes.py:1036
 msgid "If I Were Mayor"
-msgstr ""
+msgstr "Seandainya Saya Walikota"
 
 #: coglex/dynamic/content/classes.py:1037
 msgid "Run the City"
-msgstr ""
+msgstr "Jalankan Kota"
 
 #: coglex/dynamic/content/classes.py:1038
 msgid ""
-"Propose your agenda as a hypothetical city mayor solving real local "
-"issues."
+"Propose your agenda as a hypothetical city mayor solving real local issues."
 msgstr ""
+"Usulkan agenda Anda sebagai walikota hipotetis yang memecahkan masalah lokal"
+" yang nyata."
 
 #: coglex/dynamic/content/classes.py:1039
 msgid "Spot the Bias"
-msgstr ""
+msgstr "Temukan Biasnya"
 
 #: coglex/dynamic/content/classes.py:1040
 msgid "Read Between the Lines"
-msgstr ""
+msgstr "Baca yang Tersirat"
 
 #: coglex/dynamic/content/classes.py:1041
 msgid "Analyze a news article or report to identify its underlying bias."
 msgstr ""
+"Analisis artikel atau laporan berita untuk mengidentifikasi bias yang "
+"mendasarinya."
 
 #: coglex/dynamic/content/classes.py:1042
 msgid "Movie Plot Holes"
-msgstr ""
+msgstr "Lubang Plot Film"
 
 #: coglex/dynamic/content/classes.py:1043
 msgid "That Doesn't Make Sense!"
-msgstr ""
+msgstr "Itu Tidak Masuk Akal!"
 
 #: coglex/dynamic/content/classes.py:1044
 msgid "Pick apart the logical inconsistencies in a popular film."
-msgstr ""
+msgstr "Pisahkan inkonsistensi logis dalam film populer."
 
 #: coglex/dynamic/content/classes.py:1045
 msgid "Reality TV Ethics"
-msgstr ""
+msgstr "Etika TV Realitas"
 
 #: coglex/dynamic/content/classes.py:1046
 msgid "Is It Real?"
-msgstr ""
+msgstr "Apakah Ini Nyata?"
 
 #: coglex/dynamic/content/classes.py:1047
 msgid ""
-"Debate whether reality television is exploitative or harmless "
-"entertainment."
+"Debate whether reality television is exploitative or harmless entertainment."
 msgstr ""
+"Perdebatkan apakah televisi realitas merupakan hiburan yang eksploitatif "
+"atau tidak berbahaya."
 
 #: coglex/dynamic/content/classes.py:1048
 msgid "Cancel Culture"
-msgstr ""
+msgstr "Batalkan Budaya"
 
 #: coglex/dynamic/content/classes.py:1049
 msgid "Gone Too Far?"
-msgstr ""
+msgstr "Sudah Terlalu Jauh?"
 
 #: coglex/dynamic/content/classes.py:1050
 msgid ""
-"Discuss the phenomenon of public cancellation and its cultural "
-"implications."
-msgstr ""
+"Discuss the phenomenon of public cancellation and its cultural implications."
+msgstr "Diskusikan fenomena pembatalan publik dan implikasi budayanya."
 
 #: coglex/dynamic/content/classes.py:1051
 msgid "Review a Controversial Text"
-msgstr ""
+msgstr "Tinjau Teks Kontroversial"
 
 #: coglex/dynamic/content/classes.py:1052
 msgid "Worth Reading?"
-msgstr ""
+msgstr "Layak Dibaca?"
 
 #: coglex/dynamic/content/classes.py:1053
-msgid "Critically evaluate a controversial piece of writing or journalistic work."
+msgid ""
+"Critically evaluate a controversial piece of writing or journalistic work."
 msgstr ""
+"Evaluasi secara kritis sebuah tulisan atau karya jurnalistik yang "
+"kontroversial."
 
 #: coglex/dynamic/content/classes.py:1054
 msgid "The Clickbait Trap"
-msgstr ""
+msgstr "Perangkap Clickbait"
 
 #: coglex/dynamic/content/classes.py:1055
 msgid "Why Do We Click?"
-msgstr ""
+msgstr "Mengapa Kami Mengklik?"
 
 #: coglex/dynamic/content/classes.py:1056
 msgid "Break down the psychological tricks used by clickbait headlines."
-msgstr ""
+msgstr "Uraikan trik psikologis yang digunakan oleh headline clickbait."
 
 #: coglex/dynamic/content/classes.py:1057
 msgid "Decline of Journalism"
-msgstr ""
+msgstr "Kemunduran Jurnalisme"
 
 #: coglex/dynamic/content/classes.py:1058
 msgid "Is Real News Dead?"
-msgstr ""
+msgstr "Apakah Berita Nyata Sudah Mati?"
 
 #: coglex/dynamic/content/classes.py:1059
-msgid "Debate the causes and consequences of declining traditional journalism."
+msgid ""
+"Debate the causes and consequences of declining traditional journalism."
 msgstr ""
+"Perdebatkan penyebab dan konsekuensi menurunnya jurnalisme tradisional."
 
 #: coglex/dynamic/content/classes.py:1060
 msgid "Explain a Documentary"
-msgstr ""
+msgstr "Jelaskan Dokumenter"
 
 #: coglex/dynamic/content/classes.py:1061
 msgid "What Was the Point?"
-msgstr ""
+msgstr "Apa Intinya?"
 
 #: coglex/dynamic/content/classes.py:1062
 msgid "Give a nuanced analysis of a complex documentary you recently watched."
 msgstr ""
+"Berikan analisis mendalam tentang film dokumenter kompleks yang baru-baru "
+"ini Anda tonton."
 
 #: coglex/dynamic/content/classes.py:1063
 msgid "Holistic vs. Modern Medicine"
-msgstr ""
+msgstr "Pengobatan Holistik vs. Pengobatan Modern"
 
 #: coglex/dynamic/content/classes.py:1064
 msgid "Which Do You Trust?"
-msgstr ""
+msgstr "Mana yang Anda Percayai?"
 
 #: coglex/dynamic/content/classes.py:1065
 msgid ""
 "Debate the merits of alternative medicine versus conventional medical "
 "science."
 msgstr ""
+"Perdebatkan manfaat pengobatan alternatif versus ilmu kedokteran "
+"konvensional."
 
 #: coglex/dynamic/content/classes.py:1066
 msgid "Beauty Standards"
-msgstr ""
+msgstr "Standar Kecantikan"
 
 #: coglex/dynamic/content/classes.py:1067
 msgid "Who Decides What's Beautiful?"
-msgstr ""
+msgstr "Siapa yang Memutuskan Apa yang Indah?"
 
 #: coglex/dynamic/content/classes.py:1068
 msgid "Examine the societal pressure around appearance and beauty ideals."
 msgstr ""
+"Periksa tekanan masyarakat seputar penampilan dan cita-cita kecantikan."
 
 #: coglex/dynamic/content/classes.py:1069
 msgid "Productivity Obsession"
-msgstr ""
+msgstr "Obsesi Produktivitas"
 
 #: coglex/dynamic/content/classes.py:1070
 msgid "Are We Too Busy?"
-msgstr ""
+msgstr "Apakah Kita Terlalu Sibuk?"
 
 #: coglex/dynamic/content/classes.py:1071
 msgid ""
-"Critically discuss our cultural obsession with output efficiency and "
-"hustle."
+"Critically discuss our cultural obsession with output efficiency and hustle."
 msgstr ""
+"Diskusikan secara kritis obsesi budaya kita terhadap efisiensi dan kesibukan"
+" output."
 
 #: coglex/dynamic/content/classes.py:1072
 msgid "The Diet Industry"
-msgstr ""
+msgstr "Industri Diet"
 
 #: coglex/dynamic/content/classes.py:1073
 msgid "Selling Insecurity?"
-msgstr ""
+msgstr "Menjual Ketidakamanan?"
 
 #: coglex/dynamic/content/classes.py:1074
-msgid "Examine the ethics and impact of the multi-billion dollar diet industry."
-msgstr ""
+msgid ""
+"Examine the ethics and impact of the multi-billion dollar diet industry."
+msgstr "Periksa etika dan dampak industri diet bernilai miliaran dolar."
 
 #: coglex/dynamic/content/classes.py:1075
 msgid "Mental Health Stigma"
-msgstr ""
+msgstr "Stigma Kesehatan Mental"
 
 #: coglex/dynamic/content/classes.py:1076
 msgid "Why Don't We Talk About It?"
-msgstr ""
+msgstr "Mengapa Kita Tidak Membicarakannya?"
 
 #: coglex/dynamic/content/classes.py:1077
 msgid "Discuss why mental health stigma persists and how to reduce it."
 msgstr ""
+"Diskusikan mengapa stigma kesehatan mental masih ada dan bagaimana cara "
+"menguranginya."
 
 #: coglex/dynamic/content/classes.py:1078
 msgid "Chronic Health Issue"
-msgstr ""
+msgstr "Masalah Kesehatan Kronis"
 
 #: coglex/dynamic/content/classes.py:1079
 msgid "Describe What's Wrong"
-msgstr ""
+msgstr "Jelaskan Apa yang Salah"
 
 #: coglex/dynamic/content/classes.py:1080
 msgid ""
-"Practice communicating a complex long-term health condition to a "
-"specialist."
+"Practice communicating a complex long-term health condition to a specialist."
 msgstr ""
+"Berlatihlah mengomunikasikan kondisi kesehatan jangka panjang yang kompleks "
+"kepada dokter spesialis."
 
 #: coglex/dynamic/content/classes.py:1081
 msgid "Screen Time & the Brain"
-msgstr ""
+msgstr "Waktu Layar & Otak"
 
 #: coglex/dynamic/content/classes.py:1082
 msgid "What Is It Doing to Us?"
-msgstr ""
+msgstr "Apa Pengaruhnya terhadap Kita?"
 
 #: coglex/dynamic/content/classes.py:1083
 msgid ""
-"Analyze the neurological and psychological effects of excessive screen "
-"use."
+"Analyze the neurological and psychological effects of excessive screen use."
 msgstr ""
+"Analisis efek neurologis dan psikologis dari penggunaan layar yang "
+"berlebihan."
 
 #: coglex/dynamic/content/classes.py:1084
 msgid "What Does Healthy Mean?"
-msgstr ""
+msgstr "Apa Arti Sehat?"
 
 #: coglex/dynamic/content/classes.py:1085
 msgid "Beyond the Six-Pack"
-msgstr ""
+msgstr "Melampaui Six-Pack"
 
 #: coglex/dynamic/content/classes.py:1086
 msgid "Challenge conventional definitions of health and explore a wider view."
 msgstr ""
+"Tantang definisi konvensional tentang kesehatan dan jelajahi pandangan yang "
+"lebih luas."
 
 #: coglex/dynamic/content/classes.py:1087
 msgid "Set Boundaries with Family"
-msgstr ""
+msgstr "Tetapkan Batasan dengan Keluarga"
 
 #: coglex/dynamic/content/classes.py:1088
 msgid "This Is My Limit"
-msgstr ""
+msgstr "Ini Batasan Saya"
 
 #: coglex/dynamic/content/classes.py:1089
-msgid "Practice assertively communicating personal boundaries to close family."
+msgid ""
+"Practice assertively communicating personal boundaries to close family."
 msgstr ""
+"Berlatihlah mengomunikasikan batasan pribadi secara tegas kepada keluarga "
+"dekat."
 
 #: coglex/dynamic/content/classes.py:1090
 msgid "Confront a Friend"
-msgstr ""
+msgstr "Hadapi Teman"
 
 #: coglex/dynamic/content/classes.py:1091
 msgid "We Need to Talk"
-msgstr ""
+msgstr "Kita Perlu Bicara"
 
 #: coglex/dynamic/content/classes.py:1092
 msgid ""
-"Roleplay a difficult conversation confronting a friend over a real "
-"betrayal."
+"Roleplay a difficult conversation confronting a friend over a real betrayal."
 msgstr ""
+"Mainkan percakapan sulit yang mengonfrontasi seorang teman karena "
+"pengkhianatan nyata."
 
 #: coglex/dynamic/content/classes.py:1093
 msgid "Passive-Aggressive Talk"
-msgstr ""
+msgstr "Pembicaraan Pasif-Agresif"
 
 #: coglex/dynamic/content/classes.py:1094
 msgid "What Do They Actually Mean?"
-msgstr ""
+msgstr "Apa Sebenarnya Maksudnya?"
 
 #: coglex/dynamic/content/classes.py:1095
 msgid "Decode and respond to a passive-aggressive communication style."
-msgstr ""
+msgstr "Dekode dan tanggapi gaya komunikasi pasif-agresif."
 
 #: coglex/dynamic/content/classes.py:1096
 msgid "Defuse an Argument"
-msgstr ""
+msgstr "Meredakan Argumen"
 
 #: coglex/dynamic/content/classes.py:1097
 msgid "Calm It Down"
-msgstr ""
+msgstr "Tenang"
 
 #: coglex/dynamic/content/classes.py:1098
 msgid "Practice de-escalating a heated emotional argument constructively."
 msgstr ""
+"Berlatihlah meredakan perdebatan emosional yang memanas secara konstruktif."
 
 #: coglex/dynamic/content/classes.py:1099
 msgid "Toxic Positivity"
-msgstr ""
+msgstr "Positif Beracun"
 
 #: coglex/dynamic/content/classes.py:1100
 msgid "Not Everything Is Fine"
-msgstr ""
+msgstr "Tidak Semuanya Baik-Baik Saja"
 
 #: coglex/dynamic/content/classes.py:1101
-msgid "Examine how relentless positivity can invalidate genuine emotional pain."
+msgid ""
+"Examine how relentless positivity can invalidate genuine emotional pain."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1102
 msgid "Deep Apology"
-msgstr ""
+msgstr "Permintaan Maaf yang Mendalam"
 
 #: coglex/dynamic/content/classes.py:1103
 msgid "I Really Got That Wrong"
-msgstr ""
+msgstr "Saya Benar-benar Salah"
 
 #: coglex/dynamic/content/classes.py:1104
-msgid "Craft a sincere and specific apology for a serious interpersonal mistake."
+msgid ""
+"Craft a sincere and specific apology for a serious interpersonal mistake."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1105
@@ -4478,12 +4669,13 @@ msgid "Can We Get Past This?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1110
-msgid "Discuss what it takes to genuinely rebuild trust after a major mistake."
+msgid ""
+"Discuss what it takes to genuinely rebuild trust after a major mistake."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1111
 msgid "Ethics of AI"
-msgstr ""
+msgstr "Etika AI"
 
 #: coglex/dynamic/content/classes.py:1112
 msgid "Should We Be Worried?"
@@ -4502,7 +4694,8 @@ msgid "Who's Tracking You?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1116
-msgid "Examine the trade-off between digital convenience and personal privacy."
+msgid ""
+"Examine the trade-off between digital convenience and personal privacy."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1117
@@ -4519,7 +4712,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1120
 msgid "Human Augmentation"
-msgstr ""
+msgstr "Augmentasi Manusia"
 
 #: coglex/dynamic/content/classes.py:1121
 msgid "Upgrade Yourself"
@@ -4527,8 +4720,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1122
 msgid ""
-"Discuss the ethical and social implications of enhancing the human body "
-"with tech."
+"Discuss the ethical and social implications of enhancing the human body with"
+" tech."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1123
@@ -4606,7 +4799,8 @@ msgid "When Everything Goes Wrong"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1140
-msgid "Tell a story where one bad thing led to another in a chain of misfortune."
+msgid ""
+"Tell a story where one bad thing led to another in a chain of misfortune."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1141
@@ -4618,8 +4812,11 @@ msgid "You Won't Believe Who I Met"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1143
-msgid "Narrate a memorable strange or surreal encounter with an unusual person."
+msgid ""
+"Narrate a memorable strange or surreal encounter with an unusual person."
 msgstr ""
+"Ceritakan pertemuan aneh atau nyata yang berkesan dengan orang yang tidak "
+"biasa."
 
 #: coglex/dynamic/content/classes.py:1144
 msgid "Changed Beliefs"
@@ -4627,13 +4824,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1145
 msgid "The Day My Mind Changed"
-msgstr ""
+msgstr "Hari dimana Pikiranku Berubah"
 
 #: coglex/dynamic/content/classes.py:1146
 msgid ""
 "Describe the experience and moment that fundamentally shifted your "
 "worldview."
 msgstr ""
+"Jelaskan pengalaman dan momen yang secara mendasar mengubah pandangan dunia "
+"Anda."
 
 #: coglex/dynamic/content/classes.py:1147
 msgid "A Moment of Realization"
@@ -4649,15 +4848,16 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1150
 msgid "Childhood Nostalgia"
-msgstr ""
+msgstr "Nostalgia Masa Kecil"
 
 #: coglex/dynamic/content/classes.py:1151
 msgid "Remember When"
-msgstr ""
+msgstr "Ingat Kapan"
 
 #: coglex/dynamic/content/classes.py:1152
 msgid "Bring a specific childhood memory to life with rich sensory detail."
 msgstr ""
+"Hidupkan kenangan masa kecil tertentu dengan detail sensorik yang kaya."
 
 #: coglex/dynamic/content/classes.py:1153
 msgid "Ghost Story"
@@ -4665,334 +4865,389 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1154
 msgid "Did That Really Happen?"
-msgstr ""
+msgstr "Apakah Itu Benar-Benar Terjadi?"
 
 #: coglex/dynamic/content/classes.py:1155
-msgid "Tell a gripping ghost story or local urban legend with dramatic effect."
+msgid ""
+"Tell a gripping ghost story or local urban legend with dramatic effect."
 msgstr ""
+"Ceritakan kisah hantu yang mencekam atau legenda urban setempat dengan efek "
+"dramatis."
 
 #: coglex/dynamic/content/classes.py:1156
 msgid "Comic Exaggeration"
-msgstr ""
+msgstr "Komik Berlebihan"
 
 #: coglex/dynamic/content/classes.py:1157
 msgid "Make the Boring Funny"
-msgstr ""
+msgstr "Jadikan Yang Membosankan Menjadi Lucu"
 
 #: coglex/dynamic/content/classes.py:1158
 msgid ""
-"Take a completely ordinary event and retell it with hilarious "
-"exaggeration."
+"Take a completely ordinary event and retell it with hilarious exaggeration."
 msgstr ""
+"Ambillah peristiwa yang benar-benar biasa dan ceritakan kembali dengan cara "
+"yang lucu dan berlebihan."
 
 #: coglex/dynamic/content/classes.py:1159
 msgid "Fairness of Justice"
-msgstr ""
+msgstr "Kewajaran Keadilan"
 
 #: coglex/dynamic/content/classes.py:1160
 msgid "Is the System Just?"
-msgstr ""
+msgstr "Apakah Sistemnya Adil?"
 
 #: coglex/dynamic/content/classes.py:1161
 msgid "Critically examine whether the legal system delivers equal justice."
 msgstr ""
+"Periksa secara kritis apakah sistem hukum memberikan keadilan yang setara."
 
 #: coglex/dynamic/content/classes.py:1162
 msgid "Explain a Controversial Law"
-msgstr ""
+msgstr "Jelaskan Hukum yang Kontroversial"
 
 #: coglex/dynamic/content/classes.py:1163
 msgid "Why Does That Law Exist?"
-msgstr ""
+msgstr "Mengapa Hukum Itu Ada?"
 
 #: coglex/dynamic/content/classes.py:1164
-msgid "Articulate the reasoning behind a law that many people find questionable."
+msgid ""
+"Articulate the reasoning behind a law that many people find questionable."
 msgstr ""
+"Mengartikulasikan alasan di balik undang-undang yang dianggap dipertanyakan "
+"oleh banyak orang."
 
 #: coglex/dynamic/content/classes.py:1165
 msgid "IP & Piracy Ethics"
-msgstr ""
+msgstr "IP & Etika Pembajakan"
 
 #: coglex/dynamic/content/classes.py:1166
 msgid "Who Really Owns It?"
-msgstr ""
+msgstr "Siapa Sebenarnya Pemiliknya?"
 
 #: coglex/dynamic/content/classes.py:1167
 msgid "Debate whether intellectual property laws are fair or stifle access."
 msgstr ""
+"Perdebatkan apakah undang-undang kekayaan intelektual adil atau menghambat "
+"akses."
 
 #: coglex/dynamic/content/classes.py:1168
 msgid "Jury Duty"
-msgstr ""
+msgstr "Tugas Juri"
 
 #: coglex/dynamic/content/classes.py:1169
 msgid "Twelve People Decide"
-msgstr ""
+msgstr "Dua Belas Orang Memutuskan"
 
 #: coglex/dynamic/content/classes.py:1170
 msgid ""
 "Discuss what it means to serve on a jury and the weight of that "
 "responsibility."
 msgstr ""
+"Diskusikan apa artinya menjadi juri dan beratnya tanggung jawab tersebut."
 
 #: coglex/dynamic/content/classes.py:1171
 msgid "Fight a Traffic Ticket"
-msgstr ""
+msgstr "Melawan Tilang Lalu Lintas"
 
 #: coglex/dynamic/content/classes.py:1172
 msgid "Your Honor I Object"
-msgstr ""
+msgstr "Yang Mulia, saya keberatan"
 
 #: coglex/dynamic/content/classes.py:1173
 msgid "Roleplay defending yourself against a traffic fine in a court setting."
 msgstr ""
+"Roleplay membela diri terhadap denda lalu lintas di lingkungan pengadilan."
 
 #: coglex/dynamic/content/classes.py:1174
 msgid "Censorship vs. Free Speech"
-msgstr ""
+msgstr "Sensor vs. Kebebasan Berbicara"
 
 #: coglex/dynamic/content/classes.py:1175
 #: coglex/dynamic/content/classes.py:1286
 msgid "Where's the Line?"
-msgstr ""
+msgstr "Dimana Garisnya?"
 
 #: coglex/dynamic/content/classes.py:1176
-msgid "Debate where the boundary between free expression and harmful speech lies."
+msgid ""
+"Debate where the boundary between free expression and harmful speech lies."
 msgstr ""
+"Perdebatan mengenai batasan antara kebebasan berekspresi dan ujaran yang "
+"merugikan."
 
 #: coglex/dynamic/content/classes.py:1177
 msgid "Digital Ownership"
-msgstr ""
+msgstr "Kepemilikan Digital"
 
 #: coglex/dynamic/content/classes.py:1178
 msgid "Do You Really Own It?"
-msgstr ""
+msgstr "Apakah Anda Benar-benar Pemiliknya?"
 
 #: coglex/dynamic/content/classes.py:1179
-msgid "Question whether consumers truly own the digital content they purchase."
+msgid ""
+"Question whether consumers truly own the digital content they purchase."
 msgstr ""
+"Pertanyakan apakah konsumen benar-benar memiliki konten digital yang mereka "
+"beli."
 
 #: coglex/dynamic/content/classes.py:1180
 msgid "Tax Concepts Simplified"
-msgstr ""
+msgstr "Konsep Pajak Disederhanakan"
 
 #: coglex/dynamic/content/classes.py:1181
 msgid "Where Does the Money Go?"
-msgstr ""
+msgstr "Kemana Uangnya Pergi?"
 
 #: coglex/dynamic/content/classes.py:1182
 msgid ""
 "Break down key tax concepts clearly for someone with no financial "
 "background."
 msgstr ""
+"Uraikan konsep-konsep utama perpajakan dengan jelas untuk seseorang yang "
+"tidak memiliki latar belakang keuangan."
 
 #: coglex/dynamic/content/classes.py:1183
 msgid "Psychology of Money"
-msgstr ""
+msgstr "Psikologi Uang"
 
 #: coglex/dynamic/content/classes.py:1184
 msgid "What Money Does to Your Mind"
-msgstr ""
+msgstr "Apa Pengaruh Uang terhadap Pikiran Anda"
 
 #: coglex/dynamic/content/classes.py:1185
 msgid "Explore how our emotions and psychology shape our financial decisions."
 msgstr ""
+"Jelajahi bagaimana emosi dan psikologi kita membentuk keputusan keuangan "
+"kita."
 
 #: coglex/dynamic/content/classes.py:1186
 msgid "Stock Market Basics"
-msgstr ""
+msgstr "Dasar-dasar Pasar Saham"
 
 #: coglex/dynamic/content/classes.py:1187
 msgid "Stocks for Beginners"
-msgstr ""
+msgstr "Saham untuk Pemula"
 
 #: coglex/dynamic/content/classes.py:1188
 msgid "Explain how the stock market works to someone who has never invested."
 msgstr ""
+"Jelaskan cara kerja pasar saham kepada seseorang yang belum pernah "
+"berinvestasi."
 
 #: coglex/dynamic/content/classes.py:1189
 msgid "Rent vs. Buy"
-msgstr ""
+msgstr "Sewa vs. Beli"
 
 #: coglex/dynamic/content/classes.py:1190
 msgid "Which Makes More Sense?"
-msgstr ""
+msgstr "Mana yang Lebih Masuk Akal?"
 
 #: coglex/dynamic/content/classes.py:1191
 msgid ""
-"Debate the long-term financial and lifestyle trade-offs of renting versus"
-" owning."
+"Debate the long-term financial and lifestyle trade-offs of renting versus "
+"owning."
 msgstr ""
+"Perdebatkan perbedaan finansial dan gaya hidup jangka panjang antara menyewa"
+" dan memiliki."
 
 #: coglex/dynamic/content/classes.py:1192
 msgid "Ethics of Wealth"
-msgstr ""
+msgstr "Etika Kekayaan"
 
 #: coglex/dynamic/content/classes.py:1193
 msgid "Is It Okay to Be Rich?"
-msgstr ""
+msgstr "Bolehkah Menjadi Kaya?"
 
 #: coglex/dynamic/content/classes.py:1194
 msgid ""
-"Explore the moral questions around accumulation and use of personal "
-"wealth."
+"Explore the moral questions around accumulation and use of personal wealth."
 msgstr ""
+"Jelajahi pertanyaan moral seputar akumulasi dan penggunaan kekayaan pribadi."
 
 #: coglex/dynamic/content/classes.py:1195
 msgid "Financial Risk & Insurance"
-msgstr ""
+msgstr "Risiko Keuangan & Asuransi"
 
 #: coglex/dynamic/content/classes.py:1196
 msgid "Protect Yourself"
-msgstr ""
+msgstr "Lindungi Diri Anda"
 
 #: coglex/dynamic/content/classes.py:1197
-msgid "Discuss how insurance and risk management protect your financial future."
+msgid ""
+"Discuss how insurance and risk management protect your financial future."
 msgstr ""
+"Diskusikan bagaimana asuransi dan manajemen risiko melindungi masa depan "
+"keuangan Anda."
 
 #: coglex/dynamic/content/classes.py:1198
 msgid "How Scams Work"
-msgstr ""
+msgstr "Bagaimana Penipuan Bekerja"
 
 #: coglex/dynamic/content/classes.py:1199
 msgid "Don't Get Fooled"
-msgstr ""
+msgstr "Jangan Tertipu"
 
 #: coglex/dynamic/content/classes.py:1200
 msgid ""
-"Explain the mechanics of a financial scam so others can recognize and "
-"avoid it."
+"Explain the mechanics of a financial scam so others can recognize and avoid "
+"it."
 msgstr ""
+"Jelaskan mekanisme penipuan keuangan sehingga orang lain dapat mengenali dan"
+" menghindarinya."
 
 #: coglex/dynamic/content/classes.py:1201
 msgid "Universal Basic Income"
-msgstr ""
+msgstr "Pendapatan Dasar Universal"
 
 #: coglex/dynamic/content/classes.py:1202
 msgid "Free Money for Everyone?"
-msgstr ""
+msgstr "Uang Gratis untuk Semua Orang?"
 
 #: coglex/dynamic/content/classes.py:1203
 msgid ""
 "Debate the feasibility and ethics of giving every citizen a guaranteed "
 "income."
 msgstr ""
+"Perdebatkan kelayakan dan etika dalam memberikan jaminan pendapatan kepada "
+"setiap warga negara."
 
 #: coglex/dynamic/content/classes.py:1204
 msgid "Retirement Planning"
-msgstr ""
+msgstr "Perencanaan Pensiun"
 
 #: coglex/dynamic/content/classes.py:1205
 msgid "The Long Game"
-msgstr ""
+msgstr "Permainan Panjang"
 
 #: coglex/dynamic/content/classes.py:1206
-msgid "Discuss strategies for building financial security for the distant future."
+msgid ""
+"Discuss strategies for building financial security for the distant future."
 msgstr ""
+"Diskusikan strategi untuk membangun keamanan finansial untuk masa depan yang"
+" jauh."
 
 #: coglex/dynamic/content/classes.py:1207
 msgid "Luck vs. Hard Work"
-msgstr ""
+msgstr "Keberuntungan vs. Kerja Keras"
 
 #: coglex/dynamic/content/classes.py:1208
 msgid "Did You Earn It?"
-msgstr ""
+msgstr "Apakah Anda Mendapatkannya?"
 
 #: coglex/dynamic/content/classes.py:1209
 msgid "Debate how much of success comes from personal effort versus fortune."
 msgstr ""
+"Perdebatkan seberapa besar kesuksesan berasal dari usaha pribadi versus "
+"keberuntungan."
 
 #: coglex/dynamic/content/classes.py:1210
 msgid "Witness History"
-msgstr ""
+msgstr "Saksi Sejarah"
 
 #: coglex/dynamic/content/classes.py:1211
 msgid "Which Moment?"
-msgstr ""
+msgstr "Momen yang mana?"
 
 #: coglex/dynamic/content/classes.py:1212
 msgid "Discuss which historical event you would most want to observe and why."
 msgstr ""
+"Diskusikan peristiwa sejarah mana yang paling ingin Anda amati dan "
+"alasannya."
 
 #: coglex/dynamic/content/classes.py:1213
 msgid "Fate vs. Free Will"
-msgstr ""
+msgstr "Nasib vs. Kehendak Bebas"
 
 #: coglex/dynamic/content/classes.py:1214
 msgid "Is It All Written?"
-msgstr ""
+msgstr "Apakah Semuanya Tertulis?"
 
 #: coglex/dynamic/content/classes.py:1215
 msgid ""
 "Debate whether life follows a predetermined path or is shaped by our "
 "choices."
 msgstr ""
+"Perdebatkan apakah hidup mengikuti jalan yang telah ditentukan atau dibentuk"
+" oleh pilihan kita."
 
 #: coglex/dynamic/content/classes.py:1216
 msgid "The Trolley Problem"
-msgstr ""
+msgstr "Masalah Troli"
 
 #: coglex/dynamic/content/classes.py:1217
 msgid "What Would You Do?"
-msgstr ""
+msgstr "Apa yang Akan Anda Lakukan?"
 
 #: coglex/dynamic/content/classes.py:1218
 msgid ""
 "Respond to the classic ethical dilemma about sacrifice and moral "
 "responsibility."
 msgstr ""
+"Menanggapi dilema etika klasik tentang pengorbanan dan tanggung jawab moral."
 
 #: coglex/dynamic/content/classes.py:1219
 msgid "What Makes Life Meaningful?"
-msgstr ""
+msgstr "Apa yang Membuat Hidup Bermakna?"
 
 #: coglex/dynamic/content/classes.py:1220
 msgid "What's the Point?"
-msgstr ""
+msgstr "Apa gunanya?"
 
 #: coglex/dynamic/content/classes.py:1221
-msgid "Explore different philosophical answers to the question of life's purpose."
+msgid ""
+"Explore different philosophical answers to the question of life's purpose."
 msgstr ""
+"Jelajahi berbagai jawaban filosofis terhadap pertanyaan tentang tujuan "
+"hidup."
 
 #: coglex/dynamic/content/classes.py:1222
 msgid "Erase a Memory"
-msgstr ""
+msgstr "Hapus Memori"
 
 #: coglex/dynamic/content/classes.py:1223
 msgid "Would You Do It?"
-msgstr ""
+msgstr "Maukah Anda Melakukannya?"
 
 #: coglex/dynamic/content/classes.py:1224
-msgid "Debate the ethical and personal consequences of removing a painful memory."
+msgid ""
+"Debate the ethical and personal consequences of removing a painful memory."
 msgstr ""
+"Perdebatkan konsekuensi etis dan pribadi dari menghilangkan kenangan yang "
+"menyakitkan."
 
 #: coglex/dynamic/content/classes.py:1225
 msgid "Subjective Truth"
-msgstr ""
+msgstr "Kebenaran Subjektif"
 
 #: coglex/dynamic/content/classes.py:1226
 msgid "Is Anything Objective?"
-msgstr ""
+msgstr "Apakah Ada Sesuatu yang Objektif?"
 
 #: coglex/dynamic/content/classes.py:1227
-msgid "Explore the idea that truth can differ meaningfully between individuals."
+msgid ""
+"Explore the idea that truth can differ meaningfully between individuals."
 msgstr ""
+"Jelajahi gagasan bahwa kebenaran dapat berbeda secara bermakna antar "
+"individu."
 
 #: coglex/dynamic/content/classes.py:1228
 msgid "The Butterfly Effect"
-msgstr ""
+msgstr "Efek Kupu-Kupu"
 
 #: coglex/dynamic/content/classes.py:1229
 msgid "One Small Choice"
-msgstr ""
+msgstr "Satu Pilihan Kecil"
 
 #: coglex/dynamic/content/classes.py:1230
-msgid "Trace how a tiny past decision led to major unexpected life consequences."
+msgid ""
+"Trace how a tiny past decision led to major unexpected life consequences."
 msgstr ""
+"Telusuri bagaimana keputusan kecil di masa lalu menyebabkan konsekuensi "
+"besar yang tidak terduga dalam hidup."
 
 #: coglex/dynamic/content/classes.py:1231
 msgid "Call Out a Friend"
-msgstr ""
+msgstr "Panggil Teman"
 
 #: coglex/dynamic/content/classes.py:1232
 msgid "Say the Hard Thing"
@@ -5000,8 +5255,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1233
 msgid ""
-"Practice delivering direct honest feedback to a friend who has acted "
-"badly."
+"Practice delivering direct honest feedback to a friend who has acted badly."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1234
@@ -5024,7 +5278,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1238
 msgid "Mind Your Business"
-msgstr ""
+msgstr "Urus Bisnis Anda"
 
 #: coglex/dynamic/content/classes.py:1239
 msgid "Politely but firmly deflect intrusive and overly personal questions."
@@ -5059,7 +5313,8 @@ msgid "Exit a Toxic Space"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1248
-msgid "Gracefully remove yourself from a conversation or space that is harmful."
+msgid ""
+"Gracefully remove yourself from a conversation or space that is harmful."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1249
@@ -5095,7 +5350,8 @@ msgid "Are They Serious?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1257
-msgid "Learn to recognize and correctly interpret mild sarcasm in everyday talk."
+msgid ""
+"Learn to recognize and correctly interpret mild sarcasm in everyday talk."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1258
@@ -5108,8 +5364,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1260
 msgid ""
-"Use humor about your own flaws in a way that's charming not self-"
-"defeating."
+"Use humor about your own flaws in a way that's charming not self-defeating."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1261
@@ -5121,7 +5376,8 @@ msgid "Why Did That Land?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1263
-msgid "Analyze the mechanics and cultural context that make a specific joke work."
+msgid ""
+"Analyze the mechanics and cultural context that make a specific joke work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1264
@@ -5137,6 +5393,8 @@ msgid ""
 "Practice dramatic exaggeration to be funny or make a strong rhetorical "
 "point."
 msgstr ""
+"Berlatihlah melebih-lebihkan secara dramatis untuk menjadi lucu atau "
+"sampaikan poin retoris yang kuat."
 
 #: coglex/dynamic/content/classes.py:1267
 msgid "Irony in Life"
@@ -5148,8 +5406,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1269
 msgid ""
-"Identify and discuss irony in situations that are simultaneously comic "
-"and tragic."
+"Identify and discuss irony in situations that are simultaneously comic and "
+"tragic."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1270
@@ -5176,8 +5434,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1275
 msgid ""
-"Deliver a joke or observation with a completely neutral tone and "
-"expression."
+"Deliver a joke or observation with a completely neutral tone and expression."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1276
@@ -5202,8 +5459,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1281
 msgid ""
-"Explain a culturally specific concept that has no direct English "
-"equivalent."
+"Explain a culturally specific concept that has no direct English equivalent."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1282
@@ -5224,8 +5480,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1287
 msgid ""
-"Debate when adopting elements of another culture crosses into "
-"appropriation."
+"Debate when adopting elements of another culture crosses into appropriation."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1288
@@ -5237,8 +5492,10 @@ msgid "Words Change How We Think"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1290
-msgid "Explore the Sapir-Whorf hypothesis and how language influences perception."
+msgid ""
+"Explore the Sapir-Whorf hypothesis and how language influences perception."
 msgstr ""
+"Jelajahi hipotesis Sapir-Whorf dan bagaimana bahasa memengaruhi persepsi."
 
 #: coglex/dynamic/content/classes.py:1291
 msgid "Regional Norms"
@@ -5249,7 +5506,8 @@ msgid "What's Acceptable Here?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1293
-msgid "Discuss how norms around respectful language vary by region and culture."
+msgid ""
+"Discuss how norms around respectful language vary by region and culture."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1294
@@ -5281,14 +5539,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1300
 msgid "The Challenge of Translation"
-msgstr ""
+msgstr "Tantangan Penerjemahan"
 
 #: coglex/dynamic/content/classes.py:1301
 msgid "Lost in Translation"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1302
-msgid "Explore why perfect translation between languages is nearly impossible."
+msgid ""
+"Explore why perfect translation between languages is nearly impossible."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1303
@@ -5315,13 +5574,12 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1308
 msgid ""
-"Explore our cosmic position and the philosophical weight of a vast "
-"universe."
+"Explore our cosmic position and the philosophical weight of a vast universe."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1309
 msgid "Animal Rights"
-msgstr ""
+msgstr "Hak Hewan"
 
 #: coglex/dynamic/content/classes.py:1310
 msgid "Do Animals Have Rights?"
@@ -5332,10 +5590,12 @@ msgid ""
 "Debate the moral status of animals and how humans should treat them "
 "ethically."
 msgstr ""
+"Perdebatkan status moral hewan dan bagaimana manusia harus memperlakukan "
+"mereka secara etis."
 
 #: coglex/dynamic/content/classes.py:1312
 msgid "The Deep Ocean"
-msgstr ""
+msgstr "Lautan Dalam"
 
 #: coglex/dynamic/content/classes.py:1313
 msgid "What's Down There?"
@@ -5347,245 +5607,278 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1315
 msgid "Evolutionary Psychology"
-msgstr ""
+msgstr "Psikologi Evolusioner"
 
 #: coglex/dynamic/content/classes.py:1316
 msgid "Why Do We Do That?"
-msgstr ""
+msgstr "Mengapa Kami Melakukan Itu?"
 
 #: coglex/dynamic/content/classes.py:1317
 msgid ""
-"Explore how evolutionary history shapes modern human behavior and "
-"instincts."
+"Explore how evolutionary history shapes modern human behavior and instincts."
 msgstr ""
+"Jelajahi bagaimana sejarah evolusi membentuk perilaku dan naluri manusia "
+"modern."
 
 #: coglex/dynamic/content/classes.py:1318
 msgid "A Recent Discovery"
-msgstr ""
+msgstr "Penemuan Terbaru"
 
 #: coglex/dynamic/content/classes.py:1319
 msgid "What Did They Find?"
-msgstr ""
+msgstr "Apa yang Mereka Temukan?"
 
 #: coglex/dynamic/content/classes.py:1320
 msgid ""
 "Explain a recent scientific breakthrough and its potential real-world "
 "implications."
 msgstr ""
+"Jelaskan terobosan ilmiah terkini dan potensi implikasinya pada dunia nyata."
 
 #: coglex/dynamic/content/classes.py:1321
 msgid "Extreme Survival"
-msgstr ""
+msgstr "Kelangsungan Hidup Ekstrim"
 
 #: coglex/dynamic/content/classes.py:1322
 msgid "How Do They Do It?"
-msgstr ""
+msgstr "Bagaimana Mereka Melakukannya?"
 
 #: coglex/dynamic/content/classes.py:1323
-msgid "Discuss how humans and animals survive in deserts tundras or deep caves."
+msgid ""
+"Discuss how humans and animals survive in deserts tundras or deep caves."
 msgstr ""
+"Diskusikan bagaimana manusia dan hewan bertahan hidup di gurun tundra atau "
+"gua yang dalam."
 
 #: coglex/dynamic/content/classes.py:1324
 msgid "Philosophy of Science"
-msgstr ""
+msgstr "Filsafat Ilmu Pengetahuan"
 
 #: coglex/dynamic/content/classes.py:1325
 msgid "What Don't We Know?"
-msgstr ""
+msgstr "Apa yang Belum Kita Ketahui?"
 
 #: coglex/dynamic/content/classes.py:1326
 msgid ""
 "Explore the limits of scientific knowledge and what remains genuinely "
 "unknown."
 msgstr ""
+"Jelajahi batas-batas pengetahuan ilmiah dan apa yang masih belum diketahui."
 
 #: coglex/dynamic/content/classes.py:1327
 msgid "Defend the Unpopular"
-msgstr ""
+msgstr "Pertahankan Yang Tidak Populer"
 
 #: coglex/dynamic/content/classes.py:1328
 msgid "Argue the Undefendable"
-msgstr ""
+msgstr "Berdebatlah pada Hal yang Tidak Dapat Dipertahankan"
 
 #: coglex/dynamic/content/classes.py:1329
 msgid ""
-"Take a widely rejected position and construct the most compelling case "
-"for it."
+"Take a widely rejected position and construct the most compelling case for "
+"it."
 msgstr ""
+"Ambillah posisi yang banyak ditolak dan susunlah kasus yang paling menarik "
+"untuk posisi tersebut."
 
 #: coglex/dynamic/content/classes.py:1330
 msgid "A Moral Gray Area"
-msgstr ""
+msgstr "Area Moral Abu-abu"
 
 #: coglex/dynamic/content/classes.py:1331
 msgid "No Easy Answer"
-msgstr ""
+msgstr "Tidak Ada Jawaban yang Mudah"
 
 #: coglex/dynamic/content/classes.py:1332
 msgid ""
-"Engage with a genuinely complex ethical situation that has no clear right"
-" answer."
+"Engage with a genuinely complex ethical situation that has no clear right "
+"answer."
 msgstr ""
+"Terlibat dalam situasi etis yang benar-benar rumit dan tidak memiliki "
+"jawaban benar yang jelas."
 
 #: coglex/dynamic/content/classes.py:1333
 msgid "Summarize Complexity"
-msgstr ""
+msgstr "Ringkaslah Kompleksitas"
 
 #: coglex/dynamic/content/classes.py:1334
 msgid "Make the Mess Clear"
-msgstr ""
+msgstr "Perjelas Kekacauannya"
 
 #: coglex/dynamic/content/classes.py:1335
-msgid "Distill a multi-faceted issue into a clear and coherent spoken summary."
+msgid ""
+"Distill a multi-faceted issue into a clear and coherent spoken summary."
 msgstr ""
+"Saring permasalahan yang memiliki banyak aspek menjadi ringkasan lisan yang "
+"jelas dan koheren."
 
 #: coglex/dynamic/content/classes.py:1336
 msgid "Design a Utopia"
-msgstr ""
+msgstr "Rancang sebuah Utopia"
 
 #: coglex/dynamic/content/classes.py:1337
 msgid "Your Perfect Society"
-msgstr ""
+msgstr "Masyarakat Sempurna Anda"
 
 #: coglex/dynamic/content/classes.py:1338
 msgid ""
 "Describe and defend your vision for an ideal society built from first "
 "principles."
 msgstr ""
+"Jelaskan dan pertahankan visi Anda untuk masyarakat ideal yang dibangun dari"
+" prinsip-prinsip pertama."
 
 #: coglex/dynamic/content/classes.py:1339
 msgid "Rapid-Fire Questions"
-msgstr ""
+msgstr "Pertanyaan Cepat"
 
 #: coglex/dynamic/content/classes.py:1340
 msgid "Think on Your Feet"
-msgstr ""
+msgstr "Pikirkan Kaki Anda"
 
 #: coglex/dynamic/content/classes.py:1341
 msgid "Respond confidently and fluently to a barrage of unexpected questions."
 msgstr ""
+"Tanggapi rentetan pertanyaan tak terduga dengan percaya diri dan lancar."
 
 #: coglex/dynamic/content/classes.py:1342
 msgid "Analyze a Famous Speech"
-msgstr ""
+msgstr "Analisis Pidato Terkenal"
 
 #: coglex/dynamic/content/classes.py:1343
 msgid "What Made It Great?"
-msgstr ""
+msgstr "Apa yang Membuatnya Hebat?"
 
 #: coglex/dynamic/content/classes.py:1344
 msgid ""
-"Examine the rhetoric structure and lasting impact of a landmark "
-"historical speech."
+"Examine the rhetoric structure and lasting impact of a landmark historical "
+"speech."
 msgstr ""
+"Periksa struktur retorika dan dampak jangka panjang dari pidato sejarah yang"
+" penting."
 
 #: coglex/dynamic/content/classes.py:1345
 msgid "3-Minute Monologue"
-msgstr ""
+msgstr "Monolog 3 Menit"
 
 #: coglex/dynamic/content/classes.py:1346
 msgid "Keep Talking!"
-msgstr ""
+msgstr "Teruslah Berbicara!"
 
 #: coglex/dynamic/content/classes.py:1347
 msgid ""
-"Speak fluently and continuously for three full minutes on a randomly "
-"chosen topic."
+"Speak fluently and continuously for three full minutes on a randomly chosen "
+"topic."
 msgstr ""
+"Berbicaralah dengan lancar dan terus menerus selama tiga menit penuh tentang"
+" topik yang dipilih secara acak."
 
 #: coglex/dynamic/content/classes.py:1348
 msgid "The Hot Seat"
-msgstr ""
+msgstr "Kursi Panas"
 
 #: coglex/dynamic/content/classes.py:1349
 msgid "Hold Your Ground"
-msgstr ""
+msgstr "Pertahankan Posisi Anda"
 
 #: coglex/dynamic/content/classes.py:1350
 msgid ""
 "Defend a controversial position under sustained polite but relentless "
 "questioning."
 msgstr ""
+"Pertahankan posisi kontroversial di bawah pertanyaan yang sopan dan tanpa "
+"henti."
 
 #: coglex/dynamic/content/classes.py:1351
 msgid "Leadership Styles"
-msgstr ""
+msgstr "Gaya Kepemimpinan"
 
 #: coglex/dynamic/content/classes.py:1352
 msgid "How Do You Lead?"
-msgstr ""
+msgstr "Bagaimana Anda Memimpin?"
 
 #: coglex/dynamic/content/classes.py:1353
 msgid ""
 "Analyze and debate contrasting leadership and management philosophies in "
 "depth."
 msgstr ""
+"Menganalisis dan memperdebatkan filosofi kepemimpinan dan manajemen yang "
+"kontras secara mendalam."
 
 #: coglex/dynamic/content/classes.py:1354
 msgid "Sales Pitch"
-msgstr ""
+msgstr "Promosi Penjualan"
 
 #: coglex/dynamic/content/classes.py:1355
 msgid "Sell It Live"
-msgstr ""
+msgstr "Jual Langsung"
 
 #: coglex/dynamic/content/classes.py:1356
-msgid "Deliver a live persuasive pitch or full professional presentation in L2."
+msgid ""
+"Deliver a live persuasive pitch or full professional presentation in L2."
 msgstr ""
+"Sampaikan promosi persuasif langsung atau presentasi profesional lengkap di "
+"L2."
 
 #: coglex/dynamic/content/classes.py:1357
 msgid "High-Stakes Negotiation"
-msgstr ""
+msgstr "Negosiasi dengan Taruhan Tinggi"
 
 #: coglex/dynamic/content/classes.py:1358
 msgid "Win the Deal"
-msgstr ""
+msgstr "Menangkan Kesepakatan"
 
 #: coglex/dynamic/content/classes.py:1359
 msgid ""
-"Practice advanced negotiation tactics in a high-pressure simulated "
-"scenario."
+"Practice advanced negotiation tactics in a high-pressure simulated scenario."
 msgstr ""
+"Latih taktik negosiasi tingkat lanjut dalam skenario simulasi tekanan "
+"tinggi."
 
 #: coglex/dynamic/content/classes.py:1360
 msgid "Interpret Data & Graphs"
-msgstr ""
+msgstr "Menafsirkan Data & Grafik"
 
 #: coglex/dynamic/content/classes.py:1361
 msgid "What Does This Tell Us?"
-msgstr ""
+msgstr "Apa yang Dapat Diceritakan Hal Ini kepada Kita?"
 
 #: coglex/dynamic/content/classes.py:1362
 msgid "Read and discuss charts data trends and statistics in real time."
 msgstr ""
+"Membaca dan mendiskusikan tren data grafik dan statistik secara real time."
 
 #: coglex/dynamic/content/classes.py:1363
 msgid "Corporate Strategy"
-msgstr ""
+msgstr "Strategi Perusahaan"
 
 #: coglex/dynamic/content/classes.py:1364
 msgid "Where Is the Company Going?"
-msgstr ""
+msgstr "Kemana Arah Perusahaan?"
 
 #: coglex/dynamic/content/classes.py:1365
 msgid ""
-"Discuss long-term strategic planning and how to communicate "
-"organizational vision."
+"Discuss long-term strategic planning and how to communicate organizational "
+"vision."
 msgstr ""
+"Diskusikan perencanaan strategis jangka panjang dan cara mengkomunikasikan "
+"visi organisasi."
 
 #: coglex/dynamic/content/classes.py:1366
 msgid "Legal Terminology"
-msgstr ""
+msgstr "Terminologi Hukum"
 
 #: coglex/dynamic/content/classes.py:1367
 msgid "Know What You're Signing"
-msgstr ""
+msgstr "Ketahui Apa yang Anda Tandatangani"
 
 #: coglex/dynamic/content/classes.py:1368
 msgid ""
 "Navigate key legal terms found in professional contracts and liability "
 "documents."
 msgstr ""
+"Telusuri istilah-istilah hukum utama yang terdapat dalam kontrak profesional"
+" dan dokumen pertanggungjawaban."
 
 #: coglex/dynamic/content/classes.py:1369
 msgid "Hiring & Firing"
@@ -5607,7 +5900,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1373
 msgid "Do the Right Thing"
-msgstr ""
+msgstr "Lakukan Hal yang Benar"
 
 #: coglex/dynamic/content/classes.py:1374
 msgid ""
@@ -5625,8 +5918,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1377
 msgid ""
-"Critically evaluate the strengths and failures of modern education "
-"systems."
+"Critically evaluate the strengths and failures of modern education systems."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1378
@@ -5651,8 +5943,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1383
 msgid ""
-"Examine how democratic theory holds up against real-world political "
-"systems."
+"Examine how democratic theory holds up against real-world political systems."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1384
@@ -5693,8 +5984,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1392
 msgid ""
-"Discuss how cities can be designed to be sustainable liveable and "
-"equitable."
+"Discuss how cities can be designed to be sustainable liveable and equitable."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1393
@@ -5706,7 +5996,8 @@ msgid "One World or Many?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1395
-msgid "Analyze the economic and cultural consequences of global interconnection."
+msgid ""
+"Analyze the economic and cultural consequences of global interconnection."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1396
@@ -5719,8 +6010,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1398
 msgid ""
-"Discuss the principles and real-world limits of international human "
-"rights law."
+"Discuss the principles and real-world limits of international human rights "
+"law."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1399
@@ -5733,8 +6024,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1401
 msgid ""
-"Trace the history and debate the future of humanity's exploration of "
-"space."
+"Trace the history and debate the future of humanity's exploration of space."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1402
@@ -5760,7 +6050,8 @@ msgid "Everything Is Connected"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1407
-msgid "Explore how IoT is transforming infrastructure industry and daily life."
+msgid ""
+"Explore how IoT is transforming infrastructure industry and daily life."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1408
@@ -5781,13 +6072,12 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1412
 msgid "The Digital Battlefield"
-msgstr ""
+msgstr "Medan Perang Digital"
 
 #: coglex/dynamic/content/classes.py:1413
 msgid ""
-"Analyze the global stakes of cybersecurity in an era of information "
-"warfare."
-msgstr ""
+"Analyze the global stakes of cybersecurity in an era of information warfare."
+msgstr "Analisis dampak global keamanan siber di era perang informasi."
 
 #: coglex/dynamic/content/classes.py:1414
 msgid "Science in Daily Life"
@@ -5795,7 +6085,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1415
 msgid "Why Does That Happen?"
-msgstr ""
+msgstr "Mengapa Itu Terjadi?"
 
 #: coglex/dynamic/content/classes.py:1416
 msgid ""
@@ -5809,31 +6099,35 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1418
 msgid "How Is It Built?"
-msgstr ""
+msgstr "Bagaimana Cara Membangunnya?"
 
 #: coglex/dynamic/content/classes.py:1419
 msgid ""
 "Discuss how large-scale engineering shapes the infrastructure we rely on "
 "daily."
 msgstr ""
+"Diskusikan bagaimana rekayasa skala besar membentuk infrastruktur yang kita "
+"andalkan sehari-hari."
 
 #: coglex/dynamic/content/classes.py:1420
 msgid "Transhumanism & Singularity"
-msgstr ""
+msgstr "Transhumanisme & Singularitas"
 
 #: coglex/dynamic/content/classes.py:1421
 msgid "What Comes After Human?"
-msgstr ""
+msgstr "Apa yang Terjadi Setelah Manusia?"
 
 #: coglex/dynamic/content/classes.py:1422
 msgid ""
 "Debate transhumanism the technological singularity and the post-human "
 "future."
 msgstr ""
+"Perdebatkan transhumanisme tentang singularitas teknologi dan masa depan "
+"pasca-manusia."
 
 #: coglex/dynamic/content/classes.py:1423
 msgid "Tone & Emotional Intent"
-msgstr ""
+msgstr "Nada & Niat Emosional"
 
 #: coglex/dynamic/content/classes.py:1425
 msgid ""
@@ -5847,13 +6141,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1427
 msgid "Speak Their Language"
-msgstr ""
+msgstr "Bicaralah dalam Bahasa Mereka"
 
 #: coglex/dynamic/content/classes.py:1428
 msgid ""
 "Navigate regional varieties and shift your speech style fluidly based on "
 "your audience."
 msgstr ""
+"Jelajahi variasi regional dan ubah gaya bicara Anda dengan lancar "
+"berdasarkan audiens Anda."
 
 #: coglex/dynamic/content/classes.py:1429
 msgid "Philosophy & Literature"
@@ -5871,11 +6167,11 @@ msgstr ""
 
 #: coglex/dynamic/content/stages.py:1
 msgid "Intro"
-msgstr ""
+msgstr "Pendahuluan"
 
 #: coglex/dynamic/content/stages.py:2
 msgid "the Parrot Phase"
-msgstr ""
+msgstr "Fase Burung Beo"
 
 #: coglex/dynamic/content/stages.py:3
 msgid ""
@@ -5885,179 +6181,196 @@ msgstr ""
 
 #: coglex/dynamic/content/stages.py:4
 msgid "A1"
-msgstr ""
+msgstr "A1"
 
 #: coglex/dynamic/content/stages.py:5
 msgid "the Tourist Phase"
-msgstr ""
+msgstr "Fase Turis"
 
 #: coglex/dynamic/content/stages.py:6
 msgid "Satisfy concrete needs. Order food, book rooms, ask directions."
 msgstr ""
+"Memenuhi kebutuhan konkrit. Pesan makanan, pesan kamar, tanyakan arah."
 
 #: coglex/dynamic/content/stages.py:7
 msgid "A2"
-msgstr ""
+msgstr "A2"
 
 #: coglex/dynamic/content/stages.py:8
 msgid "the Expat Phase"
-msgstr ""
+msgstr "Fase Ekspatriat"
 
 #: coglex/dynamic/content/stages.py:9
 msgid "Describe routines, past events, and future plans."
-msgstr ""
+msgstr "Jelaskan rutinitas, peristiwa masa lalu, dan rencana masa depan."
 
 #: coglex/dynamic/content/stages.py:10
 msgid "B1"
-msgstr ""
+msgstr "B1"
 
 #: coglex/dynamic/content/stages.py:11
 msgid "the Storyteller Phase"
-msgstr ""
+msgstr "Fase Pendongeng"
 
 #: coglex/dynamic/content/stages.py:12
 msgid "Express opinions, dreams, and deal with unexpected situations."
 msgstr ""
+"Mengungkapkan pendapat, mimpi, dan menghadapi situasi yang tidak terduga."
 
 #: coglex/dynamic/content/stages.py:13
 msgid "B2"
-msgstr ""
+msgstr "B2"
 
 #: coglex/dynamic/content/stages.py:14
 msgid "the Debater Phase"
-msgstr ""
+msgstr "Fase Debat"
 
 #: coglex/dynamic/content/stages.py:15
 msgid "Master abstract thought, spontaneity, and fluency without translating."
 msgstr ""
+"Kuasai pemikiran abstrak, spontanitas, dan kelancaran tanpa menerjemahkan."
 
 #: coglex/dynamic/content/stages.py:16
 msgid "C1"
-msgstr ""
+msgstr "C1"
 
 #: coglex/dynamic/content/stages.py:17
 msgid "the Professional Phase"
-msgstr ""
+msgstr "Fase Profesional"
 
 #: coglex/dynamic/content/stages.py:18
-msgid "Achieve professional competence, academic debate, and high-level analysis."
+msgid ""
+"Achieve professional competence, academic debate, and high-level analysis."
 msgstr ""
+"Mencapai kompetensi profesional, debat akademis, dan analisis tingkat "
+"tinggi."
 
 #: coglex/dynamic/content/stages.py:19
 msgid "C2"
-msgstr ""
+msgstr "C2"
 
 #: coglex/dynamic/content/stages.py:20
 msgid "the Native Phase"
-msgstr ""
+msgstr "Fase Asli"
 
 #: coglex/dynamic/content/stages.py:21
 msgid "Understand hidden meanings, dialects, sarcasm, and cultural depth."
-msgstr ""
+msgstr "Memahami makna tersembunyi, dialek, sarkasme, dan kedalaman budaya."
 
 #: coglex/dynamic/content/units.py:1
 msgid "Unit 1"
-msgstr ""
+msgstr "Satuan 1"
 
 #: coglex/dynamic/content/units.py:2
 msgid "First Sounds"
-msgstr ""
+msgstr "Suara Pertama"
 
 #: coglex/dynamic/content/units.py:3
-msgid "Learn foundational letter sounds, pronunciation basics, and the alphabet."
-msgstr ""
+msgid ""
+"Learn foundational letter sounds, pronunciation basics, and the alphabet."
+msgstr "Pelajari bunyi huruf dasar, dasar pengucapan, dan alfabet."
 
 #: coglex/dynamic/content/units.py:4
 msgid "Unit 2"
-msgstr ""
+msgstr "Satuan 2"
 
 #: coglex/dynamic/content/units.py:5
 msgid "Me and You"
-msgstr ""
+msgstr "Aku dan Kamu"
 
 #: coglex/dynamic/content/units.py:6
 msgid ""
 "Introduce yourself, share personal information, and practice basic "
 "interactions."
 msgstr ""
+"Perkenalkan diri Anda, bagikan informasi pribadi, dan praktikkan interaksi "
+"dasar."
 
 #: coglex/dynamic/content/units.py:7
 msgid "Unit 3"
-msgstr ""
+msgstr "Satuan 3"
 
 #: coglex/dynamic/content/units.py:8
 msgid "Survival Nouns"
-msgstr ""
+msgstr "Kata Benda Bertahan Hidup"
 
 #: coglex/dynamic/content/units.py:9
 msgid ""
-"Master essential high-frequency vocabulary, key nouns, and basics for "
-"daily survival."
+"Master essential high-frequency vocabulary, key nouns, and basics for daily "
+"survival."
 msgstr ""
+"Kuasai kosakata penting berfrekuensi tinggi, kata benda kunci, dan dasar-"
+"dasar untuk kelangsungan hidup sehari-hari."
 
 #: coglex/dynamic/content/units.py:10
 msgid "Unit 4"
-msgstr ""
+msgstr "Satuan 4"
 
 #: coglex/dynamic/content/units.py:11
 msgid "Colors & Sizes"
-msgstr ""
+msgstr "Warna & Ukuran"
 
 #: coglex/dynamic/content/units.py:12
 msgid "Learn to describe everyday objects using basic colors and sizes."
 msgstr ""
+"Belajar mendeskripsikan objek sehari-hari menggunakan warna dan ukuran "
+"dasar."
 
 #: coglex/dynamic/content/units.py:13
 msgid "Unit 5"
-msgstr ""
+msgstr "Satuan 5"
 
 #: coglex/dynamic/content/units.py:14
 msgid "Family Basics"
-msgstr ""
+msgstr "Dasar-dasar Keluarga"
 
 #: coglex/dynamic/content/units.py:15
 msgid "Learn basic vocabulary for family members and talk about your family."
 msgstr ""
+"Pelajari kosakata dasar untuk anggota keluarga dan bicarakan tentang "
+"keluarga Anda."
 
 #: coglex/dynamic/content/units.py:16
 msgid "Unit 6"
-msgstr ""
+msgstr "Satuan 6"
 
 #: coglex/dynamic/content/units.py:17
 msgid "The Café"
-msgstr ""
+msgstr "Kafe"
 
 #: coglex/dynamic/content/units.py:18
-msgid "Learn to order food and drinks and handle basic interactions in a café."
+msgid ""
+"Learn to order food and drinks and handle basic interactions in a café."
 msgstr ""
+"Belajar memesan makanan dan minuman dan menangani interaksi dasar di kafe."
 
 #: coglex/dynamic/content/units.py:19
 msgid "Unit 7"
-msgstr ""
+msgstr "Satuan 7"
 
 #: coglex/dynamic/content/units.py:20
 msgid "Navigation"
-msgstr ""
+msgstr "Navigasi"
 
 #: coglex/dynamic/content/units.py:21
 msgid "Ask for directions and understand simple routes and locations."
-msgstr ""
+msgstr "Tanyakan arah dan pahami rute dan lokasi sederhana."
 
 #: coglex/dynamic/content/units.py:22
 msgid "Unit 8"
-msgstr ""
+msgstr "Satuan 8"
 
 #: coglex/dynamic/content/units.py:23
 msgid "The Hotel"
-msgstr ""
+msgstr "Hotel"
 
 #: coglex/dynamic/content/units.py:24
 msgid "Check in, request services, and solve common hotel issues."
-msgstr ""
+msgstr "Check in, minta layanan, dan selesaikan masalah umum hotel."
 
 #: coglex/dynamic/content/units.py:25
 msgid "Unit 9"
-msgstr ""
+msgstr "Satuan 9"
 
 #: coglex/dynamic/content/units.py:26
 msgid "Basic Socializing"
@@ -6093,7 +6406,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:34
 msgid "Unit 12"
-msgstr ""
+msgstr "Satuan 12"
 
 #: coglex/dynamic/content/units.py:35
 msgid "Public Transit"
@@ -6145,7 +6458,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:47
 msgid "Weather & Environment"
-msgstr ""
+msgstr "Cuaca & Lingkungan"
 
 #: coglex/dynamic/content/units.py:48
 msgid "Talk about weather, seasons, and everyday surroundings."
@@ -6153,11 +6466,11 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:49
 msgid "Unit 17"
-msgstr ""
+msgstr "Satuan 17"
 
 #: coglex/dynamic/content/units.py:50
 msgid "Money & Exchange"
-msgstr ""
+msgstr "Uang & Pertukaran"
 
 #: coglex/dynamic/content/units.py:51
 msgid "Handle payments, exchange currency, and discuss costs."
@@ -6165,11 +6478,11 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:52
 msgid "Unit 18"
-msgstr ""
+msgstr "Satuan 18"
 
 #: coglex/dynamic/content/units.py:53
 msgid "Daily Routine"
-msgstr ""
+msgstr "Rutinitas Harian"
 
 #: coglex/dynamic/content/units.py:54
 msgid "Describe daily habits, routines, and common activities."
@@ -6177,15 +6490,15 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:55
 msgid "Unit 19"
-msgstr ""
+msgstr "Satuan 19"
 
 #: coglex/dynamic/content/units.py:56
 msgid "The House"
-msgstr ""
+msgstr "Rumah"
 
 #: coglex/dynamic/content/units.py:57
 msgid "Talk about rooms, furniture, and household activities."
-msgstr ""
+msgstr "Bicara tentang ruangan, furnitur, dan aktivitas rumah tangga."
 
 #: coglex/dynamic/content/units.py:58
 msgid "Unit 20"
@@ -6193,11 +6506,12 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:59
 msgid "Health & Body"
-msgstr ""
+msgstr "Kesehatan & Tubuh"
 
 #: coglex/dynamic/content/units.py:60
 msgid "Describe body parts, symptoms, and basic health needs."
 msgstr ""
+"Menjelaskan bagian-bagian tubuh, gejala, dan kebutuhan kesehatan dasar."
 
 #: coglex/dynamic/content/units.py:61
 msgid "Unit 21"
@@ -6205,83 +6519,84 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:62
 msgid "Travel Experience"
-msgstr ""
+msgstr "Pengalaman Perjalanan"
 
 #: coglex/dynamic/content/units.py:63
 msgid "Share travel stories and discuss trips and destinations."
-msgstr ""
+msgstr "Bagikan kisah perjalanan dan diskusikan perjalanan dan tujuan."
 
 #: coglex/dynamic/content/units.py:64
 msgid "Unit 22"
-msgstr ""
+msgstr "Satuan 22"
 
 #: coglex/dynamic/content/units.py:65
 msgid "Local Bureaucracy & Banking"
-msgstr ""
+msgstr "Birokrasi & Perbankan Lokal"
 
 #: coglex/dynamic/content/units.py:66
 msgid "Handle banks, documents, and essential local paperwork."
-msgstr ""
+msgstr "Tangani bank, dokumen, dan dokumen lokal penting."
 
 #: coglex/dynamic/content/units.py:67
 msgid "Unit 23"
-msgstr ""
+msgstr "Satuan 23"
 
 #: coglex/dynamic/content/units.py:68
 msgid "Personal Care & Services"
-msgstr ""
+msgstr "Perawatan & Layanan Pribadi"
 
 #: coglex/dynamic/content/units.py:69
 msgid "Use salons, laundries, pharmacies, and personal services."
-msgstr ""
+msgstr "Gunakan salon, binatu, apotek, dan layanan pribadi."
 
 #: coglex/dynamic/content/units.py:70
 msgid "Unit 24"
-msgstr ""
+msgstr "Satuan 24"
 
 #: coglex/dynamic/content/units.py:71
 msgid "Workplace & Career Basics"
-msgstr ""
+msgstr "Dasar-dasar Tempat Kerja & Karir"
 
 #: coglex/dynamic/content/units.py:72
 msgid "Communicate about jobs, coworkers, and workplace routines."
 msgstr ""
+"Berkomunikasi tentang pekerjaan, rekan kerja, dan rutinitas di tempat kerja."
 
 #: coglex/dynamic/content/units.py:73
 msgid "Unit 25"
-msgstr ""
+msgstr "Satuan 25"
 
 #: coglex/dynamic/content/units.py:74
 msgid "Housing & Settling In"
-msgstr ""
+msgstr "Perumahan & Pemukiman"
 
 #: coglex/dynamic/content/units.py:75
 msgid "Find housing and manage everyday living arrangements."
-msgstr ""
+msgstr "Temukan perumahan dan kelola pengaturan kehidupan sehari-hari."
 
 #: coglex/dynamic/content/units.py:76
 msgid "Unit 26"
-msgstr ""
+msgstr "Satuan 26"
 
 #: coglex/dynamic/content/units.py:77
 msgid "Hobbies & Side Projects"
-msgstr ""
+msgstr "Hobi & Proyek Sampingan"
 
 #: coglex/dynamic/content/units.py:78
 msgid "Discuss hobbies, creative interests, and personal projects."
-msgstr ""
+msgstr "Diskusikan hobi, minat kreatif, dan proyek pribadi."
 
 #: coglex/dynamic/content/units.py:79
 msgid "Unit 27"
-msgstr ""
+msgstr "Satuan 27"
 
 #: coglex/dynamic/content/units.py:80
 msgid "Deeper Socializing"
-msgstr ""
+msgstr "Sosialisasi Lebih Dalam"
 
 #: coglex/dynamic/content/units.py:81
 msgid "Build friendships through longer and more natural conversations."
-msgstr ""
+msgstr "Bangun persahabatan melalui percakapan yang lebih panjang dan alami."
 
 #: coglex/dynamic/content/units.py:82
 msgid "Unit 28"
@@ -6297,7 +6612,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:85
 msgid "Unit 29"
-msgstr ""
+msgstr "Satuan 29"
 
 #: coglex/dynamic/content/units.py:86
 msgid "Emergency & Unexpected Events"
@@ -6337,7 +6652,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:95
 msgid "Asking for Help & Feedback"
-msgstr ""
+msgstr "Meminta Bantuan & Masukan"
 
 #: coglex/dynamic/content/units.py:96
 msgid "Request assistance, clarification, and constructive feedback."
@@ -6498,6 +6813,7 @@ msgstr ""
 #: coglex/dynamic/content/units.py:135
 msgid "Discuss renting, buying, and property-related topics."
 msgstr ""
+"Diskusikan topik yang berhubungan dengan persewaan, pembelian, dan properti."
 
 #: coglex/dynamic/content/units.py:136
 msgid "Unit 46"
@@ -6509,7 +6825,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:138
 msgid "Share important achievements and life events."
-msgstr ""
+msgstr "Bagikan pencapaian penting dan peristiwa kehidupan."
 
 #: coglex/dynamic/content/units.py:139
 msgid "Unit 47"
@@ -6537,19 +6853,19 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:145
 msgid "Unit 49"
-msgstr ""
+msgstr "Satuan 49"
 
 #: coglex/dynamic/content/units.py:146
 msgid "Planning Events & Logistics"
-msgstr ""
+msgstr "Perencanaan Acara & Logistik"
 
 #: coglex/dynamic/content/units.py:147
 msgid "Organize events, schedules, and practical arrangements."
-msgstr ""
+msgstr "Mengatur acara, jadwal, dan pengaturan praktis."
 
 #: coglex/dynamic/content/units.py:148
 msgid "Unit 50"
-msgstr ""
+msgstr "Satuan 50"
 
 #: coglex/dynamic/content/units.py:149
 msgid "Authority & Bureaucracy"
@@ -6557,195 +6873,199 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:150
 msgid "Communicate with officials and understand formal procedures."
-msgstr ""
+msgstr "Berkomunikasi dengan pejabat dan memahami prosedur formal."
 
 #: coglex/dynamic/content/units.py:151
 msgid "Unit 51"
-msgstr ""
+msgstr "Satuan 51"
 
 #: coglex/dynamic/content/units.py:152
 msgid "Hypotheticals & What Ifs"
-msgstr ""
+msgstr "Hipotesis & Bagaimana Jika"
 
 #: coglex/dynamic/content/units.py:153
 msgid "Explore imaginary situations and possible outcomes."
-msgstr ""
+msgstr "Jelajahi situasi imajiner dan kemungkinan hasil."
 
 #: coglex/dynamic/content/units.py:154
 msgid "Unit 52"
-msgstr ""
+msgstr "Satuan 52"
 
 #: coglex/dynamic/content/units.py:155
 msgid "Giving & Receiving Advice"
-msgstr ""
+msgstr "Memberi & Menerima Nasihat"
 
 #: coglex/dynamic/content/units.py:156
 msgid "Give recommendations and respond to advice naturally."
-msgstr ""
+msgstr "Berikan rekomendasi dan tanggapi saran secara alami."
 
 #: coglex/dynamic/content/units.py:157
 msgid "Unit 53"
-msgstr ""
+msgstr "Satuan 53"
 
 #: coglex/dynamic/content/units.py:158 coglex/templates/settings.html:269
 msgid "Current Events"
-msgstr ""
+msgstr "Peristiwa Terkini"
 
 #: coglex/dynamic/content/units.py:159
 msgid "Discuss recent events and their impact."
-msgstr ""
+msgstr "Diskusikan peristiwa terkini dan dampaknya."
 
 #: coglex/dynamic/content/units.py:160
 msgid "Unit 54"
-msgstr ""
+msgstr "Satuan 54"
 
 #: coglex/dynamic/content/units.py:161
 msgid "Emotions & Psychology"
-msgstr ""
+msgstr "Emosi & Psikologi"
 
 #: coglex/dynamic/content/units.py:162
 msgid "Express emotions, motivations, and mental states."
-msgstr ""
+msgstr "Ekspresikan emosi, motivasi, dan keadaan mental."
 
 #: coglex/dynamic/content/units.py:163
 msgid "Unit 55"
-msgstr ""
+msgstr "Satuan 55"
 
 #: coglex/dynamic/content/units.py:164
 msgid "Culture & Arts"
-msgstr ""
+msgstr "Budaya & Seni"
 
 #: coglex/dynamic/content/units.py:165
 msgid "Discuss music, films, books, and artistic expression."
-msgstr ""
+msgstr "Diskusikan musik, film, buku, dan ekspresi artistik."
 
 #: coglex/dynamic/content/units.py:166
 msgid "Unit 56"
-msgstr ""
+msgstr "Satuan 56"
 
 #: coglex/dynamic/content/units.py:167
 msgid "Advanced Professional Dynamics"
-msgstr ""
+msgstr "Dinamika Profesional Tingkat Lanjut"
 
 #: coglex/dynamic/content/units.py:168
 msgid "Navigate meetings, leadership, and workplace relationships."
-msgstr ""
+msgstr "Menavigasi pertemuan, kepemimpinan, dan hubungan di tempat kerja."
 
 #: coglex/dynamic/content/units.py:169
 msgid "Unit 57"
-msgstr ""
+msgstr "Satuan 57"
 
 #: coglex/dynamic/content/units.py:170
 msgid "Consumer Advocacy & Negotiation"
-msgstr ""
+msgstr "Advokasi & Negosiasi Konsumen"
 
 #: coglex/dynamic/content/units.py:171
 msgid "Resolve disputes and negotiate confidently as a consumer."
 msgstr ""
+"Selesaikan perselisihan dan bernegosiasi dengan percaya diri sebagai "
+"konsumen."
 
 #: coglex/dynamic/content/units.py:172
 msgid "Unit 58"
-msgstr ""
+msgstr "Satuan 58"
 
 #: coglex/dynamic/content/units.py:173
 msgid "Travel & Living Abroad"
-msgstr ""
+msgstr "Bepergian & Tinggal di Luar Negeri"
 
 #: coglex/dynamic/content/units.py:174
 msgid "Handle long-term travel and life in another country."
-msgstr ""
+msgstr "Tangani perjalanan jangka panjang dan kehidupan di negara lain."
 
 #: coglex/dynamic/content/units.py:175
 msgid "Unit 59"
-msgstr ""
+msgstr "Satuan 59"
 
 #: coglex/dynamic/content/units.py:176
 msgid "Social Issues & Civic Duty"
-msgstr ""
+msgstr "Masalah Sosial & Kewajiban Kewarganegaraan"
 
 #: coglex/dynamic/content/units.py:177
 msgid "Discuss society, community, and civic responsibilities."
-msgstr ""
+msgstr "Diskusikan tanggung jawab masyarakat, komunitas, dan sipil."
 
 #: coglex/dynamic/content/units.py:178
 msgid "Unit 60"
-msgstr ""
+msgstr "Satuan 60"
 
 #: coglex/dynamic/content/units.py:179
 msgid "Media Literacy & Critique"
-msgstr ""
+msgstr "Literasi & Kritik Media"
 
 #: coglex/dynamic/content/units.py:180
 msgid "Analyze media critically and evaluate information sources."
-msgstr ""
+msgstr "Menganalisis media secara kritis dan mengevaluasi sumber informasi."
 
 #: coglex/dynamic/content/units.py:181
 msgid "Unit 61"
-msgstr ""
+msgstr "Satuan 61"
 
 #: coglex/dynamic/content/units.py:182
 msgid "Health Lifestyle & Wellness"
-msgstr ""
+msgstr "Gaya Hidup & Kebugaran Sehat"
 
 #: coglex/dynamic/content/units.py:183
 msgid "Discuss healthcare, lifestyle choices, and long-term wellness."
 msgstr ""
+"Diskusikan perawatan kesehatan, pilihan gaya hidup, dan kesehatan jangka "
+"panjang."
 
 #: coglex/dynamic/content/units.py:184
 msgid "Unit 62"
-msgstr ""
+msgstr "Satuan 62"
 
 #: coglex/dynamic/content/units.py:185
 msgid "Interpersonal Conflict & Boundaries"
-msgstr ""
+msgstr "Konflik & Batasan Interpersonal"
 
 #: coglex/dynamic/content/units.py:186
 msgid "Resolve conflicts and communicate healthy personal boundaries."
-msgstr ""
+msgstr "Selesaikan konflik dan komunikasikan batasan pribadi yang sehat."
 
 #: coglex/dynamic/content/units.py:187
 msgid "Unit 63"
-msgstr ""
+msgstr "Satuan 63"
 
 #: coglex/dynamic/content/units.py:188
 msgid "Technology & The Future"
-msgstr ""
+msgstr "Teknologi & Masa Depan"
 
 #: coglex/dynamic/content/units.py:189
 msgid "Discuss innovation, AI, and future technologies."
-msgstr ""
+msgstr "Diskusikan inovasi, AI, dan teknologi masa depan."
 
 #: coglex/dynamic/content/units.py:190
 msgid "Unit 64"
-msgstr ""
+msgstr "Satuan 64"
 
 #: coglex/dynamic/content/units.py:191
 msgid "Complex Storytelling & Anecdotes"
-msgstr ""
+msgstr "Bercerita & Anekdot yang Kompleks"
 
 #: coglex/dynamic/content/units.py:192
 msgid "Tell engaging stories with detail and clear structure."
-msgstr ""
+msgstr "Ceritakan kisah menarik dengan detail dan struktur yang jelas."
 
 #: coglex/dynamic/content/units.py:193
 msgid "Unit 65"
-msgstr ""
+msgstr "Satuan 65"
 
 #: coglex/dynamic/content/units.py:194
 msgid "Law Rules & Civic Duties"
-msgstr ""
+msgstr "Aturan Hukum & Kewajiban Kewarganegaraan"
 
 #: coglex/dynamic/content/units.py:195
 msgid "Discuss laws, rights, rules, and civic responsibilities."
-msgstr ""
+msgstr "Diskusikan hukum, hak, aturan, dan tanggung jawab sipil."
 
 #: coglex/dynamic/content/units.py:196
 msgid "Unit 66"
-msgstr ""
+msgstr "Satuan 66"
 
 #: coglex/dynamic/content/units.py:197
 msgid "Personal Finances & Investment"
-msgstr ""
+msgstr "Keuangan & Investasi Pribadi"
 
 #: coglex/dynamic/content/units.py:198
 msgid "Discuss investing, savings, and long-term financial planning."
@@ -6757,11 +7077,11 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:200
 msgid "Abstract Thinking & Hypotheticals"
-msgstr ""
+msgstr "Pemikiran Abstrak & Hipotetis"
 
 #: coglex/dynamic/content/units.py:201
 msgid "Explore abstract ideas and advanced hypothetical discussions."
-msgstr ""
+msgstr "Jelajahi ide-ide abstrak dan diskusi hipotetis tingkat lanjut."
 
 #: coglex/dynamic/content/units.py:202
 msgid "Unit 68"
@@ -6833,7 +7153,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:219
 msgid "Discuss business strategy, leadership, and decision-making."
-msgstr ""
+msgstr "Diskusikan strategi bisnis, kepemimpinan, dan pengambilan keputusan."
 
 #: coglex/dynamic/content/units.py:220
 msgid "Unit 74"
@@ -6865,7 +7185,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:227
 msgid "Linguistic Nuance (Tone & Intent)"
-msgstr ""
+msgstr "Nuansa Linguistik (Nada & Maksud)"
 
 #: coglex/dynamic/content/units.py:228
 msgid "Master tone, implication, and subtle communication."
@@ -6926,7 +7246,7 @@ msgstr ""
 
 #: coglex/templates/account.html:81 coglex/templates/ongoing.html:127
 msgid "Completion"
-msgstr ""
+msgstr "Penyelesaian"
 
 #: coglex/templates/account.html:86
 msgid "Average lesson completion rate."
@@ -6950,19 +7270,19 @@ msgstr ""
 
 #: coglex/templates/account.html:94
 msgid "Adjust content preferences based on age appropriateness."
-msgstr ""
+msgstr "Sesuaikan preferensi konten berdasarkan kesesuaian usia."
 
 #: coglex/templates/account.html:95
 msgid "Age"
-msgstr ""
+msgstr "Usia"
 
 #: coglex/templates/account.html:97
 msgid "Region Settings"
-msgstr ""
+msgstr "Pengaturan Wilayah"
 
 #: coglex/templates/account.html:97
 msgid "Choose your region for global achievements and leaderboards."
-msgstr ""
+msgstr "Pilih wilayah Anda untuk pencapaian dan papan peringkat global."
 
 #: coglex/templates/account.html:99
 msgid "Afghanistan"
@@ -6974,11 +7294,11 @@ msgstr ""
 
 #: coglex/templates/account.html:101
 msgid "Algeria"
-msgstr ""
+msgstr "Aljazair"
 
 #: coglex/templates/account.html:102
 msgid "Andorra"
-msgstr ""
+msgstr "Andorra"
 
 #: coglex/templates/account.html:103
 msgid "Angola"
@@ -6986,11 +7306,11 @@ msgstr ""
 
 #: coglex/templates/account.html:104
 msgid "Antigua and Barbuda"
-msgstr ""
+msgstr "Antigua dan Barbuda"
 
 #: coglex/templates/account.html:105
 msgid "Argentina"
-msgstr ""
+msgstr "Argentina"
 
 #: coglex/templates/account.html:106
 msgid "Armenia"
@@ -7002,11 +7322,11 @@ msgstr ""
 
 #: coglex/templates/account.html:108
 msgid "Austria"
-msgstr ""
+msgstr "Austria"
 
 #: coglex/templates/account.html:109
 msgid "Azerbaijan"
-msgstr ""
+msgstr "Azerbaijan"
 
 #: coglex/templates/account.html:110
 msgid "Bahamas"
@@ -7014,7 +7334,7 @@ msgstr ""
 
 #: coglex/templates/account.html:111
 msgid "Bahrain"
-msgstr ""
+msgstr "Bahrain"
 
 #: coglex/templates/account.html:112
 msgid "Bangladesh"
@@ -7022,11 +7342,11 @@ msgstr ""
 
 #: coglex/templates/account.html:113
 msgid "Barbados"
-msgstr ""
+msgstr "Barbados"
 
 #: coglex/templates/account.html:114
 msgid "Belarus"
-msgstr ""
+msgstr "Belarusia"
 
 #: coglex/templates/account.html:115
 msgid "Belgium"
@@ -7034,39 +7354,39 @@ msgstr ""
 
 #: coglex/templates/account.html:116
 msgid "Belize"
-msgstr ""
+msgstr "Belize"
 
 #: coglex/templates/account.html:117
 msgid "Benin"
-msgstr ""
+msgstr "Benin"
 
 #: coglex/templates/account.html:118
 msgid "Bhutan"
-msgstr ""
+msgstr "Bhutan"
 
 #: coglex/templates/account.html:119
 msgid "Bolivia"
-msgstr ""
+msgstr "Bolivia"
 
 #: coglex/templates/account.html:120
 msgid "Bosnia and Herzegovina"
-msgstr ""
+msgstr "Bosnia dan Herzegovina"
 
 #: coglex/templates/account.html:121
 msgid "Botswana"
-msgstr ""
+msgstr "Botswana"
 
 #: coglex/templates/account.html:122
 msgid "Brazil"
-msgstr ""
+msgstr "Brazil"
 
 #: coglex/templates/account.html:123
 msgid "Brunei"
-msgstr ""
+msgstr "Brunei"
 
 #: coglex/templates/account.html:124
 msgid "Bulgaria"
-msgstr ""
+msgstr "Bulgaria"
 
 #: coglex/templates/account.html:125
 msgid "Burkina Faso"
@@ -7074,7 +7394,7 @@ msgstr ""
 
 #: coglex/templates/account.html:126
 msgid "Burundi"
-msgstr ""
+msgstr "Burundi"
 
 #: coglex/templates/account.html:127
 msgid "Cabo Verde"
@@ -7082,15 +7402,15 @@ msgstr ""
 
 #: coglex/templates/account.html:128
 msgid "Cambodia"
-msgstr ""
+msgstr "Kamboja"
 
 #: coglex/templates/account.html:129
 msgid "Cameroon"
-msgstr ""
+msgstr "Kamerun"
 
 #: coglex/templates/account.html:130
 msgid "Canada"
-msgstr ""
+msgstr "Kanada"
 
 #: coglex/templates/account.html:131
 msgid "Central African Republic"
@@ -7102,399 +7422,399 @@ msgstr ""
 
 #: coglex/templates/account.html:133
 msgid "Chile"
-msgstr ""
+msgstr "Chili"
 
 #: coglex/templates/account.html:134
 msgid "China"
-msgstr ""
+msgstr "Cina"
 
 #: coglex/templates/account.html:135
 msgid "Colombia"
-msgstr ""
+msgstr "Kolumbia"
 
 #: coglex/templates/account.html:136
 msgid "Comoros"
-msgstr ""
+msgstr "Komoro"
 
 #: coglex/templates/account.html:137
 msgid "Congo (Congo-Brazzaville)"
-msgstr ""
+msgstr "Kongo (Kongo-Brazzaville)"
 
 #: coglex/templates/account.html:138
 msgid "Congo (DRC)"
-msgstr ""
+msgstr "Kongo (DRC)"
 
 #: coglex/templates/account.html:139
 msgid "Costa Rica"
-msgstr ""
+msgstr "Kosta Rika"
 
 #: coglex/templates/account.html:140
 msgid "Croatia"
-msgstr ""
+msgstr "Kroasia"
 
 #: coglex/templates/account.html:141
 msgid "Cuba"
-msgstr ""
+msgstr "Kuba"
 
 #: coglex/templates/account.html:142
 msgid "Cyprus"
-msgstr ""
+msgstr "Siprus"
 
 #: coglex/templates/account.html:143
 msgid "Czechia (Czech Republic)"
-msgstr ""
+msgstr "Ceko (Republik Ceko)"
 
 #: coglex/templates/account.html:144
 msgid "Denmark"
-msgstr ""
+msgstr "Denmark"
 
 #: coglex/templates/account.html:145
 msgid "Djibouti"
-msgstr ""
+msgstr "Djibouti"
 
 #: coglex/templates/account.html:146
 msgid "Dominica"
-msgstr ""
+msgstr "Dominika"
 
 #: coglex/templates/account.html:147
 msgid "Dominican Republic"
-msgstr ""
+msgstr "Republik Dominika"
 
 #: coglex/templates/account.html:148
 msgid "Ecuador"
-msgstr ""
+msgstr "Ekuador"
 
 #: coglex/templates/account.html:149
 msgid "Egypt"
-msgstr ""
+msgstr "Mesir"
 
 #: coglex/templates/account.html:150
 msgid "El Salvador"
-msgstr ""
+msgstr "El Salvador"
 
 #: coglex/templates/account.html:151
 msgid "Equatorial Guinea"
-msgstr ""
+msgstr "Guinea Khatulistiwa"
 
 #: coglex/templates/account.html:152
 msgid "Eritrea"
-msgstr ""
+msgstr "Eritrea"
 
 #: coglex/templates/account.html:153
 msgid "Estonia"
-msgstr ""
+msgstr "Estonia"
 
 #: coglex/templates/account.html:154
 msgid "Eswatini (Swaziland)"
-msgstr ""
+msgstr "Eswatini (Swaziland)"
 
 #: coglex/templates/account.html:155
 msgid "Ethiopia"
-msgstr ""
+msgstr "Etiopia"
 
 #: coglex/templates/account.html:156
 msgid "Fiji"
-msgstr ""
+msgstr "Fiji"
 
 #: coglex/templates/account.html:157
 msgid "Finland"
-msgstr ""
+msgstr "Finlandia"
 
 #: coglex/templates/account.html:158
 msgid "France"
-msgstr ""
+msgstr "Perancis"
 
 #: coglex/templates/account.html:159
 msgid "Gabon"
-msgstr ""
+msgstr "Gabon"
 
 #: coglex/templates/account.html:160
 msgid "Gambia"
-msgstr ""
+msgstr "Gambia"
 
 #: coglex/templates/account.html:161
 msgid "Georgia"
-msgstr ""
+msgstr "Georgia"
 
 #: coglex/templates/account.html:162
 msgid "Germany"
-msgstr ""
+msgstr "Jerman"
 
 #: coglex/templates/account.html:163
 msgid "Ghana"
-msgstr ""
+msgstr "Ghana"
 
 #: coglex/templates/account.html:164
 msgid "Greece"
-msgstr ""
+msgstr "Yunani"
 
 #: coglex/templates/account.html:165
 msgid "Grenada"
-msgstr ""
+msgstr "Granada"
 
 #: coglex/templates/account.html:166
 msgid "Guatemala"
-msgstr ""
+msgstr "Guatemala"
 
 #: coglex/templates/account.html:167
 msgid "Guinea"
-msgstr ""
+msgstr "Guinea"
 
 #: coglex/templates/account.html:168
 msgid "Guinea-Bissau"
-msgstr ""
+msgstr "Guinea-Bissau"
 
 #: coglex/templates/account.html:169
 msgid "Guyana"
-msgstr ""
+msgstr "Guyana"
 
 #: coglex/templates/account.html:170
 msgid "Haiti"
-msgstr ""
+msgstr "Haiti"
 
 #: coglex/templates/account.html:171
 msgid "Honduras"
-msgstr ""
+msgstr "Honduras"
 
 #: coglex/templates/account.html:172
 msgid "Hungary"
-msgstr ""
+msgstr "Hongaria"
 
 #: coglex/templates/account.html:173
 msgid "Iceland"
-msgstr ""
+msgstr "Islandia"
 
 #: coglex/templates/account.html:174
 msgid "India"
-msgstr ""
+msgstr "India"
 
 #: coglex/templates/account.html:175
 msgid "Indonesia"
-msgstr ""
+msgstr "Indonesia"
 
 #: coglex/templates/account.html:176
 msgid "Iran"
-msgstr ""
+msgstr "Iran"
 
 #: coglex/templates/account.html:177
 msgid "Iraq"
-msgstr ""
+msgstr "Irak"
 
 #: coglex/templates/account.html:178
 msgid "Ireland"
-msgstr ""
+msgstr "Irlandia"
 
 #: coglex/templates/account.html:179
 msgid "Italy"
-msgstr ""
+msgstr "Italia"
 
 #: coglex/templates/account.html:180
 msgid "Ivory Coast (Côte d'Ivoire)"
-msgstr ""
+msgstr "Pantai Gading (Pantai Gading)"
 
 #: coglex/templates/account.html:181
 msgid "Jamaica"
-msgstr ""
+msgstr "Jamaika"
 
 #: coglex/templates/account.html:182
 msgid "Japan"
-msgstr ""
+msgstr "Jepang"
 
 #: coglex/templates/account.html:183
 msgid "Jordan"
-msgstr ""
+msgstr "Yordania"
 
 #: coglex/templates/account.html:184
 msgid "Kazakhstan"
-msgstr ""
+msgstr "Kazakstan"
 
 #: coglex/templates/account.html:185
 msgid "Kenya"
-msgstr ""
+msgstr "Kenya"
 
 #: coglex/templates/account.html:186
 msgid "Kiribati"
-msgstr ""
+msgstr "Kiribati"
 
 #: coglex/templates/account.html:187
 msgid "Kuwait"
-msgstr ""
+msgstr "Kuwait"
 
 #: coglex/templates/account.html:188
 msgid "Kyrgyzstan"
-msgstr ""
+msgstr "Kirgistan"
 
 #: coglex/templates/account.html:189
 msgid "Laos"
-msgstr ""
+msgstr "Laos"
 
 #: coglex/templates/account.html:190
 msgid "Latvia"
-msgstr ""
+msgstr "Latvia"
 
 #: coglex/templates/account.html:191
 msgid "Lebanon"
-msgstr ""
+msgstr "Libanon"
 
 #: coglex/templates/account.html:192
 msgid "Lesotho"
-msgstr ""
+msgstr "Lesoto"
 
 #: coglex/templates/account.html:193
 msgid "Liberia"
-msgstr ""
+msgstr "Liberia"
 
 #: coglex/templates/account.html:194
 msgid "Libya"
-msgstr ""
+msgstr "Libya"
 
 #: coglex/templates/account.html:195
 msgid "Liechtenstein"
-msgstr ""
+msgstr "Liechtenstein"
 
 #: coglex/templates/account.html:196
 msgid "Lithuania"
-msgstr ""
+msgstr "Lithuania"
 
 #: coglex/templates/account.html:197
 msgid "Luxembourg"
-msgstr ""
+msgstr "Luksemburg"
 
 #: coglex/templates/account.html:198
 msgid "Madagascar"
-msgstr ""
+msgstr "Madagaskar"
 
 #: coglex/templates/account.html:199
 msgid "Malawi"
-msgstr ""
+msgstr "Malawi"
 
 #: coglex/templates/account.html:200
 msgid "Malaysia"
-msgstr ""
+msgstr "Malaysia"
 
 #: coglex/templates/account.html:201
 msgid "Maldives"
-msgstr ""
+msgstr "Maladewa"
 
 #: coglex/templates/account.html:202
 msgid "Mali"
-msgstr ""
+msgstr "Mali"
 
 #: coglex/templates/account.html:203
 msgid "Malta"
-msgstr ""
+msgstr "Malta"
 
 #: coglex/templates/account.html:204
 msgid "Marshall Islands"
-msgstr ""
+msgstr "Kepulauan Marshall"
 
 #: coglex/templates/account.html:205
 msgid "Mauritania"
-msgstr ""
+msgstr "Mauritania"
 
 #: coglex/templates/account.html:206
 msgid "Mauritius"
-msgstr ""
+msgstr "Mauritius"
 
 #: coglex/templates/account.html:207
 msgid "Mexico"
-msgstr ""
+msgstr "Meksiko"
 
 #: coglex/templates/account.html:208
 msgid "Micronesia"
-msgstr ""
+msgstr "Mikronesia"
 
 #: coglex/templates/account.html:209
 msgid "Moldova"
-msgstr ""
+msgstr "Moldova"
 
 #: coglex/templates/account.html:210
 msgid "Monaco"
-msgstr ""
+msgstr "Monako"
 
 #: coglex/templates/account.html:211
 msgid "Mongolia"
-msgstr ""
+msgstr "Mongolia"
 
 #: coglex/templates/account.html:212
 msgid "Montenegro"
-msgstr ""
+msgstr "Montenegro"
 
 #: coglex/templates/account.html:213
 msgid "Morocco"
-msgstr ""
+msgstr "Maroko"
 
 #: coglex/templates/account.html:214
 msgid "Mozambique"
-msgstr ""
+msgstr "Mozambik"
 
 #: coglex/templates/account.html:215
 msgid "Myanmar (Burma)"
-msgstr ""
+msgstr "Myanmar (Burma)"
 
 #: coglex/templates/account.html:216
 msgid "Namibia"
-msgstr ""
+msgstr "Namibia"
 
 #: coglex/templates/account.html:217
 msgid "Nauru"
-msgstr ""
+msgstr "Nauru"
 
 #: coglex/templates/account.html:218
 msgid "Nepal"
-msgstr ""
+msgstr "Nepal"
 
 #: coglex/templates/account.html:219
 msgid "Netherlands"
-msgstr ""
+msgstr "Belanda"
 
 #: coglex/templates/account.html:220
 msgid "New Zealand"
-msgstr ""
+msgstr "Selandia Baru"
 
 #: coglex/templates/account.html:221
 msgid "Nicaragua"
-msgstr ""
+msgstr "Nikaragua"
 
 #: coglex/templates/account.html:222
 msgid "Niger"
-msgstr ""
+msgstr "Nigeria"
 
 #: coglex/templates/account.html:223
 msgid "Nigeria"
-msgstr ""
+msgstr "Nigeria"
 
 #: coglex/templates/account.html:224
 msgid "North Korea"
-msgstr ""
+msgstr "Korea Utara"
 
 #: coglex/templates/account.html:225
 msgid "North Macedonia"
-msgstr ""
+msgstr "Makedonia Utara"
 
 #: coglex/templates/account.html:226
 msgid "Norway"
-msgstr ""
+msgstr "Norwegia"
 
 #: coglex/templates/account.html:227
 msgid "Oman"
-msgstr ""
+msgstr "Oman"
 
 #: coglex/templates/account.html:228
 msgid "Pakistan"
-msgstr ""
+msgstr "Pakistan"
 
 #: coglex/templates/account.html:229
 msgid "Palau"
-msgstr ""
+msgstr "Palau"
 
 #: coglex/templates/account.html:230
 msgid "Palestine"
-msgstr ""
+msgstr "Palestina"
 
 #: coglex/templates/account.html:231
 msgid "Panama"
-msgstr ""
+msgstr "Panama"
 
 #: coglex/templates/account.html:232
 msgid "Papua New Guinea"
@@ -7502,7 +7822,7 @@ msgstr ""
 
 #: coglex/templates/account.html:233
 msgid "Paraguay"
-msgstr ""
+msgstr "Paraguay"
 
 #: coglex/templates/account.html:234
 msgid "Peru"
@@ -7510,7 +7830,7 @@ msgstr ""
 
 #: coglex/templates/account.html:235
 msgid "Philippines"
-msgstr ""
+msgstr "Filipina"
 
 #: coglex/templates/account.html:236
 msgid "Poland"
@@ -7614,15 +7934,15 @@ msgstr ""
 
 #: coglex/templates/account.html:261
 msgid "Spain"
-msgstr ""
+msgstr "Spanyol"
 
 #: coglex/templates/account.html:262
 msgid "Sri Lanka"
-msgstr ""
+msgstr "Sri Lanka"
 
 #: coglex/templates/account.html:263
 msgid "Sudan"
-msgstr ""
+msgstr "Sudan"
 
 #: coglex/templates/account.html:264
 msgid "Suriname"
@@ -7642,27 +7962,27 @@ msgstr ""
 
 #: coglex/templates/account.html:268
 msgid "Taiwan"
-msgstr ""
+msgstr "Taiwan"
 
 #: coglex/templates/account.html:269
 msgid "Tajikistan"
-msgstr ""
+msgstr "Tajikistan"
 
 #: coglex/templates/account.html:270
 msgid "Tanzania"
-msgstr ""
+msgstr "Tanzania"
 
 #: coglex/templates/account.html:271
 msgid "Thailand"
-msgstr ""
+msgstr "Thailand"
 
 #: coglex/templates/account.html:272
 msgid "Timor-Leste"
-msgstr ""
+msgstr "Timor-Leste"
 
 #: coglex/templates/account.html:273
 msgid "Togo"
-msgstr ""
+msgstr "Ke sana"
 
 #: coglex/templates/account.html:274
 msgid "Tonga"
@@ -7674,7 +7994,7 @@ msgstr ""
 
 #: coglex/templates/account.html:276
 msgid "Tunisia"
-msgstr ""
+msgstr "Tunisia"
 
 #: coglex/templates/account.html:277
 msgid "Turkey (Türkiye)"
@@ -7686,165 +8006,168 @@ msgstr ""
 
 #: coglex/templates/account.html:279
 msgid "Tuvalu"
-msgstr ""
+msgstr "Tuvalu"
 
 #: coglex/templates/account.html:280
 msgid "Uganda"
-msgstr ""
+msgstr "Uganda"
 
 #: coglex/templates/account.html:281
 msgid "Ukraine"
-msgstr ""
+msgstr "Ukraina"
 
 #: coglex/templates/account.html:282
 msgid "United Arab Emirates"
-msgstr ""
+msgstr "Uni Emirat Arab"
 
 #: coglex/templates/account.html:283
 msgid "United Kingdom"
-msgstr ""
+msgstr "Inggris Raya"
 
 #: coglex/templates/account.html:284
 msgid "United States of America"
-msgstr ""
+msgstr "Amerika Serikat"
 
 #: coglex/templates/account.html:285
 msgid "Uruguay"
-msgstr ""
+msgstr "Uruguay"
 
 #: coglex/templates/account.html:286
 msgid "Uzbekistan"
-msgstr ""
+msgstr "Uzbekistan"
 
 #: coglex/templates/account.html:287
 msgid "Vanuatu"
-msgstr ""
+msgstr "Vanuatu"
 
 #: coglex/templates/account.html:288
 msgid "Vatican City"
-msgstr ""
+msgstr "Kota Vatikan"
 
 #: coglex/templates/account.html:289
 msgid "Venezuela"
-msgstr ""
+msgstr "Venezuela"
 
 #: coglex/templates/account.html:290
 msgid "Vietnam"
-msgstr ""
+msgstr "Vietnam"
 
 #: coglex/templates/account.html:291
 msgid "Yemen"
-msgstr ""
+msgstr "Yaman"
 
 #: coglex/templates/account.html:292
 msgid "Zambia"
-msgstr ""
+msgstr "Zambia"
 
 #: coglex/templates/account.html:293
 msgid "Zimbabwe"
-msgstr ""
+msgstr "Zimbabwe"
 
 #: coglex/templates/account.html:294
 msgid "Country"
-msgstr ""
+msgstr "Negara"
 
 #: coglex/templates/account.html:303 coglex/templates/settings.html:364
 msgid "Confirm"
-msgstr ""
+msgstr "Mengonfirmasi"
 
 #: coglex/templates/account.html:316 coglex/templates/curriculum.html:209
 #: coglex/templates/ongoing.html:161 coglex/templates/platform.html:174
 #: coglex/templates/registration.html:92 coglex/templates/settings.html:376
 #: coglex/templates/syllabus.html:193
 msgid "Triolingo"
-msgstr ""
+msgstr "Triolingo"
 
 #: coglex/templates/account.html:317 coglex/templates/curriculum.html:210
 #: coglex/templates/ongoing.html:162 coglex/templates/platform.html:175
 #: coglex/templates/registration.html:93 coglex/templates/settings.html:377
 #: coglex/templates/syllabus.html:194
 msgid "Practice languages, speak, learn, and repeat."
-msgstr ""
+msgstr "Berlatih bahasa, berbicara, belajar, dan ulangi."
 
 #: coglex/templates/account.html:318 coglex/templates/curriculum.html:211
 #: coglex/templates/ongoing.html:163 coglex/templates/platform.html:176
 #: coglex/templates/registration.html:94 coglex/templates/settings.html:378
 #: coglex/templates/syllabus.html:195
 msgid "Install for a faster, native experience."
-msgstr ""
+msgstr "Instal untuk pengalaman asli yang lebih cepat."
 
 #: coglex/templates/curriculum.html:72 coglex/templates/platform.html:73
 #: coglex/templates/syllabus.html:72
 msgid "Credits"
-msgstr ""
+msgstr "Kredit"
 
 #: coglex/templates/curriculum.html:76 coglex/templates/platform.html:77
 #: coglex/templates/syllabus.html:76
 msgid "h"
-msgstr ""
+msgstr "H"
 
 #: coglex/templates/curriculum.html:76 coglex/templates/platform.html:77
 #: coglex/templates/syllabus.html:76
 msgid "m"
-msgstr ""
+msgstr "M"
 
 #: coglex/templates/curriculum.html:79 coglex/templates/platform.html:80
 #: coglex/templates/syllabus.html:79
 msgid "Estimated remaining time balance."
-msgstr ""
+msgstr "Estimasi sisa waktu yang tersisa."
 
 #: coglex/templates/curriculum.html:108 coglex/templates/platform.html:112
 msgid "Stage"
-msgstr ""
+msgstr "Panggung"
 
 #: coglex/templates/curriculum.html:151
 msgid "Classes"
-msgstr ""
+msgstr "Kelas"
 
 #: coglex/templates/curriculum.html:182
 msgid "Explore Unit"
-msgstr ""
+msgstr "Jelajahi Satuan"
 
 #: coglex/templates/curriculum.html:197 coglex/templates/platform.html:162
 #: coglex/templates/syllabus.html:181
 msgid "Pay using Stripe"
-msgstr ""
+msgstr "Bayar menggunakan Stripe"
 
 #: coglex/templates/ongoing.html:68
 msgid "Connecting"
-msgstr ""
+msgstr "Menghubungkan"
 
 #: coglex/templates/ongoing.html:68
 msgid "Connected"
-msgstr ""
+msgstr "Terhubung"
 
 #: coglex/templates/ongoing.html:68
 msgid "Disconnected"
-msgstr ""
+msgstr "Terputus"
 
 #: coglex/templates/ongoing.html:69
 msgid "Discussing on:"
-msgstr ""
+msgstr "Membahas tentang:"
 
 #: coglex/templates/ongoing.html:73
 msgid "Sarah"
-msgstr ""
+msgstr "Sarah"
 
 #: coglex/templates/ongoing.html:98
 msgid "Tap the microphone to begin"
-msgstr ""
+msgstr "Ketuk mikrofon untuk memulai"
 
 #: coglex/templates/ongoing.html:110
 msgid ""
-"I am not satisfied with your performance today, but mistakes are just "
-"data after all."
+"I am not satisfied with your performance today, but mistakes are just data "
+"after all."
 msgstr ""
+"Saya tidak puas dengan kinerja Anda hari ini, tapi kesalahan hanyalah data."
 
 #: coglex/templates/ongoing.html:115
 msgid ""
 "Oh my gosh, you are literally a language genius, your brain muscles are "
 "flexing."
 msgstr ""
+"Ya ampun, Anda benar-benar jenius dalam bahasa, otot-otot otak Anda sedang "
+"melentur."
 
 #: coglex/templates/ongoing.html:124
 msgid "Experience earned from this lesson."
@@ -7852,11 +8175,11 @@ msgstr ""
 
 #: coglex/templates/ongoing.html:131
 msgid "Lesson percentage performance score."
-msgstr ""
+msgstr "Skor kinerja persentase pelajaran."
 
 #: coglex/templates/ongoing.html:139
 msgid "Continue"
-msgstr ""
+msgstr "Melanjutkan"
 
 #: coglex/templates/ongoing.html:146
 msgid "Input is required to proceed"
@@ -7868,21 +8191,23 @@ msgstr ""
 
 #: coglex/templates/platform.html:148
 msgid "Explore Stage"
-msgstr ""
+msgstr "Jelajahi Panggung"
 
 #: coglex/templates/registration.html:13 coglex/templates/registration.html:58
 msgid ""
 "Practice languages realtime, speak, learn, and repeat with live voice "
 "tutors, start actually speaking a language in 10 days."
 msgstr ""
+"Berlatih bahasa secara real-time, berbicara, belajar, dan mengulanginya "
+"dengan tutor suara langsung, mulailah berbicara suatu bahasa dalam 10 hari."
 
 #: coglex/templates/registration.html:58
 msgid "Say Hello to "
-msgstr ""
+msgstr "Ucapkan Halo kepada"
 
 #: coglex/templates/registration.html:67
 msgid "Students love"
-msgstr ""
+msgstr "Siswa suka"
 
 #: coglex/templates/registration.html:70
 msgid "4.9 on 3.28K Reviews"
@@ -7890,95 +8215,96 @@ msgstr ""
 
 #: coglex/templates/registration.html:77
 msgid "Signup for Free"
-msgstr ""
+msgstr "Daftar Gratis"
 
 #: coglex/templates/settings.html:69
 msgid "Base Settings"
-msgstr ""
+msgstr "Pengaturan Dasar"
 
 #: coglex/templates/settings.html:69
 msgid "Personalizes your lessons, early tutors speak your native language."
 msgstr ""
+"Personalisasikan pelajaran Anda, tutor awal berbicara dalam bahasa ibu Anda."
 
 #: coglex/templates/settings.html:71 coglex/templates/settings.html:117
 msgid "English (United States)"
-msgstr ""
+msgstr "Bahasa Inggris (Amerika Serikat)"
 
 #: coglex/templates/settings.html:72 coglex/templates/settings.html:118
 msgid "English (United Kingdom)"
-msgstr ""
+msgstr "Inggris (Inggris Raya)"
 
 #: coglex/templates/settings.html:73 coglex/templates/settings.html:119
 msgid "English (Canada)"
-msgstr ""
+msgstr "Inggris (Kanada)"
 
 #: coglex/templates/settings.html:74 coglex/templates/settings.html:120
 msgid "English (Australia)"
-msgstr ""
+msgstr "Inggris (Australia)"
 
 #: coglex/templates/settings.html:75 coglex/templates/settings.html:121
 msgid "Spanish (Spain)"
-msgstr ""
+msgstr "Spanyol (Spanyol)"
 
 #: coglex/templates/settings.html:76 coglex/templates/settings.html:122
 msgid "Spanish (Mexico)"
-msgstr ""
+msgstr "Spanyol (Meksiko)"
 
 #: coglex/templates/settings.html:77 coglex/templates/settings.html:123
 msgid "Spanish (Argentina)"
-msgstr ""
+msgstr "Spanyol (Argentina)"
 
 #: coglex/templates/settings.html:78 coglex/templates/settings.html:124
 msgid "French (France)"
-msgstr ""
+msgstr "Perancis (Prancis)"
 
 #: coglex/templates/settings.html:79 coglex/templates/settings.html:125
 msgid "French (Canada)"
-msgstr ""
+msgstr "Prancis (Kanada)"
 
 #: coglex/templates/settings.html:80 coglex/templates/settings.html:126
 msgid "German (Germany)"
-msgstr ""
+msgstr "Jerman (Jerman)"
 
 #: coglex/templates/settings.html:81 coglex/templates/settings.html:127
 msgid "Portuguese (Portugal)"
-msgstr ""
+msgstr "Portugis (Portugal)"
 
 #: coglex/templates/settings.html:82 coglex/templates/settings.html:128
 msgid "Portuguese (Brazil)"
-msgstr ""
+msgstr "Portugis (Brasil)"
 
 #: coglex/templates/settings.html:83 coglex/templates/settings.html:129
 msgid "Italian (Italy)"
-msgstr ""
+msgstr "Italia (Italia)"
 
 #: coglex/templates/settings.html:84 coglex/templates/settings.html:130
 msgid "Dutch (Netherlands)"
-msgstr ""
+msgstr "Belanda (Belanda)"
 
 #: coglex/templates/settings.html:85 coglex/templates/settings.html:131
 msgid "Dutch (Belgium)"
-msgstr ""
+msgstr "Belanda (Belgia)"
 
 #: coglex/templates/settings.html:86 coglex/templates/settings.html:132
 msgid "Russian (Russia)"
-msgstr ""
+msgstr "Rusia (Rusia)"
 
 #: coglex/templates/settings.html:87 coglex/templates/settings.html:133
 msgid "Arabic (Saudi Arabia)"
-msgstr ""
+msgstr "Arab (Arab Saudi)"
 
 #: coglex/templates/settings.html:88 coglex/templates/settings.html:134
 msgid "Arabic (United Arab Emirates)"
-msgstr ""
+msgstr "Arab (Uni Emirat Arab)"
 
 #: coglex/templates/settings.html:89 coglex/templates/settings.html:135
 msgid "Arabic (Egypt)"
-msgstr ""
+msgstr "Arab (Mesir)"
 
 #: coglex/templates/settings.html:90 coglex/templates/settings.html:136
 msgid "Arabic (Morocco)"
-msgstr ""
+msgstr "Arab (Maroko)"
 
 #: coglex/templates/settings.html:91 coglex/templates/settings.html:137
 msgid "Turkish (Turkey)"
@@ -7986,11 +8312,11 @@ msgstr ""
 
 #: coglex/templates/settings.html:92 coglex/templates/settings.html:138
 msgid "Hindi (India)"
-msgstr ""
+msgstr "Hindi (India)"
 
 #: coglex/templates/settings.html:93 coglex/templates/settings.html:139
 msgid "Bengali (Bangladesh)"
-msgstr ""
+msgstr "Benggala (Bangladesh)"
 
 #: coglex/templates/settings.html:94 coglex/templates/settings.html:140
 msgid "Bengali (India)"
@@ -7998,11 +8324,11 @@ msgstr ""
 
 #: coglex/templates/settings.html:95 coglex/templates/settings.html:141
 msgid "Urdu (Pakistan)"
-msgstr ""
+msgstr "Urdu (Pakistan)"
 
 #: coglex/templates/settings.html:96 coglex/templates/settings.html:142
 msgid "Urdu (India)"
-msgstr ""
+msgstr "Urdu (India)"
 
 #: coglex/templates/settings.html:97 coglex/templates/settings.html:143
 msgid "Tamil (India)"
@@ -8014,7 +8340,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:99 coglex/templates/settings.html:145
 msgid "Telugu (India)"
-msgstr ""
+msgstr "Telugu (India)"
 
 #: coglex/templates/settings.html:100 coglex/templates/settings.html:146
 msgid "Chinese (Simplified (China))"
@@ -8062,7 +8388,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:111 coglex/templates/settings.html:157
 msgid "Ukrainian (Ukraine)"
-msgstr ""
+msgstr "Ukraina (Ukraina)"
 
 #: coglex/templates/settings.html:112 coglex/templates/settings.html:158
 msgid "Filipino (Philippines)"
@@ -8082,19 +8408,21 @@ msgstr ""
 
 #: coglex/templates/settings.html:159
 msgid "Target"
-msgstr ""
+msgstr "Target"
 
 #: coglex/templates/settings.html:161
 msgid "Personalisation Settings"
-msgstr ""
+msgstr "Pengaturan Personalisasi"
 
 #: coglex/templates/settings.html:161
 msgid "Used to personalize lessons around your interests and preferences."
 msgstr ""
+"Digunakan untuk mempersonalisasi pelajaran berdasarkan minat dan preferensi "
+"Anda."
 
 #: coglex/templates/settings.html:165
 msgid "Travel"
-msgstr ""
+msgstr "Bepergian"
 
 #: coglex/templates/settings.html:169
 msgid "Food & Cooking"
@@ -8114,11 +8442,11 @@ msgstr ""
 
 #: coglex/templates/settings.html:185
 msgid "Anime"
-msgstr ""
+msgstr "anime"
 
 #: coglex/templates/settings.html:189
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 #: coglex/templates/settings.html:193
 msgid "Podcasts"
@@ -8126,7 +8454,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:197
 msgid "Books"
-msgstr ""
+msgstr "Buku"
 
 #: coglex/templates/settings.html:201
 msgid "Photography"
@@ -8138,15 +8466,15 @@ msgstr ""
 
 #: coglex/templates/settings.html:209
 msgid "Technology"
-msgstr ""
+msgstr "Teknologi"
 
 #: coglex/templates/settings.html:213
 msgid "Artificial Intelligence"
-msgstr ""
+msgstr "Kecerdasan Buatan"
 
 #: coglex/templates/settings.html:217
 msgid "Programming"
-msgstr ""
+msgstr "Pemrograman"
 
 #: coglex/templates/settings.html:221
 msgid "Startups"
@@ -8154,7 +8482,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:225
 msgid "Business"
-msgstr ""
+msgstr "Bisnis"
 
 #: coglex/templates/settings.html:229
 msgid "Entrepreneurship"
@@ -8174,7 +8502,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:245
 msgid "History"
-msgstr ""
+msgstr "Sejarah"
 
 #: coglex/templates/settings.html:249
 msgid "Science"
@@ -8186,11 +8514,11 @@ msgstr ""
 
 #: coglex/templates/settings.html:257
 msgid "Politics"
-msgstr ""
+msgstr "Politik"
 
 #: coglex/templates/settings.html:261
 msgid "Languages"
-msgstr ""
+msgstr "Bahasa"
 
 #: coglex/templates/settings.html:265
 msgid "Different Cultures"
@@ -8226,7 +8554,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:305
 msgid "Fashion"
-msgstr ""
+msgstr "Mode"
 
 #: coglex/templates/settings.html:313
 msgid "Home & Interior Design"
@@ -8254,7 +8582,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:341
 msgid "Self Improvement"
-msgstr ""
+msgstr "Peningkatan Diri"
 
 #: coglex/templates/settings.html:349
 msgid "Parenting"
@@ -8271,4 +8599,3 @@ msgstr ""
 #: coglex/templates/syllabus.html:166
 msgid "Start Lesson"
 msgstr ""
-

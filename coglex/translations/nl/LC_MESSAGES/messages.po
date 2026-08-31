@@ -8683,7 +8683,7 @@ msgstr "Tamil (India)"
 
 #: coglex/templates/settings.html:98 coglex/templates/settings.html:144
 msgid "Tamil (Sri Lanka)"
-msgstr ""
+msgstr "Tamil (Sri Lanka)"
 
 #: coglex/templates/settings.html:99 coglex/templates/settings.html:145
 msgid "Telugu (India)"

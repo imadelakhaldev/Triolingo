@@ -10,21 +10,21 @@ msgstr ""
 "POT-Creation-Date: 2026-08-21 02:24+0100\n"
 "PO-Revision-Date: 2026-07-23 03:51+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: ko\n"
 "Language-Team: ko <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: coglex/dynamic/content/classes.py:1
 msgid "Hello & Goodbye"
-msgstr ""
+msgstr "안녕 & 안녕"
 
 #: coglex/dynamic/content/classes.py:2
 msgid "Your First Words"
-msgstr ""
+msgstr "당신의 첫 단어"
 
 #: coglex/dynamic/content/classes.py:3
 msgid "Mimic and repeat the most basic greetings in your target language."
@@ -116,7 +116,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:25
 msgid "Water Food Bathroom"
-msgstr ""
+msgstr "물 음식 욕실"
 
 #: coglex/dynamic/content/classes.py:26
 msgid "Stay Alive Vocabulary"
@@ -132,7 +132,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:29
 msgid "Get Around Anywhere"
-msgstr ""
+msgstr "어디서나 이동"
 
 #: coglex/dynamic/content/classes.py:30
 msgid "Essential travel nouns for navigating any new city."
@@ -176,11 +176,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:40
 msgid "Big vs. Small"
-msgstr ""
+msgstr "큰 대 작은"
 
 #: coglex/dynamic/content/classes.py:41
 msgid "Describe Size"
-msgstr ""
+msgstr "크기 설명"
 
 #: coglex/dynamic/content/classes.py:42
 msgid "Compare objects using the two most fundamental size words."
@@ -200,15 +200,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:46
 msgid "Describe an Object"
-msgstr ""
+msgstr "객체 설명"
 
 #: coglex/dynamic/content/classes.py:47
 msgid "Combine What You Know"
-msgstr ""
+msgstr "당신이 알고 있는 것을 결합하라"
 
 #: coglex/dynamic/content/classes.py:48
 msgid "Combine color and size to describe a simple everyday object."
-msgstr ""
+msgstr "색상과 크기를 결합하여 간단한 일상 물건을 설명합니다."
 
 #: coglex/dynamic/content/classes.py:49
 msgid "Mom & Dad"
@@ -216,7 +216,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:50
 msgid "Your Closest People"
-msgstr ""
+msgstr "가장 가까운 사람들"
 
 #: coglex/dynamic/content/classes.py:51
 msgid "Learn the words for the two most universal family members."
@@ -232,11 +232,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:54
 msgid "Expand your family vocabulary to include siblings."
-msgstr ""
+msgstr "형제자매를 포함하도록 가족 어휘를 확장하세요."
 
 #: coglex/dynamic/content/classes.py:55
 msgid "Cat & Dog"
-msgstr ""
+msgstr "고양이와 개"
 
 #: coglex/dynamic/content/classes.py:56 coglex/templates/settings.html:321
 msgid "Pets"
@@ -248,11 +248,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:58
 msgid "This Is My Family"
-msgstr ""
+msgstr "이건 내 가족이야"
 
 #: coglex/dynamic/content/classes.py:59
 msgid "Mini Presentation"
-msgstr ""
+msgstr "미니 프레젠테이션"
 
 #: coglex/dynamic/content/classes.py:60
 msgid "Introduce your family using everything learned in this unit."
@@ -260,7 +260,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:61
 msgid "Ask for the Menu"
-msgstr ""
+msgstr "메뉴를 요청하세요"
 
 #: coglex/dynamic/content/classes.py:62
 msgid "Walk In & Start"
@@ -272,15 +272,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:64
 msgid "Order a Drink"
-msgstr ""
+msgstr "음료 주문"
 
 #: coglex/dynamic/content/classes.py:65
 msgid "Coffee or Tea?"
-msgstr ""
+msgstr "커피 또는 차?"
 
 #: coglex/dynamic/content/classes.py:66
 msgid "Roleplay ordering your first hot drink in the target language."
-msgstr ""
+msgstr "대상 언어로 처음으로 뜨거운 음료를 주문하는 역할극을 해보세요."
 
 #: coglex/dynamic/content/classes.py:67
 msgid "Ask for the Price"
@@ -400,7 +400,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:96
 msgid "Report a common hotel room problem clearly and politely."
-msgstr ""
+msgstr "일반적인 호텔 객실 문제를 명확하고 정중하게 신고하세요."
 
 #: coglex/dynamic/content/classes.py:97
 msgid "Ask for Wi-Fi"
@@ -430,9 +430,10 @@ msgstr ""
 msgid "Check Out"
 msgstr ""
 
-#: coglex/dynamic/content/classes.py:104 coglex/dynamic/content/classes.py:1247
+#: coglex/dynamic/content/classes.py:104
+#: coglex/dynamic/content/classes.py:1247
 msgid "Time to Leave"
-msgstr ""
+msgstr "떠날 시간"
 
 #: coglex/dynamic/content/classes.py:105
 msgid "Roleplay the full check-out process including settling the bill."
@@ -440,7 +441,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:106
 msgid "Do You Speak?"
-msgstr ""
+msgstr "당신은 말합니까?"
 
 #: coglex/dynamic/content/classes.py:107
 msgid "Find Common Ground"
@@ -456,7 +457,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:110
 msgid "Break the Ice"
-msgstr ""
+msgstr "얼음을 깨다"
 
 #: coglex/dynamic/content/classes.py:111
 msgid "Learn to give simple friendly compliments to strangers or new friends."
@@ -532,7 +533,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:129
 msgid "Roleplay asking to try on an item and sharing your reaction."
-msgstr ""
+msgstr "아이템을 입어보고 반응을 공유하는 역할극입니다."
 
 #: coglex/dynamic/content/classes.py:130
 msgid "Haggling"
@@ -588,7 +589,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:143
 msgid "Mark Your Calendar"
-msgstr ""
+msgstr "달력에 표시하세요"
 
 #: coglex/dynamic/content/classes.py:144
 msgid "Say and understand months and full calendar dates."
@@ -612,11 +613,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:149
 msgid "Book Your Spot"
-msgstr ""
+msgstr "자리를 예약하세요"
 
 #: coglex/dynamic/content/classes.py:150
 msgid "Roleplay booking a table appointment or room over the phone."
-msgstr ""
+msgstr "전화로 테이블 약속이나 방을 예약하는 역할극입니다."
 
 #: coglex/dynamic/content/classes.py:151
 msgid "Find the Stop"
@@ -723,7 +724,8 @@ msgid "At the Register"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:177
-msgid "Handle the final steps of a supermarket visit including bags and receipts."
+msgid ""
+"Handle the final steps of a supermarket visit including bags and receipts."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:178
@@ -820,11 +822,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:201
 msgid "Ask to borrow a phone charger or locate the right wall adapter."
-msgstr ""
+msgstr "휴대폰 충전기를 빌리거나 적합한 벽면 어댑터를 찾아보세요."
 
 #: coglex/dynamic/content/classes.py:202
 msgid "My Phone Is Dead"
-msgstr ""
+msgstr "내 휴대전화가 작동하지 않습니다."
 
 #: coglex/dynamic/content/classes.py:203
 msgid "Need Power Now"
@@ -832,7 +834,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:204
 msgid "Communicate urgently that your phone has run out of battery."
-msgstr ""
+msgstr "휴대전화의 배터리가 부족하다는 사실을 긴급히 알립니다."
 
 #: coglex/dynamic/content/classes.py:205
 msgid "Top Up Credit"
@@ -904,7 +906,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:222
 msgid "Describe the temperature and express that it's uncomfortable."
-msgstr ""
+msgstr "온도를 설명하고 불편하다고 표현하세요."
 
 #: coglex/dynamic/content/classes.py:223
 msgid "Umbrella or Jacket?"
@@ -912,7 +914,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:224
 msgid "Be Prepared"
-msgstr ""
+msgstr "준비하세요"
 
 #: coglex/dynamic/content/classes.py:225
 msgid "Ask for weather gear when caught unprepared by the elements."
@@ -920,15 +922,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:226
 msgid "Find an ATM"
-msgstr ""
+msgstr "ATM 찾기"
 
 #: coglex/dynamic/content/classes.py:227
 msgid "Where's the Cash?"
-msgstr ""
+msgstr "현금은 어디에 있나요?"
 
 #: coglex/dynamic/content/classes.py:228
 msgid "Ask where the nearest ATM or bank branch is located."
-msgstr ""
+msgstr "가장 가까운 ATM이나 은행 지점이 어디에 있는지 물어보세요."
 
 #: coglex/dynamic/content/classes.py:229
 msgid "Exchange Currency"
@@ -940,127 +942,127 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:231
 msgid "Roleplay exchanging foreign currency at a bureau or bank."
-msgstr ""
+msgstr "국이나 은행에서 외화를 교환하는 역할극을 해보세요."
 
 #: coglex/dynamic/content/classes.py:232
 msgid "Cash or Card?"
-msgstr ""
+msgstr "현금인가, 카드인가?"
 
 #: coglex/dynamic/content/classes.py:233
 msgid "How Do You Pay?"
-msgstr ""
+msgstr "어떻게 지불합니까?"
 
 #: coglex/dynamic/content/classes.py:234
 msgid "Ask or clarify whether a place accepts card or cash only."
-msgstr ""
+msgstr "장소에서 카드만 받는지, 현금만 받는지 묻거나 명확히 하세요."
 
 #: coglex/dynamic/content/classes.py:235
 msgid "Coins & Change"
-msgstr ""
+msgstr "코인 & 거스름돈"
 
 #: coglex/dynamic/content/classes.py:236
 msgid "Count the Difference"
-msgstr ""
+msgstr "차이를 계산"
 
 #: coglex/dynamic/content/classes.py:237
 msgid "Practice handling and understanding coins and small change."
-msgstr ""
+msgstr "동전과 잔돈을 다루고 이해하는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:238
 msgid "Banking Trouble"
-msgstr ""
+msgstr "은행 문제"
 
 #: coglex/dynamic/content/classes.py:239
 msgid "The Machine Won't Work"
-msgstr ""
+msgstr "기계가 작동하지 않습니다"
 
 #: coglex/dynamic/content/classes.py:240
 msgid "Handle a basic banking problem like a card swallowed by an ATM."
-msgstr ""
+msgstr "ATM에서 카드를 삼키는 것과 같은 기본적인 은행 문제를 처리합니다."
 
 #: coglex/dynamic/content/classes.py:241
 msgid "Morning Routine"
-msgstr ""
+msgstr "아침 루틴"
 
 #: coglex/dynamic/content/classes.py:242
 msgid "Start Your Day"
-msgstr ""
+msgstr "하루를 시작하세요"
 
 #: coglex/dynamic/content/classes.py:243
 msgid "Describe your morning from waking up to leaving the house."
-msgstr ""
+msgstr "아침에 일어나서 집에서 나갈 때까지의 아침을 묘사해보세요."
 
 #: coglex/dynamic/content/classes.py:244
 msgid "Getting There"
-msgstr ""
+msgstr "가는 방법"
 
 #: coglex/dynamic/content/classes.py:245
 msgid "Your Daily Commute"
-msgstr ""
+msgstr "일일 통근"
 
 #: coglex/dynamic/content/classes.py:246
 msgid "Talk about how you travel to work or school each day."
-msgstr ""
+msgstr "매일 직장이나 학교에 어떻게 통근하는지 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:247
 msgid "My Job"
-msgstr ""
+msgstr "내 직업"
 
 #: coglex/dynamic/content/classes.py:248
 msgid "What Do You Do?"
-msgstr ""
+msgstr "당신은 무엇을 합니까?"
 
 #: coglex/dynamic/content/classes.py:249
 msgid "Explain in simple terms what your job or study involves."
-msgstr ""
+msgstr "귀하의 직업이나 학업이 무엇과 관련되어 있는지 간단한 용어로 설명하십시오."
 
 #: coglex/dynamic/content/classes.py:250
 msgid "Evening Wind-Down"
-msgstr ""
+msgstr "저녁 준비"
 
 #: coglex/dynamic/content/classes.py:251
 msgid "End Your Day"
-msgstr ""
+msgstr "하루를 마무리하세요"
 
 #: coglex/dynamic/content/classes.py:252
 msgid "Describe what you typically do to relax after work or school."
-msgstr ""
+msgstr "직장이나 학교가 끝난 후 휴식을 취하기 위해 일반적으로 무엇을 하는지 설명하세요."
 
 #: coglex/dynamic/content/classes.py:253
 msgid "Weekend Plans"
-msgstr ""
+msgstr "주말 계획"
 
 #: coglex/dynamic/content/classes.py:254
 msgid "What Are You Up To?"
-msgstr ""
+msgstr "지금 무엇을 하고 있나요?"
 
 #: coglex/dynamic/content/classes.py:255
 msgid "Talk about what you usually do or plan to do on weekends."
-msgstr ""
+msgstr "주말에 평소에 무엇을 했는지, 무엇을 할 계획인지 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:256
 msgid "Frequency Words"
-msgstr ""
+msgstr "빈도 단어"
 
 #: coglex/dynamic/content/classes.py:257
 msgid "How Often?"
-msgstr ""
+msgstr "얼마나 자주?"
 
 #: coglex/dynamic/content/classes.py:258
 msgid "Use adverbs of frequency to describe habits and routines accurately."
-msgstr ""
+msgstr "습관과 일과를 정확하게 설명하려면 빈도 부사를 사용하세요."
 
 #: coglex/dynamic/content/classes.py:259
 msgid "Rooms & Furniture"
-msgstr ""
+msgstr "객실 및 가구"
 
 #: coglex/dynamic/content/classes.py:260
 msgid "Name Your Home"
-msgstr ""
+msgstr "집 이름을 지정하세요"
 
 #: coglex/dynamic/content/classes.py:261
 msgid "Learn the names of rooms and key furniture items in a home."
-msgstr ""
+msgstr "집의 방 이름과 주요 가구 품목을 알아보세요."
 
 #: coglex/dynamic/content/classes.py:262
 msgid "Kitchen Appliances"
@@ -1072,7 +1074,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:264
 msgid "Name and describe common kitchen appliances and their uses."
-msgstr ""
+msgstr "일반적인 주방 가전제품과 그 용도를 명명하고 설명합니다."
 
 #: coglex/dynamic/content/classes.py:265
 msgid "Cleaning & Chores"
@@ -1180,7 +1182,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:291
 msgid "Discuss physical activities sports and workout habits."
-msgstr ""
+msgstr "신체 활동, 스포츠 및 운동 습관에 대해 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:292
 msgid "Diet & Allergies"
@@ -1268,11 +1270,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:313
 msgid "Open a Bank Account"
-msgstr ""
+msgstr "은행 계좌 개설"
 
 #: coglex/dynamic/content/classes.py:314
 msgid "Get Set Up Locally"
-msgstr ""
+msgstr "로컬에서 설정하기"
 
 #: coglex/dynamic/content/classes.py:315
 msgid "Roleplay the process of opening a bank account in a new country."
@@ -1288,11 +1290,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:318
 msgid "Explain your visa type and residency situation to an official."
-msgstr ""
+msgstr "귀하의 비자 유형과 거주 상황을 담당 직원에게 설명하십시오."
 
 #: coglex/dynamic/content/classes.py:319
 msgid "Government Forms"
-msgstr ""
+msgstr "정부 양식"
 
 #: coglex/dynamic/content/classes.py:320
 msgid "Fill It In"
@@ -1312,19 +1314,19 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:324
 msgid "Roleplay arranging internet water or electricity for a new home."
-msgstr ""
+msgstr "새 집에 인터넷 물이나 전기를 마련하는 역할극입니다."
 
 #: coglex/dynamic/content/classes.py:325
 msgid "Renew Your ID"
-msgstr ""
+msgstr "ID 갱신"
 
 #: coglex/dynamic/content/classes.py:326
 msgid "Official Errand"
-msgstr ""
+msgstr "공식 심부름"
 
 #: coglex/dynamic/content/classes.py:327
 msgid "Practice asking how to renew an identity card or official document."
-msgstr ""
+msgstr "신분증이나 공식 문서를 갱신하는 방법을 묻는 연습을 하세요."
 
 #: coglex/dynamic/content/classes.py:328
 msgid "Taxes & Fees"
@@ -1332,67 +1334,67 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:329
 msgid "What Do I Owe?"
-msgstr ""
+msgstr "나는 무엇을 빚지고 있나요?"
 
 #: coglex/dynamic/content/classes.py:330
 msgid "Ask about taxes admin fees or mandatory financial obligations."
-msgstr ""
+msgstr "세금 관리 수수료 또는 의무적인 재정적 의무에 대해 문의하세요."
 
 #: coglex/dynamic/content/classes.py:331
 msgid "Get a Haircut"
-msgstr ""
+msgstr "머리를 자르세요"
 
 #: coglex/dynamic/content/classes.py:332
 msgid "In the Chair"
-msgstr ""
+msgstr "의자에서"
 
 #: coglex/dynamic/content/classes.py:333
 msgid "Describe the haircut you want and interact with a stylist."
-msgstr ""
+msgstr "원하는 헤어스타일을 설명하고 스타일리스트와 대화해 보세요."
 
 #: coglex/dynamic/content/classes.py:334
 msgid "Dry Cleaner"
-msgstr ""
+msgstr "드라이클리닝업자"
 
 #: coglex/dynamic/content/classes.py:335
 msgid "Drop Off & Pick Up"
-msgstr ""
+msgstr "하차 및 픽업"
 
 #: coglex/dynamic/content/classes.py:336
 msgid "Roleplay dropping off clothes and asking about dry-cleaning services."
-msgstr ""
+msgstr "옷을 맡기고 드라이클리닝 서비스에 대해 묻는 역할극을 합니다."
 
 #: coglex/dynamic/content/classes.py:337
 msgid "At the Tailor"
-msgstr ""
+msgstr "재단사에서"
 
 #: coglex/dynamic/content/classes.py:338
 msgid "Adjust the Fit"
-msgstr ""
+msgstr "핏을 조정하세요"
 
 #: coglex/dynamic/content/classes.py:339
 msgid "Ask a tailor to make specific adjustments to your clothes."
-msgstr ""
+msgstr "재단사에게 옷에 대한 구체적인 조정을 요청하세요."
 
 #: coglex/dynamic/content/classes.py:340
 msgid "Send a Package"
-msgstr ""
+msgstr "패키지 보내기"
 
 #: coglex/dynamic/content/classes.py:341
 msgid "At the Post Office"
-msgstr ""
+msgstr "우체국에서"
 
 #: coglex/dynamic/content/classes.py:342
 msgid "Roleplay sending a package and asking about delivery options."
-msgstr ""
+msgstr "패키지를 보내고 배달 옵션에 대해 묻는 역할극을 합니다."
 
 #: coglex/dynamic/content/classes.py:343
 msgid "Join the Gym"
-msgstr ""
+msgstr "체육관에 가입하세요"
 
 #: coglex/dynamic/content/classes.py:344
 msgid "New Member"
-msgstr ""
+msgstr "신규 회원"
 
 #: coglex/dynamic/content/classes.py:345
 msgid "Inquire about and sign up for a gym membership at a local gym."
@@ -1452,7 +1454,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:359
 msgid "Something's Broken"
-msgstr ""
+msgstr "뭔가 고장났어요"
 
 #: coglex/dynamic/content/classes.py:360
 msgid "Report a common office equipment problem to a colleague or IT."
@@ -1460,11 +1462,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:361
 msgid "Coffee Machine Chat"
-msgstr ""
+msgstr "커피 머신 채팅"
 
 #: coglex/dynamic/content/classes.py:362
 msgid "Casual Office Talk"
-msgstr ""
+msgstr "캐주얼 오피스 토크"
 
 #: coglex/dynamic/content/classes.py:363
 msgid "Practice natural small talk with colleagues during a break."
@@ -1472,31 +1474,31 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:364
 msgid "My Job Responsibilities"
-msgstr ""
+msgstr "내 직무 책임"
 
 #: coglex/dynamic/content/classes.py:365
 msgid "What I Actually Do"
-msgstr ""
+msgstr "내가 실제로 하는 일"
 
 #: coglex/dynamic/content/classes.py:366
 msgid "Explain in more detail what your specific work tasks involve."
-msgstr ""
+msgstr "귀하의 특정 업무에 관련된 내용을 더 자세히 설명하세요."
 
 #: coglex/dynamic/content/classes.py:367
 msgid "View an Apartment"
-msgstr ""
+msgstr "아파트 보기"
 
 #: coglex/dynamic/content/classes.py:368
 msgid "Is This the One?"
-msgstr ""
+msgstr "이것이 그 사람입니까?"
 
 #: coglex/dynamic/content/classes.py:369
 msgid "Roleplay visiting a rental apartment and assessing it with questions."
-msgstr ""
+msgstr "임대 아파트를 방문하고 질문으로 평가하는 역할극입니다."
 
 #: coglex/dynamic/content/classes.py:370
 msgid "Questions for the Landlord"
-msgstr ""
+msgstr "집주인을 위한 질문"
 
 #: coglex/dynamic/content/classes.py:371
 msgid "Know Before You Sign"
@@ -1560,11 +1562,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:386
 msgid "Who Do You Support?"
-msgstr ""
+msgstr "당신은 누구를 지지합니까?"
 
 #: coglex/dynamic/content/classes.py:387
 msgid "Talk about your favorite sport team and how you follow it."
-msgstr ""
+msgstr "좋아하는 스포츠 팀과 이를 따르는 방법에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:388
 msgid "Word Puzzles & Games"
@@ -1572,7 +1574,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:389
 msgid "Play to Learn"
-msgstr ""
+msgstr "배우기 위해 플레이하세요"
 
 #: coglex/dynamic/content/classes.py:390
 msgid "Discuss playing language-based digital games as a learning tool."
@@ -1580,19 +1582,19 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:391
 msgid "My Side Project"
-msgstr ""
+msgstr "나의 사이드 프로젝트"
 
 #: coglex/dynamic/content/classes.py:392
 msgid "What Are You Building?"
-msgstr ""
+msgstr "당신은 무엇을 짓고 있나요?"
 
 #: coglex/dynamic/content/classes.py:393
 msgid "Describe a personal project you are working on outside of work."
-msgstr ""
+msgstr "업무 외적으로 진행하고 있는 개인 프로젝트에 대해 설명해주세요."
 
 #: coglex/dynamic/content/classes.py:394 coglex/dynamic/content/classes.py:523
 msgid "Outdoor Activities"
-msgstr ""
+msgstr "야외 활동"
 
 #: coglex/dynamic/content/classes.py:395
 msgid "Get Outside"
@@ -1600,7 +1602,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:396
 msgid "Talk about hiking camping or other outdoor activities you enjoy."
-msgstr ""
+msgstr "당신이 즐기는 하이킹 캠핑이나 기타 야외 활동에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:397
 msgid "Music Preferences"
@@ -1608,7 +1610,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:398
 msgid "What Do You Listen To?"
-msgstr ""
+msgstr "당신은 무엇을 듣나요?"
 
 #: coglex/dynamic/content/classes.py:399
 msgid "Discuss your favorite music genres artists and listening habits."
@@ -1616,19 +1618,19 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:400
 msgid "Recommend a Hobby"
-msgstr ""
+msgstr "취미를 추천해주세요"
 
 #: coglex/dynamic/content/classes.py:401
 msgid "Try This!"
-msgstr ""
+msgstr "이것을 시도해 보세요!"
 
 #: coglex/dynamic/content/classes.py:402
 msgid "Suggest a hobby you love to a friend and explain why they'd enjoy it."
-msgstr ""
+msgstr "친구에게 좋아하는 취미를 추천하고 친구가 그 취미를 좋아하는 이유를 설명하세요."
 
 #: coglex/dynamic/content/classes.py:403
 msgid "Invite Friends Out"
-msgstr ""
+msgstr "친구 초대"
 
 #: coglex/dynamic/content/classes.py:404
 msgid "Weekend Plans?"
@@ -1696,8 +1698,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:420
 msgid ""
-"Express congratulations warmly for life events like birthdays or "
-"promotions."
+"Express congratulations warmly for life events like birthdays or promotions."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:421
@@ -1817,7 +1818,8 @@ msgid "Lights Out"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:450
-msgid "Handle a power cut situation and communicate with neighbors or utilities."
+msgid ""
+"Handle a power cut situation and communicate with neighbors or utilities."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:451
@@ -1850,7 +1852,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:458
 msgid "I Like This Better"
-msgstr ""
+msgstr "난 이게 더 좋아"
 
 #: coglex/dynamic/content/classes.py:459
 msgid "Express a clear preference between two options with simple reasoning."
@@ -1890,11 +1892,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:468
 msgid "Practice phrases for expressing agreement naturally in conversation."
-msgstr ""
+msgstr "대화 중에 자연스럽게 동의를 표현하는 문구를 연습해보세요."
 
 #: coglex/dynamic/content/classes.py:469
 msgid "Polite Disagreement"
-msgstr ""
+msgstr "정중한 불일치"
 
 #: coglex/dynamic/content/classes.py:470
 msgid "I See It Differently"
@@ -1918,14 +1920,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:475
 msgid "Plan Your Holiday"
-msgstr ""
+msgstr "휴가 계획을 세우세요"
 
 #: coglex/dynamic/content/classes.py:476
 msgid "Where to Next?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:477
-msgid "Discuss and plan an upcoming trip including destination and activities."
+msgid ""
+"Discuss and plan an upcoming trip including destination and activities."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:478
@@ -1934,11 +1937,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:479
 msgid "What's Next for You?"
-msgstr ""
+msgstr "당신의 다음 단계는 무엇입니까?"
 
 #: coglex/dynamic/content/classes.py:480
 msgid "Talk about a skill you want to develop and why it interests you."
-msgstr ""
+msgstr "개발하고 싶은 기술과 그 기술에 관심이 있는 이유에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:481
 msgid "Personal Budget"
@@ -1946,121 +1949,122 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:482
 msgid "Plan Your Money"
-msgstr ""
+msgstr "돈을 계획하세요"
 
 #: coglex/dynamic/content/classes.py:483
 msgid "Discuss income expenses and how to manage a simple personal budget."
-msgstr ""
+msgstr "수입 지출과 간단한 개인 예산 관리 방법에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:484 coglex/dynamic/content/classes.py:562
 msgid "Career Goals"
-msgstr ""
+msgstr "경력 목표"
 
 #: coglex/dynamic/content/classes.py:485
 msgid "Where Are You Headed?"
-msgstr ""
+msgstr "당신은 어디로 향하고 있습니까?"
 
 #: coglex/dynamic/content/classes.py:486
-msgid "Talk about professional ambitions and what you aim to achieve next year."
-msgstr ""
+msgid ""
+"Talk about professional ambitions and what you aim to achieve next year."
+msgstr "직업적인 야망과 내년에 달성하고자 하는 목표에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:487
 msgid "Moving Plans"
-msgstr ""
+msgstr "이사 계획"
 
 #: coglex/dynamic/content/classes.py:488
 msgid "A Fresh Start"
-msgstr ""
+msgstr "새로운 시작"
 
 #: coglex/dynamic/content/classes.py:489
 msgid "Discuss what's involved in planning a move to a new place."
-msgstr ""
+msgstr "새로운 곳으로의 이사를 계획하는 데 무엇이 관련되어 있는지 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:490
 msgid "New Year's Resolutions"
-msgstr ""
+msgstr "새해 결심"
 
 #: coglex/dynamic/content/classes.py:491
 msgid "Fresh Year New Goals"
-msgstr ""
+msgstr "새해의 새로운 목표"
 
 #: coglex/dynamic/content/classes.py:492
 msgid "Share and discuss personal resolutions for the coming year."
-msgstr ""
+msgstr "내년의 개인적인 결심을 공유하고 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:493
 msgid "Ask for Feedback"
-msgstr ""
+msgstr "피드백을 요청하세요"
 
 #: coglex/dynamic/content/classes.py:494
 msgid "Can You Check This?"
-msgstr ""
+msgstr "이것을 확인할 수 있나요?"
 
 #: coglex/dynamic/content/classes.py:495
 msgid "Practice asking a friend or colleague to review something you made."
-msgstr ""
+msgstr "친구나 동료에게 자신이 만든 내용을 검토해 달라고 요청하는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:496
 msgid "Does This Sound Right?"
-msgstr ""
+msgstr "이 말이 맞는 것 같나요?"
 
 #: coglex/dynamic/content/classes.py:497
 msgid "Check Your Language"
-msgstr ""
+msgstr "귀하의 언어를 확인하세요"
 
 #: coglex/dynamic/content/classes.py:498
 msgid "Ask a native or fluent speaker whether a phrase sounds natural."
-msgstr ""
+msgstr "문구가 자연스럽게 들리는지 원어민이나 유창한 화자에게 물어보세요."
 
 #: coglex/dynamic/content/classes.py:499
 msgid "Take Criticism Well"
-msgstr ""
+msgstr "비판을 잘 받아들여라"
 
 #: coglex/dynamic/content/classes.py:500
 msgid "Hear It and Grow"
-msgstr ""
+msgstr "듣고 성장하세요"
 
 #: coglex/dynamic/content/classes.py:501
 msgid "Learn how to receive and respond to constructive feedback positively."
-msgstr ""
+msgstr "건설적인 피드백을 긍정적으로 받고 응답하는 방법을 알아보세요."
 
 #: coglex/dynamic/content/classes.py:502
 msgid "Simplify Your Idea"
-msgstr ""
+msgstr "아이디어를 단순화하세요"
 
 #: coglex/dynamic/content/classes.py:503
 msgid "Make It Clear"
-msgstr ""
+msgstr "명확하게 하라"
 
 #: coglex/dynamic/content/classes.py:504
 msgid "Practice breaking down a difficult concept into simple language."
-msgstr ""
+msgstr "어려운 개념을 간단한 언어로 분해하는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:505
 msgid "Thank Someone"
-msgstr ""
+msgstr "누군가에게 감사하다"
 
 #: coglex/dynamic/content/classes.py:506
 msgid "I Really Appreciate It"
-msgstr ""
+msgstr "정말 고마워요"
 
 #: coglex/dynamic/content/classes.py:507
 msgid "Express genuine gratitude to someone who helped or guided you."
-msgstr ""
+msgstr "당신을 도와주거나 인도해 준 사람에게 진심으로 감사를 표현하십시오."
 
 #: coglex/dynamic/content/classes.py:508
 msgid "Catch Up with a Friend"
-msgstr ""
+msgstr "친구와 함께 따라잡기"
 
 #: coglex/dynamic/content/classes.py:509
 msgid "Life Lately"
-msgstr ""
+msgstr "최근 생활"
 
 #: coglex/dynamic/content/classes.py:510
 msgid ""
 "Share updates about recent travel daily life and upcoming plans with a "
 "friend."
-msgstr ""
+msgstr "최근 여행 일상과 앞으로의 계획에 대한 소식을 친구와 공유해보세요."
 
 #: coglex/dynamic/content/classes.py:511
 msgid "Movies & TV"
@@ -2068,19 +2072,20 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:512
 msgid "What Are You Watching?"
-msgstr ""
+msgstr "무엇을 보고 있나요?"
 
 #: coglex/dynamic/content/classes.py:513
-msgid "Discuss your favorite films and shows with opinions and recommendations."
-msgstr ""
+msgid ""
+"Discuss your favorite films and shows with opinions and recommendations."
+msgstr "의견과 추천을 통해 좋아하는 영화와 프로그램에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:514
 msgid "Music & Concerts"
-msgstr ""
+msgstr "음악 및 콘서트"
 
 #: coglex/dynamic/content/classes.py:515
 msgid "What Are You Listening To?"
-msgstr ""
+msgstr "당신은 무엇을 듣고 있나요?"
 
 #: coglex/dynamic/content/classes.py:516
 msgid "Talk about music taste and share experiences from concerts or shows."
@@ -2088,11 +2093,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:517
 msgid "Books & Reading"
-msgstr ""
+msgstr "책과 독서"
 
 #: coglex/dynamic/content/classes.py:518
 msgid "What Are You Reading?"
-msgstr ""
+msgstr "무엇을 읽고 있나요?"
 
 #: coglex/dynamic/content/classes.py:519
 msgid "Discuss books you've read your reading habits and favorites."
@@ -2100,11 +2105,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:520
 msgid "Video Games & Tech"
-msgstr ""
+msgstr "비디오 게임 및 기술"
 
 #: coglex/dynamic/content/classes.py:521
 msgid "Player One"
-msgstr ""
+msgstr "플레이어 1"
 
 #: coglex/dynamic/content/classes.py:522
 msgid "Talk about gaming habits tech interests and favorite platforms."
@@ -2112,71 +2117,71 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:524
 msgid "Get Out There"
-msgstr ""
+msgstr "나가서"
 
 #: coglex/dynamic/content/classes.py:525
 msgid "Discuss outdoor hobbies like hiking cycling or nature activities."
-msgstr ""
+msgstr "하이킹, 사이클링, 자연 활동과 같은 야외 취미에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:526
 msgid "Explain Game Rules"
-msgstr ""
+msgstr "게임 규칙 설명"
 
 #: coglex/dynamic/content/classes.py:527
 msgid "How Do You Play?"
-msgstr ""
+msgstr "어떻게 플레이하나요?"
 
 #: coglex/dynamic/content/classes.py:528
 msgid "Describe the rules of a game clearly to someone who has never played."
-msgstr ""
+msgstr "게임을 한 번도 해본 적이 없는 사람에게 게임의 규칙을 명확하게 설명하십시오."
 
 #: coglex/dynamic/content/classes.py:529
 msgid "Dating & Romance"
-msgstr ""
+msgstr "데이트 및 로맨스"
 
 #: coglex/dynamic/content/classes.py:530
 msgid "Matters of the Heart"
-msgstr ""
+msgstr "마음의 문제"
 
 #: coglex/dynamic/content/classes.py:531
 msgid "Talk about dating experiences relationship stages and romantic life."
-msgstr ""
+msgstr "데이트 경험, 관계 단계, 연애 생활에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:532
 msgid "Friendship"
-msgstr ""
+msgstr "우정"
 
 #: coglex/dynamic/content/classes.py:533
 msgid "Your Inner Circle"
-msgstr ""
+msgstr "당신의 내부 서클"
 
 #: coglex/dynamic/content/classes.py:534
 msgid "Discuss what makes a good friend and how friendships work."
-msgstr ""
+msgstr "좋은 친구를 만드는 방법과 우정은 어떻게 이루어지는지 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:535
 msgid "Personality Traits"
-msgstr ""
+msgstr "성격 특성"
 
 #: coglex/dynamic/content/classes.py:536
 msgid "What Are They Like?"
-msgstr ""
+msgstr "그들은 어떤가요?"
 
 #: coglex/dynamic/content/classes.py:537
 msgid "Describe someone's character using a range of personality adjectives."
-msgstr ""
+msgstr "다양한 성격 형용사를 사용하여 사람의 성격을 설명합니다."
 
 #: coglex/dynamic/content/classes.py:538
 msgid "Family Traditions"
-msgstr ""
+msgstr "가족 전통"
 
 #: coglex/dynamic/content/classes.py:539
 msgid "What Does Your Family Do?"
-msgstr ""
+msgstr "당신의 가족은 무엇을 합니까?"
 
 #: coglex/dynamic/content/classes.py:540
 msgid "Share and discuss cultural and personal traditions within families."
-msgstr ""
+msgstr "가족 내에서 문화적, 개인적 전통을 공유하고 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:541
 msgid "Resolve a Conflict"
@@ -2184,13 +2189,12 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:542
 msgid "Work It Out"
-msgstr ""
+msgstr "운동해봐"
 
 #: coglex/dynamic/content/classes.py:543
 msgid ""
-"Practice navigating and resolving disagreements with someone you care "
-"about."
-msgstr ""
+"Practice navigating and resolving disagreements with someone you care about."
+msgstr "당신이 아끼는 사람과의 불일치를 탐색하고 해결하는 연습을 하십시오."
 
 #: coglex/dynamic/content/classes.py:544
 msgid "Plan a Party"
@@ -2201,8 +2205,9 @@ msgid "Let's Celebrate!"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:546
-msgid "Organize a social event by discussing guest lists themes and logistics."
-msgstr ""
+msgid ""
+"Organize a social event by discussing guest lists themes and logistics."
+msgstr "손님 목록 주제와 실행 계획을 논의하여 사교 행사를 조직하십시오."
 
 #: coglex/dynamic/content/classes.py:547
 msgid "Job Interview"
@@ -2214,7 +2219,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:549
 msgid "Simulate a realistic job interview with common questions and answers."
-msgstr ""
+msgstr "일반적인 질문과 답변을 통해 현실적인 취업 면접을 시뮬레이션해 보세요."
 
 #: coglex/dynamic/content/classes.py:550
 msgid "Your Skills"
@@ -2246,7 +2251,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:557
 msgid "Put It in Writing"
-msgstr ""
+msgstr "서면으로 작성"
 
 #: coglex/dynamic/content/classes.py:558
 msgid "Dictate a professional email covering a real workplace scenario."
@@ -2408,7 +2413,8 @@ msgstr ""
 msgid "Embarrassing Travel Story"
 msgstr ""
 
-#: coglex/dynamic/content/classes.py:599 coglex/dynamic/content/classes.py:1106
+#: coglex/dynamic/content/classes.py:599
+#: coglex/dynamic/content/classes.py:1106
 msgid "What Went Wrong?"
 msgstr ""
 
@@ -2456,7 +2462,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:610
 msgid "Defend Your Favorite"
-msgstr ""
+msgstr "좋아하는 것을 지켜라"
 
 #: coglex/dynamic/content/classes.py:611
 msgid "Make the Case"
@@ -2468,184 +2474,184 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:613
 msgid "Nuanced Disagreement"
-msgstr ""
+msgstr "미묘한 불일치"
 
 #: coglex/dynamic/content/classes.py:614
 msgid "Respectfully Push Back"
-msgstr ""
+msgstr "정중하게 푸시백"
 
 #: coglex/dynamic/content/classes.py:615
 msgid "Disagree with someone's position while remaining respectful and open."
-msgstr ""
+msgstr "존중하고 개방적인 태도를 유지하면서 다른 사람의 입장에 동의하지 마십시오."
 
 #: coglex/dynamic/content/classes.py:616
 msgid "Summarize Both Sides"
-msgstr ""
+msgstr "양측을 요약하라"
 
 #: coglex/dynamic/content/classes.py:617
 msgid "See the Full Picture"
-msgstr ""
+msgstr "전체 그림 보기"
 
 #: coglex/dynamic/content/classes.py:618
 msgid "Present a balanced summary of two opposing views on a topic."
-msgstr ""
+msgstr "한 주제에 대한 두 가지 반대 견해를 균형 있게 요약하여 제시합니다."
 
 #: coglex/dynamic/content/classes.py:619
 msgid "A News Story"
-msgstr ""
+msgstr "뉴스 기사"
 
 #: coglex/dynamic/content/classes.py:620
 msgid "Did You See This?"
-msgstr ""
+msgstr "이걸 봤어?"
 
 #: coglex/dynamic/content/classes.py:621
 msgid ""
-"Discuss a recent non-political news event with your conversational "
-"partner."
-msgstr ""
+"Discuss a recent non-political news event with your conversational partner."
+msgstr "대화 파트너와 함께 최근의 비정치적 뉴스 이벤트에 대해 토론하세요."
 
 #: coglex/dynamic/content/classes.py:622
 msgid "Viral Trend"
-msgstr ""
+msgstr "바이럴 트렌드"
 
 #: coglex/dynamic/content/classes.py:623
 msgid "What's Everyone Doing?"
-msgstr ""
+msgstr "다들 뭐해요?"
 
 #: coglex/dynamic/content/classes.py:624
 msgid "Explain a trending social media challenge or phenomenon to someone."
-msgstr ""
+msgstr "누군가에게 인기 있는 소셜 미디어 문제나 현상을 설명하세요."
 
 #: coglex/dynamic/content/classes.py:625
 msgid "Documentary Summary"
-msgstr ""
+msgstr "다큐멘터리 요약"
 
 #: coglex/dynamic/content/classes.py:626
 msgid "What Was It About?"
-msgstr ""
+msgstr "무엇에 관한 내용이었나요?"
 
 #: coglex/dynamic/content/classes.py:627
 msgid "Give a detailed summary of a documentary you recently watched."
-msgstr ""
+msgstr "최근에 시청한 다큐멘터리에 대해 자세히 요약해 주세요."
 
 #: coglex/dynamic/content/classes.py:628
 msgid "Did You Hear About?"
-msgstr ""
+msgstr "들어보셨나요?"
 
 #: coglex/dynamic/content/classes.py:629
 msgid "Share the Update"
-msgstr ""
+msgstr "업데이트 공유"
 
 #: coglex/dynamic/content/classes.py:630
 msgid "Practice naturally sharing a piece of interesting news with a friend."
-msgstr ""
+msgstr "친구에게 흥미로운 소식을 자연스럽게 공유하는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:631
 msgid "Fact-Check a Rumor"
-msgstr ""
+msgstr "소문 사실 확인"
 
 #: coglex/dynamic/content/classes.py:632
 msgid "Is That Actually True?"
-msgstr ""
+msgstr "그게 사실인가요?"
 
 #: coglex/dynamic/content/classes.py:633
 msgid "Evaluate the truth of a circulating rumor in conversation."
-msgstr ""
+msgstr "대화 중에 떠도는 소문의 진실성을 평가해 보세요."
 
 #: coglex/dynamic/content/classes.py:634
 msgid "Tech & Youth"
-msgstr ""
+msgstr "기술 및 청소년"
 
 #: coglex/dynamic/content/classes.py:635
 msgid "Screen Time Crisis?"
-msgstr ""
+msgstr "스크린타임 위기?"
 
 #: coglex/dynamic/content/classes.py:636
 msgid "Debate how modern technology is affecting children and teenagers."
-msgstr ""
+msgstr "현대 기술이 어린이와 청소년에게 어떤 영향을 미치는지 토론합니다."
 
 #: coglex/dynamic/content/classes.py:637
 msgid "School Experience"
-msgstr ""
+msgstr "학교 경험"
 
 #: coglex/dynamic/content/classes.py:638
 msgid "What Was It Like?"
-msgstr ""
+msgstr "어땠나요?"
 
 #: coglex/dynamic/content/classes.py:639
 msgid "Reflect on and share stories from your school or university years."
-msgstr ""
+msgstr "학교나 대학교 시절의 이야기를 되돌아보고 공유해 보세요."
 
 #: coglex/dynamic/content/classes.py:640
 msgid "Your Education System"
-msgstr ""
+msgstr "귀하의 교육 시스템"
 
 #: coglex/dynamic/content/classes.py:641
 msgid "How Does It Work?"
-msgstr ""
+msgstr "어떻게 작동하나요?"
 
 #: coglex/dynamic/content/classes.py:642
 msgid "Describe how education is structured in your home country."
-msgstr ""
+msgstr "귀하의 모국에서 교육이 어떻게 구성되어 있는지 설명하십시오."
 
 #: coglex/dynamic/content/classes.py:643
 msgid "Why Learn Languages?"
-msgstr ""
+msgstr "왜 언어를 배워야 할까요?"
 
 #: coglex/dynamic/content/classes.py:644
 msgid "Worth the Effort?"
-msgstr ""
+msgstr "노력할 가치가 있나요?"
 
 #: coglex/dynamic/content/classes.py:645
 msgid "Discuss the personal and professional value of being multilingual."
-msgstr ""
+msgstr "다국어 사용의 개인적, 직업적 가치에 대해 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:646
 msgid "Enroll Online"
-msgstr ""
+msgstr "온라인 등록"
 
 #: coglex/dynamic/content/classes.py:647
 msgid "Sign Up & Level Up"
-msgstr ""
+msgstr "가입 및 레벨업"
 
 #: coglex/dynamic/content/classes.py:648
 msgid "Discuss choosing and enrolling in an online learning course."
-msgstr ""
+msgstr "온라인 학습 과정 선택 및 등록에 대해 논의합니다."
 
 #: coglex/dynamic/content/classes.py:649
 msgid "Study Advice"
-msgstr ""
+msgstr "학습 조언"
 
 #: coglex/dynamic/content/classes.py:650
 msgid "How to Study Better"
-msgstr ""
+msgstr "더 나은 공부 방법"
 
 #: coglex/dynamic/content/classes.py:651
 msgid "Share proven study strategies with a student who is struggling."
-msgstr ""
+msgstr "어려움을 겪고 있는 학생과 입증된 학습 전략을 공유하세요."
 
 #: coglex/dynamic/content/classes.py:652
 msgid "My Best Teacher"
-msgstr ""
+msgstr "나의 최고의 선생님"
 
 #: coglex/dynamic/content/classes.py:653
 msgid "Who Made a Difference?"
-msgstr ""
+msgstr "누가 변화를 만들었는가?"
 
 #: coglex/dynamic/content/classes.py:654
 msgid "Describe an inspiring teacher and what made them exceptional."
-msgstr ""
+msgstr "영감을 주는 교사와 그 교사가 뛰어난 이유를 설명하십시오."
 
 #: coglex/dynamic/content/classes.py:655
 msgid "My Workout Routine"
-msgstr ""
+msgstr "나의 운동 루틴"
 
 #: coglex/dynamic/content/classes.py:656
 msgid "What's Your Training?"
-msgstr ""
+msgstr "당신의 훈련은 무엇입니까?"
 
 #: coglex/dynamic/content/classes.py:657
-msgid "Describe a detailed exercise routine including sets reps and scheduling."
+msgid ""
+"Describe a detailed exercise routine including sets reps and scheduling."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:658 coglex/templates/settings.html:285
@@ -2654,11 +2660,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:659
 msgid "Mind Matters"
-msgstr ""
+msgstr "마음이 중요하다"
 
 #: coglex/dynamic/content/classes.py:660
 msgid "Talk about stress anxiety and the ways you manage your mental health."
-msgstr ""
+msgstr "스트레스 불안과 정신 건강을 관리하는 방법에 대해 이야기하십시오."
 
 #: coglex/dynamic/content/classes.py:661
 msgid "Your Diet Choice"
@@ -2666,10 +2672,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:662
 msgid "What Do You Eat?"
-msgstr ""
+msgstr "당신은 무엇을 먹나요?"
 
 #: coglex/dynamic/content/classes.py:663
-msgid "Explain the principles and reasoning behind a specific dietary lifestyle."
+msgid ""
+"Explain the principles and reasoning behind a specific dietary lifestyle."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:664
@@ -2686,7 +2693,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:667
 msgid "Break a Bad Habit"
-msgstr ""
+msgstr "나쁜 습관을 버리세요"
 
 #: coglex/dynamic/content/classes.py:668
 msgid "How to Stop"
@@ -2705,7 +2712,8 @@ msgid "Keep Going!"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:672
-msgid "Discuss personal strategies for maintaining motivation in life and work."
+msgid ""
+"Discuss personal strategies for maintaining motivation in life and work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:673
@@ -2729,7 +2737,8 @@ msgid "What Do I Bring?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:678
-msgid "Discuss the rules and expectations around giving gifts in your culture."
+msgid ""
+"Discuss the rules and expectations around giving gifts in your culture."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:679
@@ -2798,8 +2807,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:696
 msgid ""
-"Diplomatically complain about a dish or service at a fine dining "
-"restaurant."
+"Diplomatically complain about a dish or service at a fine dining restaurant."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:697
@@ -2859,7 +2867,8 @@ msgid "Where Does It Go?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:711
-msgid "Share and compare practical strategies for cutting costs and saving more."
+msgid ""
+"Share and compare practical strategies for cutting costs and saving more."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:712
@@ -2925,7 +2934,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:727
 msgid "Dream House"
-msgstr ""
+msgstr "드림 하우스"
 
 #: coglex/dynamic/content/classes.py:728
 msgid "Your Perfect Home"
@@ -2941,7 +2950,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:731
 msgid "I Can't Sleep!"
-msgstr ""
+msgstr "잠이 안 와요!"
 
 #: coglex/dynamic/content/classes.py:732
 msgid "Roleplay formally complaining to your landlord about a noisy neighbor."
@@ -2949,11 +2958,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:733
 msgid "Buying a Home"
-msgstr ""
+msgstr "주택 구입"
 
 #: coglex/dynamic/content/classes.py:734 coglex/dynamic/content/classes.py:857
 msgid "Step by Step"
-msgstr ""
+msgstr "단계별"
 
 #: coglex/dynamic/content/classes.py:735
 msgid "Walk through the stages of purchasing a property in your country."
@@ -2969,7 +2978,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:738
 msgid "Share your aesthetic preferences and ideas for home décor."
-msgstr ""
+msgstr "홈 데코에 대한 미학적 선호도와 아이디어를 공유하세요."
 
 #: coglex/dynamic/content/classes.py:739
 msgid "Negotiate Rent"
@@ -2977,7 +2986,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:740
 msgid "Can You Go Lower?"
-msgstr ""
+msgstr "더 낮아질 수 있나요?"
 
 #: coglex/dynamic/content/classes.py:741
 msgid "Roleplay negotiating a lower rent price with a landlord."
@@ -3001,7 +3010,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:746
 msgid "Way Back When"
-msgstr ""
+msgstr "돌아왔을 때"
 
 #: coglex/dynamic/content/classes.py:747
 msgid "Narrate a specific and personal memory from your childhood."
@@ -3009,15 +3018,16 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:748
 msgid "Proudest Achievement"
-msgstr ""
+msgstr "가장 자랑스러운 성과"
 
 #: coglex/dynamic/content/classes.py:749
 msgid "Your Biggest Win"
-msgstr ""
+msgstr "당신의 가장 큰 승리"
 
 #: coglex/dynamic/content/classes.py:750
-msgid "Share and reflect on something you accomplished that made you truly proud."
-msgstr ""
+msgid ""
+"Share and reflect on something you accomplished that made you truly proud."
+msgstr "당신이 성취한 일 중 당신을 정말 자랑스럽게 만든 일을 공유하고 생각해 보십시오."
 
 #: coglex/dynamic/content/classes.py:751
 msgid "A Major Life Change"
@@ -3028,12 +3038,13 @@ msgid "Everything Changed"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:753
-msgid "Describe a significant life event that altered your path or perspective."
+msgid ""
+"Describe a significant life event that altered your path or perspective."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:754
 msgid "Where Were You When?"
-msgstr ""
+msgstr "당신은 언제 어디에 있었나요?"
 
 #: coglex/dynamic/content/classes.py:755
 msgid "A Shared Moment"
@@ -3041,15 +3052,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:756
 msgid "Describe your memory of a widely-known cultural or historical moment."
-msgstr ""
+msgstr "널리 알려진 문화적, 역사적 순간에 대한 기억을 기술해 보세요."
 
 #: coglex/dynamic/content/classes.py:757
 msgid "Past Mistakes"
-msgstr ""
+msgstr "과거의 실수"
 
 #: coglex/dynamic/content/classes.py:758
 msgid "What Would You Change?"
-msgstr ""
+msgstr "무엇을 바꾸시겠습니까?"
 
 #: coglex/dynamic/content/classes.py:759
 msgid "Reflect honestly on a past error and what you learned from it."
@@ -3073,7 +3084,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:764
 msgid "What's Wrong with It?"
-msgstr ""
+msgstr "무엇이 문제인가?"
 
 #: coglex/dynamic/content/classes.py:765
 msgid "Debate the problems with public transport in your city."
@@ -3148,7 +3159,8 @@ msgid "Why I Left"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:783
-msgid "Explain your reasoning for removing a social media app from your phone."
+msgid ""
+"Explain your reasoning for removing a social media app from your phone."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:784
@@ -3160,7 +3172,8 @@ msgid "Who's Watching You?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:786
-msgid "Discuss the risks of sharing personal data online and how to stay safe."
+msgid ""
+"Discuss the risks of sharing personal data online and how to stay safe."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:787
@@ -3292,7 +3305,8 @@ msgid "Explain Yourself"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:819
-msgid "Clearly explain your travel purpose and status to an immigration officer."
+msgid ""
+"Clearly explain your travel purpose and status to an immigration officer."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:820
@@ -3328,16 +3342,17 @@ msgid "Who Do I Ask?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:828
-msgid "Roleplay calling a public information hotline with a specific question."
-msgstr ""
+msgid ""
+"Roleplay calling a public information hotline with a specific question."
+msgstr "특정 질문이 있는 공공 정보 핫라인에 전화하는 역할극을 합니다."
 
 #: coglex/dynamic/content/classes.py:829
 msgid "Fill Out Official Forms"
-msgstr ""
+msgstr "공식 양식 작성"
 
 #: coglex/dynamic/content/classes.py:831
 msgid "Learn the vocabulary needed to complete a complex government form."
-msgstr ""
+msgstr "복잡한 정부 양식을 작성하는 데 필요한 어휘를 알아보세요."
 
 #: coglex/dynamic/content/classes.py:832
 msgid "Speak to the Manager"
@@ -3345,27 +3360,29 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:833
 msgid "Escalate Calmly"
-msgstr ""
+msgstr "침착하게 에스컬레이션"
 
 #: coglex/dynamic/content/classes.py:834
-msgid "Practice assertively escalating a complaint to a supervisor or manager."
+msgid ""
+"Practice assertively escalating a complaint to a supervisor or manager."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:835
 msgid "Win the Lottery"
-msgstr ""
+msgstr "복권 당첨"
 
 #: coglex/dynamic/content/classes.py:836
 msgid "How Would You Spend It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:837
-msgid "Discuss in detail what you would do if you suddenly became very wealthy."
+msgid ""
+"Discuss in detail what you would do if you suddenly became very wealthy."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:838
 msgid "Live Anywhere"
-msgstr ""
+msgstr "어디서나 라이브"
 
 #: coglex/dynamic/content/classes.py:839
 msgid "Your Ideal Country"
@@ -3377,38 +3394,41 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:841
 msgid "Alternate History"
-msgstr ""
+msgstr "대체 역사"
 
 #: coglex/dynamic/content/classes.py:842
 msgid "What If It Went Differently?"
-msgstr ""
+msgstr "다르게 진행된다면 어떨까요?"
 
 #: coglex/dynamic/content/classes.py:843
-msgid "Explore what might have happened if a key historical event had changed."
-msgstr ""
+msgid ""
+"Explore what might have happened if a key historical event had changed."
+msgstr "주요 역사적 사건이 바뀌었다면 어떤 일이 일어났을지 살펴보세요."
 
 #: coglex/dynamic/content/classes.py:844
 msgid "Change the Past"
-msgstr ""
+msgstr "과거를 바꾸다"
 
 #: coglex/dynamic/content/classes.py:845
 msgid "One Do-Over"
-msgstr ""
+msgstr "한 번의 재회"
 
 #: coglex/dynamic/content/classes.py:846
-msgid "Reflect on a single past choice you would change and explore the impact."
-msgstr ""
+msgid ""
+"Reflect on a single past choice you would change and explore the impact."
+msgstr "당신이 바꾸고 싶은 과거의 선택 하나를 되돌아보고 그 영향을 탐구해보세요."
 
 #: coglex/dynamic/content/classes.py:847
 msgid "Ethical Dilemma"
-msgstr ""
+msgstr "윤리적 딜레마"
 
 #: coglex/dynamic/content/classes.py:848
 msgid "The Right Thing to Do?"
-msgstr ""
+msgstr "옳은 일인가?"
 
 #: coglex/dynamic/content/classes.py:849
-msgid "Respond to a morally complex hypothetical scenario with your reasoning."
+msgid ""
+"Respond to a morally complex hypothetical scenario with your reasoning."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:850
@@ -3420,7 +3440,8 @@ msgid "What's Coming?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:852
-msgid "Speculate and debate what society and daily life will look like in 2075."
+msgid ""
+"Speculate and debate what society and daily life will look like in 2075."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:853
@@ -3432,7 +3453,8 @@ msgid "You Can't Miss It"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:855
-msgid "Describe a route using landmarks and distance rather than street names."
+msgid ""
+"Describe a route using landmarks and distance rather than street names."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:856
@@ -3471,14 +3493,15 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:865
 msgid "Ask for Advice"
-msgstr ""
+msgstr "조언을 구하세요"
 
 #: coglex/dynamic/content/classes.py:866
 msgid "I'm Torn"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:867
-msgid "Practice asking for and receiving advice on a genuinely tough decision."
+msgid ""
+"Practice asking for and receiving advice on a genuinely tough decision."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:868
@@ -3521,11 +3544,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:877
 msgid "Technology & AI"
-msgstr ""
+msgstr "기술 및 AI"
 
 #: coglex/dynamic/content/classes.py:878
 msgid "The Machine Age"
-msgstr ""
+msgstr "기계 시대"
 
 #: coglex/dynamic/content/classes.py:879
 msgid "Discuss the impact of emerging technology and AI on daily life."
@@ -3533,7 +3556,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:880
 msgid "Social Media Trends"
-msgstr ""
+msgstr "소셜 미디어 트렌드"
 
 #: coglex/dynamic/content/classes.py:881
 msgid "What's Everyone Talking About?"
@@ -3541,18 +3564,19 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:882
 msgid "Analyze a current social media trend and its cultural impact."
-msgstr ""
+msgstr "현재 소셜 미디어 트렌드와 문화적 영향을 분석합니다."
 
 #: coglex/dynamic/content/classes.py:883
 msgid "The Economy"
-msgstr ""
+msgstr "경제"
 
 #: coglex/dynamic/content/classes.py:884
 msgid "Money Makes the World Go Round"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:885
-msgid "Discuss basic economic concepts like inflation unemployment and growth."
+msgid ""
+"Discuss basic economic concepts like inflation unemployment and growth."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:886
@@ -3565,11 +3589,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:888
 msgid "Debate the role and impact of celebrity in modern society."
-msgstr ""
+msgstr "현대 사회에서 유명인의 역할과 영향력에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:889
 msgid "Express Skepticism"
-msgstr ""
+msgstr "회의론을 표현하다"
 
 #: coglex/dynamic/content/classes.py:890
 msgid "Are You Sure About That?"
@@ -3577,276 +3601,281 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:891
 msgid ""
-"Use precise language to cast doubt question claims or challenge "
-"assumptions."
-msgstr ""
+"Use precise language to cast doubt question claims or challenge assumptions."
+msgstr "의심스러운 질문을 제기하거나 가정에 이의를 제기하려면 정확한 언어를 사용하십시오."
 
 #: coglex/dynamic/content/classes.py:892
 msgid "Agree to Disagree"
-msgstr ""
+msgstr "동의하지 않음"
 
 #: coglex/dynamic/content/classes.py:893
 msgid "We'll Never Agree"
-msgstr ""
+msgstr "우리는 결코 동의하지 않을 것이다"
 
 #: coglex/dynamic/content/classes.py:894
-msgid "Navigate a conversation where both sides hold firmly to opposing views."
-msgstr ""
+msgid ""
+"Navigate a conversation where both sides hold firmly to opposing views."
+msgstr "양측이 서로 반대되는 견해를 확고히 고수하는 대화를 진행하십시오."
 
 #: coglex/dynamic/content/classes.py:895
 msgid "Stress & Anxiety"
-msgstr ""
+msgstr "스트레스와 불안"
 
 #: coglex/dynamic/content/classes.py:896
 msgid "Under Pressure"
-msgstr ""
+msgstr "압박감 속에서"
 
 #: coglex/dynamic/content/classes.py:897
 msgid "Articulate the causes and effects of stress and how you cope with it."
-msgstr ""
+msgstr "스트레스의 원인과 영향, 그리고 이에 대처하는 방법을 설명합니다."
 
 #: coglex/dynamic/content/classes.py:898
 msgid "Joy & Celebration"
-msgstr ""
+msgstr "기쁨과 축하"
 
 #: coglex/dynamic/content/classes.py:899
 msgid "What Makes You Happy?"
-msgstr ""
+msgstr "당신을 행복하게 만드는 것은 무엇입니까?"
 
 #: coglex/dynamic/content/classes.py:900
 msgid "Describe moments of deep joy and how you celebrate life's wins."
-msgstr ""
+msgstr "깊은 기쁨의 순간과 인생의 승리를 어떻게 축하하는지 설명하십시오."
 
 #: coglex/dynamic/content/classes.py:901
 msgid "Regret & What If"
-msgstr ""
+msgstr "후회 & 만약에"
 
 #: coglex/dynamic/content/classes.py:902
 msgid "The Road Not Taken"
-msgstr ""
+msgstr "가지 않은 길"
 
 #: coglex/dynamic/content/classes.py:903
-msgid "Reflect on regret and explore the psychology of counterfactual thinking."
-msgstr ""
+msgid ""
+"Reflect on regret and explore the psychology of counterfactual thinking."
+msgstr "후회에 대해 성찰하고 반사실적 사고의 심리학을 탐구해보세요."
 
 #: coglex/dynamic/content/classes.py:904
 msgid "Advice for a Friend"
-msgstr ""
+msgstr "친구를 위한 조언"
 
 #: coglex/dynamic/content/classes.py:905
 msgid "What Would You Tell Them?"
-msgstr ""
+msgstr "그들에게 무엇을 말하시겠습니까?"
 
 #: coglex/dynamic/content/classes.py:906
-msgid "Roleplay offering nuanced emotional support and advice to a close friend."
-msgstr ""
+msgid ""
+"Roleplay offering nuanced emotional support and advice to a close friend."
+msgstr "가까운 친구에게 미묘한 감정적 지원과 조언을 제공하는 역할극입니다."
 
 #: coglex/dynamic/content/classes.py:907
 msgid "Interpret a Dream"
-msgstr ""
+msgstr "꿈을 해석하다"
 
 #: coglex/dynamic/content/classes.py:908
 msgid "What Did It Mean?"
-msgstr ""
+msgstr "그것은 무엇을 의미하는가?"
 
 #: coglex/dynamic/content/classes.py:909
 msgid "Discuss and analyze what a dream might symbolically represent."
-msgstr ""
+msgstr "꿈이 상징적으로 무엇을 나타낼 수 있는지 토론하고 분석하십시오."
 
 #: coglex/dynamic/content/classes.py:910
 msgid "Emotion Across Cultures"
-msgstr ""
+msgstr "문화를 초월한 감정"
 
 #: coglex/dynamic/content/classes.py:911
 msgid "Do You Show It?"
-msgstr ""
+msgstr "보여주나요?"
 
 #: coglex/dynamic/content/classes.py:912
-msgid "Explore how different cultures express and interpret emotions differently."
-msgstr ""
+msgid ""
+"Explore how different cultures express and interpret emotions differently."
+msgstr "다양한 문화가 어떻게 감정을 다르게 표현하고 해석하는지 알아보세요."
 
 #: coglex/dynamic/content/classes.py:913
 msgid "The Art of Persuasion"
-msgstr ""
+msgstr "설득의 예술"
 
 #: coglex/dynamic/content/classes.py:914
 msgid "Change My Mind"
-msgstr ""
+msgstr "내 마음을 바꾸세요"
 
 #: coglex/dynamic/content/classes.py:915
 msgid "Practice using logic evidence and emotion to persuade someone."
-msgstr ""
+msgstr "누군가를 설득하기 위해 논리적인 증거와 감정을 사용하는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:916
 msgid "Sincere Apology"
-msgstr ""
+msgstr "진심어린 사과"
 
 #: coglex/dynamic/content/classes.py:917
 msgid "Making It Right"
-msgstr ""
+msgstr "올바르게 만들기"
 
 #: coglex/dynamic/content/classes.py:918
-msgid "Craft and deliver a genuine heartfelt apology in a difficult situation."
-msgstr ""
+msgid ""
+"Craft and deliver a genuine heartfelt apology in a difficult situation."
+msgstr "어려운 상황에서 진심 어린 사과를 작성하고 전달하십시오."
 
 #: coglex/dynamic/content/classes.py:919
 msgid "Discuss a Painting"
-msgstr ""
+msgstr "그림에 대해 토론하다"
 
 #: coglex/dynamic/content/classes.py:920
 msgid "What Do You See?"
-msgstr ""
+msgstr "당신은 무엇을 보는가?"
 
 #: coglex/dynamic/content/classes.py:921
 msgid ""
-"Interpret and discuss the meaning and emotion behind a piece of visual "
-"art."
-msgstr ""
+"Interpret and discuss the meaning and emotion behind a piece of visual art."
+msgstr "시각 예술 작품의 의미와 감정을 해석하고 토론합니다."
 
 #: coglex/dynamic/content/classes.py:922
 msgid "Country's History"
-msgstr ""
+msgstr "국가의 역사"
 
 #: coglex/dynamic/content/classes.py:923
 msgid "The Story of a Nation"
-msgstr ""
+msgstr "국가의 이야기"
 
 #: coglex/dynamic/content/classes.py:924
 msgid ""
-"Discuss the key historical events that shaped your target language "
-"country."
-msgstr ""
+"Discuss the key historical events that shaped your target language country."
+msgstr "대상 언어 국가를 형성한 주요 역사적 사건에 대해 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:925
 msgid "Literature Basics"
-msgstr ""
+msgstr "문학기초"
 
 #: coglex/dynamic/content/classes.py:926
 msgid "Great Books & Writers"
-msgstr ""
+msgstr "훌륭한 책과 작가"
 
 #: coglex/dynamic/content/classes.py:927
 msgid "Talk about significant works of literature from the target culture."
-msgstr ""
+msgstr "대상 문화의 중요한 문학 작품에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:928
 msgid "Architecture"
-msgstr ""
+msgstr "건축학"
 
 #: coglex/dynamic/content/classes.py:929
 msgid "Buildings Tell Stories"
-msgstr ""
+msgstr "건물이 이야기를 전하다"
 
 #: coglex/dynamic/content/classes.py:930
-msgid "Discuss notable architecture styles and what they reveal about a culture."
-msgstr ""
+msgid ""
+"Discuss notable architecture styles and what they reveal about a culture."
+msgstr "주목할만한 건축 스타일과 그것이 문화에 대해 무엇을 드러내는지 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:931
 msgid "Food Culture & History"
-msgstr ""
+msgstr "음식문화와 역사"
 
 #: coglex/dynamic/content/classes.py:932
 msgid "More Than Just a Meal"
-msgstr ""
+msgstr "단순한 식사 그 이상"
 
 #: coglex/dynamic/content/classes.py:933
 msgid "Explore the cultural and historical roots of a cuisine."
-msgstr ""
+msgstr "요리의 문화적, 역사적 뿌리를 탐구해 보세요."
 
 #: coglex/dynamic/content/classes.py:934
 msgid "Humor & Jokes"
-msgstr ""
+msgstr "유머와 농담"
 
 #: coglex/dynamic/content/classes.py:935
 msgid "Make Them Laugh"
-msgstr ""
+msgstr "웃게 만들어라"
 
 #: coglex/dynamic/content/classes.py:936
 msgid "Attempt to understand and tell jokes in your target language."
-msgstr ""
+msgstr "목표 언어로 농담을 이해하고 말하려고 노력하십시오."
 
 #: coglex/dynamic/content/classes.py:937
 msgid "Slang & Idioms"
-msgstr ""
+msgstr "속어 및 숙어"
 
 #: coglex/dynamic/content/classes.py:938
 msgid "Talk Like a Local"
-msgstr ""
+msgstr "현지인처럼 이야기하기"
 
 #: coglex/dynamic/content/classes.py:939
 msgid "Learn and use informal expressions idioms and slang naturally."
-msgstr ""
+msgstr "비격식적인 표현인 관용어와 속어를 자연스럽게 배우고 사용해보세요."
 
 #: coglex/dynamic/content/classes.py:940
 msgid "Stereotypes"
-msgstr ""
+msgstr "고정관념"
 
 #: coglex/dynamic/content/classes.py:941
 msgid "True or False?"
-msgstr ""
+msgstr "참인가 거짓인가?"
 
 #: coglex/dynamic/content/classes.py:942
 msgid "Challenge and discuss cultural stereotypes and where they come from."
-msgstr ""
+msgstr "문화적 고정관념과 그것이 어디서 왔는지에 대해 도전하고 토론합니다."
 
 #: coglex/dynamic/content/classes.py:943
 msgid "Lead a Project Meeting"
-msgstr ""
+msgstr "프로젝트 회의 이끌기"
 
 #: coglex/dynamic/content/classes.py:944
 msgid "You're Running It"
-msgstr ""
+msgstr "당신은 그것을 실행하고 있습니다"
 
 #: coglex/dynamic/content/classes.py:945
 msgid "Practice leading a team update meeting with clarity and confidence."
-msgstr ""
+msgstr "명확하고 자신감 있게 팀 업데이트 회의를 이끄는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:946
 msgid "Pitch a New Idea"
-msgstr ""
+msgstr "새로운 아이디어 제시"
 
 #: coglex/dynamic/content/classes.py:947
 msgid "Sell the Vision"
-msgstr ""
+msgstr "비전을 팔아라"
 
 #: coglex/dynamic/content/classes.py:948
 msgid "Persuade stakeholders to buy into a new and unproven concept."
-msgstr ""
+msgstr "새롭고 입증되지 않은 개념을 받아들이도록 이해관계자를 설득합니다."
 
 #: coglex/dynamic/content/classes.py:949
 msgid "Give Constructive Feedback"
-msgstr ""
+msgstr "건설적인 피드백 제공"
 
 #: coglex/dynamic/content/classes.py:950
 msgid "Say It Without Hurting"
-msgstr ""
+msgstr "상처받지 않고 말하세요"
 
 #: coglex/dynamic/content/classes.py:951
-msgid "Deliver performance feedback that is honest but respectful and helpful."
-msgstr ""
+msgid ""
+"Deliver performance feedback that is honest but respectful and helpful."
+msgstr "정직하지만 정중하고 도움이 되는 성과 피드백을 제공하세요."
 
 #: coglex/dynamic/content/classes.py:952
 msgid "Defend Your Decision"
-msgstr ""
+msgstr "당신의 결정을 지켜라"
 
 #: coglex/dynamic/content/classes.py:953
 msgid "Stand Your Ground"
-msgstr ""
+msgstr "당신의 입장을 고수하세요"
 
 #: coglex/dynamic/content/classes.py:954
 msgid "Justify a professional decision you made to a skeptical colleague."
-msgstr ""
+msgstr "회의적인 동료에게 당신이 내린 전문적인 결정을 정당화하십시오."
 
 #: coglex/dynamic/content/classes.py:955
 msgid "Workplace Conflict"
-msgstr ""
+msgstr "직장 갈등"
 
 #: coglex/dynamic/content/classes.py:956
 msgid "Manage the Drama"
-msgstr ""
+msgstr "드라마를 관리하다"
 
 #: coglex/dynamic/content/classes.py:957
-msgid "Address and defuse workplace tension or rumor-spreading professionally."
+msgid ""
+"Address and defuse workplace tension or rumor-spreading professionally."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:958
@@ -3855,10 +3884,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:959
 msgid "Are You Okay at Work?"
-msgstr ""
+msgstr "직장 괜찮으세요?"
 
 #: coglex/dynamic/content/classes.py:960
-msgid "Have an honest conversation about overwork stress and boundaries at work."
+msgid ""
+"Have an honest conversation about overwork stress and boundaries at work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:961
@@ -3911,7 +3941,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:974
 msgid "That's Not What You Promised"
-msgstr ""
+msgstr "그건 네가 약속한 게 아니야"
 
 #: coglex/dynamic/content/classes.py:975
 msgid "Call out misleading marketing claims confidently and articulately."
@@ -3947,7 +3977,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:983
 msgid "Worth the Premium?"
-msgstr ""
+msgstr "프리미엄의 가치가 있나요?"
 
 #: coglex/dynamic/content/classes.py:984
 msgid "Debate whether paying more for a brand name is ever actually worth it."
@@ -3959,10 +3989,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:986
 msgid "Creepy or Clever?"
-msgstr ""
+msgstr "소름끼치는가 아니면 영리한가?"
 
 #: coglex/dynamic/content/classes.py:987
-msgid "Examine the ethical implications of data-driven personalized advertising."
+msgid ""
+"Examine the ethical implications of data-driven personalized advertising."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:988
@@ -3971,7 +4002,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:989
 msgid "Let Me Out"
-msgstr ""
+msgstr "렛미아웃"
 
 #: coglex/dynamic/content/classes.py:990
 msgid "Roleplay the frustrating process of canceling a subscription by phone."
@@ -4005,7 +4036,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:997
 msgid "Mass Tourism Debate"
-msgstr ""
+msgstr "대중 관광 논쟁"
 
 #: coglex/dynamic/content/classes.py:998
 msgid "Too Many Tourists?"
@@ -4052,7 +4083,8 @@ msgid "Who Gets the Real Experience?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1008
-msgid "Compare the experience of living in a country as an expat versus a local."
+msgid ""
+"Compare the experience of living in a country as an expat versus a local."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1009
@@ -4083,7 +4115,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1015
 msgid "Local Government Policies"
-msgstr ""
+msgstr "지방정부 정책"
 
 #: coglex/dynamic/content/classes.py:1016
 msgid "Who's Running This City?"
@@ -4102,7 +4134,8 @@ msgid "Rich and Poor"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1020
-msgid "Analyze the growing economic inequality between different social groups."
+msgid ""
+"Analyze the growing economic inequality between different social groups."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1021
@@ -4127,8 +4160,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1026
 msgid ""
-"Discuss the role effectiveness and limits of protest in a modern "
-"democracy."
+"Discuss the role effectiveness and limits of protest in a modern democracy."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1027
@@ -4165,7 +4197,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1035
 msgid "Discuss fundamental civil rights and where they are threatened today."
-msgstr ""
+msgstr "기본적인 시민권과 오늘날 그것이 위협받고 있는 부분에 대해 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:1036
 msgid "If I Were Mayor"
@@ -4177,8 +4209,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1038
 msgid ""
-"Propose your agenda as a hypothetical city mayor solving real local "
-"issues."
+"Propose your agenda as a hypothetical city mayor solving real local issues."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1039
@@ -4191,11 +4222,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1041
 msgid "Analyze a news article or report to identify its underlying bias."
-msgstr ""
+msgstr "뉴스 기사나 보고서를 분석하여 근본적인 편견을 파악하세요."
 
 #: coglex/dynamic/content/classes.py:1042
 msgid "Movie Plot Holes"
-msgstr ""
+msgstr "영화 줄거리 구멍"
 
 #: coglex/dynamic/content/classes.py:1043
 msgid "That Doesn't Make Sense!"
@@ -4207,105 +4238,105 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1045
 msgid "Reality TV Ethics"
-msgstr ""
+msgstr "리얼리티 TV 윤리"
 
 #: coglex/dynamic/content/classes.py:1046
 msgid "Is It Real?"
-msgstr ""
+msgstr "진짜인가요?"
 
 #: coglex/dynamic/content/classes.py:1047
 msgid ""
-"Debate whether reality television is exploitative or harmless "
-"entertainment."
-msgstr ""
+"Debate whether reality television is exploitative or harmless entertainment."
+msgstr "리얼리티 TV가 착취적인 오락인지 아니면 무해한 오락인지 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:1048
 msgid "Cancel Culture"
-msgstr ""
+msgstr "문화 취소"
 
 #: coglex/dynamic/content/classes.py:1049
 msgid "Gone Too Far?"
-msgstr ""
+msgstr "너무 멀리 갔나요?"
 
 #: coglex/dynamic/content/classes.py:1050
 msgid ""
-"Discuss the phenomenon of public cancellation and its cultural "
-"implications."
-msgstr ""
+"Discuss the phenomenon of public cancellation and its cultural implications."
+msgstr "공공 취소 현상과 문화적 의미에 대해 토론합니다."
 
 #: coglex/dynamic/content/classes.py:1051
 msgid "Review a Controversial Text"
-msgstr ""
+msgstr "논란의 여지가 있는 텍스트 검토"
 
 #: coglex/dynamic/content/classes.py:1052
 msgid "Worth Reading?"
-msgstr ""
+msgstr "읽어볼 가치가 있나요?"
 
 #: coglex/dynamic/content/classes.py:1053
-msgid "Critically evaluate a controversial piece of writing or journalistic work."
-msgstr ""
+msgid ""
+"Critically evaluate a controversial piece of writing or journalistic work."
+msgstr "논쟁의 여지가 있는 글이나 저널리즘 작품을 비판적으로 평가합니다."
 
 #: coglex/dynamic/content/classes.py:1054
 msgid "The Clickbait Trap"
-msgstr ""
+msgstr "클릭베이트 함정"
 
 #: coglex/dynamic/content/classes.py:1055
 msgid "Why Do We Click?"
-msgstr ""
+msgstr "우리는 왜 클릭하는가?"
 
 #: coglex/dynamic/content/classes.py:1056
 msgid "Break down the psychological tricks used by clickbait headlines."
-msgstr ""
+msgstr "클릭베이트 헤드라인이 사용하는 심리적 속임수를 분석해 보세요."
 
 #: coglex/dynamic/content/classes.py:1057
 msgid "Decline of Journalism"
-msgstr ""
+msgstr "저널리즘의 쇠퇴"
 
 #: coglex/dynamic/content/classes.py:1058
 msgid "Is Real News Dead?"
-msgstr ""
+msgstr "리얼뉴스는 죽었는가?"
 
 #: coglex/dynamic/content/classes.py:1059
-msgid "Debate the causes and consequences of declining traditional journalism."
-msgstr ""
+msgid ""
+"Debate the causes and consequences of declining traditional journalism."
+msgstr "전통적인 저널리즘의 쇠퇴의 원인과 결과에 대해 토론합니다."
 
 #: coglex/dynamic/content/classes.py:1060
 msgid "Explain a Documentary"
-msgstr ""
+msgstr "다큐멘터리를 설명하다"
 
 #: coglex/dynamic/content/classes.py:1061
 msgid "What Was the Point?"
-msgstr ""
+msgstr "요점은 무엇이었나요?"
 
 #: coglex/dynamic/content/classes.py:1062
 msgid "Give a nuanced analysis of a complex documentary you recently watched."
-msgstr ""
+msgstr "최근에 시청한 복잡한 다큐멘터리에 대해 미묘한 분석을 해보세요."
 
 #: coglex/dynamic/content/classes.py:1063
 msgid "Holistic vs. Modern Medicine"
-msgstr ""
+msgstr "전체론적 의학과 현대 의학"
 
 #: coglex/dynamic/content/classes.py:1064
 msgid "Which Do You Trust?"
-msgstr ""
+msgstr "당신은 어느 것을 신뢰합니까?"
 
 #: coglex/dynamic/content/classes.py:1065
 msgid ""
 "Debate the merits of alternative medicine versus conventional medical "
 "science."
-msgstr ""
+msgstr "대체의학과 전통의학의 장점에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:1066
 msgid "Beauty Standards"
-msgstr ""
+msgstr "아름다움의 기준"
 
 #: coglex/dynamic/content/classes.py:1067
 msgid "Who Decides What's Beautiful?"
-msgstr ""
+msgstr "아름다운 것은 누가 결정하는가?"
 
 #: coglex/dynamic/content/classes.py:1068
 msgid "Examine the societal pressure around appearance and beauty ideals."
-msgstr ""
+msgstr "외모와 아름다움에 대한 이상에 대한 사회적 압력을 조사해 보세요."
 
 #: coglex/dynamic/content/classes.py:1069
 msgid "Productivity Obsession"
@@ -4313,13 +4344,12 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1070
 msgid "Are We Too Busy?"
-msgstr ""
+msgstr "우리가 너무 바빠요?"
 
 #: coglex/dynamic/content/classes.py:1071
 msgid ""
-"Critically discuss our cultural obsession with output efficiency and "
-"hustle."
-msgstr ""
+"Critically discuss our cultural obsession with output efficiency and hustle."
+msgstr "출력 효율성과 허슬에 대한 우리의 문화적 집착을 비판적으로 논의하십시오."
 
 #: coglex/dynamic/content/classes.py:1072
 msgid "The Diet Industry"
@@ -4330,7 +4360,8 @@ msgid "Selling Insecurity?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1074
-msgid "Examine the ethics and impact of the multi-billion dollar diet industry."
+msgid ""
+"Examine the ethics and impact of the multi-billion dollar diet industry."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1075
@@ -4351,12 +4382,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1079
 msgid "Describe What's Wrong"
-msgstr ""
+msgstr "무엇이 잘못되었는지 설명하세요."
 
 #: coglex/dynamic/content/classes.py:1080
 msgid ""
-"Practice communicating a complex long-term health condition to a "
-"specialist."
+"Practice communicating a complex long-term health condition to a specialist."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1081
@@ -4369,8 +4399,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1083
 msgid ""
-"Analyze the neurological and psychological effects of excessive screen "
-"use."
+"Analyze the neurological and psychological effects of excessive screen use."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1084
@@ -4394,7 +4423,8 @@ msgid "This Is My Limit"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1089
-msgid "Practice assertively communicating personal boundaries to close family."
+msgid ""
+"Practice assertively communicating personal boundaries to close family."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1090
@@ -4407,8 +4437,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1092
 msgid ""
-"Roleplay a difficult conversation confronting a friend over a real "
-"betrayal."
+"Roleplay a difficult conversation confronting a friend over a real betrayal."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1093
@@ -4433,18 +4462,19 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1098
 msgid "Practice de-escalating a heated emotional argument constructively."
-msgstr ""
+msgstr "열띤 감정적 논쟁을 건설적으로 완화하는 연습을 하십시오."
 
 #: coglex/dynamic/content/classes.py:1099
 msgid "Toxic Positivity"
-msgstr ""
+msgstr "독성 양성"
 
 #: coglex/dynamic/content/classes.py:1100
 msgid "Not Everything Is Fine"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1101
-msgid "Examine how relentless positivity can invalidate genuine emotional pain."
+msgid ""
+"Examine how relentless positivity can invalidate genuine emotional pain."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1102
@@ -4456,7 +4486,8 @@ msgid "I Really Got That Wrong"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1104
-msgid "Craft a sincere and specific apology for a serious interpersonal mistake."
+msgid ""
+"Craft a sincere and specific apology for a serious interpersonal mistake."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1105
@@ -4478,7 +4509,8 @@ msgid "Can We Get Past This?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1110
-msgid "Discuss what it takes to genuinely rebuild trust after a major mistake."
+msgid ""
+"Discuss what it takes to genuinely rebuild trust after a major mistake."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1111
@@ -4487,22 +4519,23 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1112
 msgid "Should We Be Worried?"
-msgstr ""
+msgstr "걱정해야 하는가?"
 
 #: coglex/dynamic/content/classes.py:1113
 msgid "Debate the moral implications of artificial intelligence on humanity."
-msgstr ""
+msgstr "인공지능이 인류에 미치는 도덕적 영향에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:1114
 msgid "Data Privacy"
-msgstr ""
+msgstr "데이터 프라이버시"
 
 #: coglex/dynamic/content/classes.py:1115
 msgid "Who's Tracking You?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1116
-msgid "Examine the trade-off between digital convenience and personal privacy."
+msgid ""
+"Examine the trade-off between digital convenience and personal privacy."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1117
@@ -4511,7 +4544,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1118
 msgid "The End of Physical Money?"
-msgstr ""
+msgstr "실물 화폐의 종말?"
 
 #: coglex/dynamic/content/classes.py:1119
 msgid "Debate the benefits and risks of moving to a fully cashless economy."
@@ -4519,7 +4552,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1120
 msgid "Human Augmentation"
-msgstr ""
+msgstr "인간 증강"
 
 #: coglex/dynamic/content/classes.py:1121
 msgid "Upgrade Yourself"
@@ -4527,8 +4560,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1122
 msgid ""
-"Discuss the ethical and social implications of enhancing the human body "
-"with tech."
+"Discuss the ethical and social implications of enhancing the human body with"
+" tech."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1123
@@ -4537,13 +4570,13 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1124
 msgid "Explore or Fix Home First?"
-msgstr ""
+msgstr "집을 먼저 탐색하거나 수리하시겠습니까?"
 
 #: coglex/dynamic/content/classes.py:1125
 msgid ""
 "Debate whether space exploration is a priority while Earth has so many "
 "problems."
-msgstr ""
+msgstr "지구에는 문제가 너무 많은데 우주 탐사가 우선순위인지 토론하세요."
 
 #: coglex/dynamic/content/classes.py:1126
 msgid "The Gig Economy"
@@ -4551,11 +4584,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1127
 msgid "Flexible or Exploitative?"
-msgstr ""
+msgstr "유연한가 아니면 착취적인가?"
 
 #: coglex/dynamic/content/classes.py:1128
 msgid "Weigh the freedom versus the instability of gig-based work models."
-msgstr ""
+msgstr "공연 기반 작업 모델의 자유와 불안정성을 비교해보세요."
 
 #: coglex/dynamic/content/classes.py:1129
 msgid "VR & Human Connection"
@@ -4569,11 +4602,11 @@ msgstr ""
 msgid ""
 "Explore whether virtual reality can replace or enhance real human "
 "connection."
-msgstr ""
+msgstr "가상 현실이 실제 인간 관계를 대체하거나 강화할 수 있는지 살펴보세요."
 
 #: coglex/dynamic/content/classes.py:1132
 msgid "Society in 2050"
-msgstr ""
+msgstr "2050년의 사회"
 
 #: coglex/dynamic/content/classes.py:1133
 msgid "What's Coming Next?"
@@ -4581,79 +4614,81 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1134
 msgid "Speculate on what human society will look like in just 25 years."
-msgstr ""
+msgstr "단 25년 후에 인간 사회가 어떤 모습일지 추측해 보세요."
 
 #: coglex/dynamic/content/classes.py:1135
 msgid "Build Suspense"
-msgstr ""
+msgstr "서스펜스 구축"
 
 #: coglex/dynamic/content/classes.py:1136
 msgid "Keep Them Hooked"
-msgstr ""
+msgstr "계속해서 관심을 가지세요"
 
 #: coglex/dynamic/content/classes.py:1137
 msgid ""
 "Practice using narrative techniques to build tension and keep a listener "
 "engaged."
-msgstr ""
+msgstr "긴장감을 조성하고 청취자의 참여를 유지하기 위해 내러티브 기법을 사용하는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:1138
 msgid "Unfortunate Coincidences"
-msgstr ""
+msgstr "불행한 우연의 일치"
 
 #: coglex/dynamic/content/classes.py:1139
 msgid "When Everything Goes Wrong"
-msgstr ""
+msgstr "모든 것이 잘못될 때"
 
 #: coglex/dynamic/content/classes.py:1140
-msgid "Tell a story where one bad thing led to another in a chain of misfortune."
-msgstr ""
+msgid ""
+"Tell a story where one bad thing led to another in a chain of misfortune."
+msgstr "하나의 나쁜 일이 또 다른 불행의 연속으로 이어진 이야기를 들려주세요."
 
 #: coglex/dynamic/content/classes.py:1141
 msgid "A Bizarre Stranger"
-msgstr ""
+msgstr "기괴한 낯선 사람"
 
 #: coglex/dynamic/content/classes.py:1142
 msgid "You Won't Believe Who I Met"
-msgstr ""
+msgstr "내가 누구를 만났는지 당신은 믿지 못할 것이다"
 
 #: coglex/dynamic/content/classes.py:1143
-msgid "Narrate a memorable strange or surreal encounter with an unusual person."
-msgstr ""
+msgid ""
+"Narrate a memorable strange or surreal encounter with an unusual person."
+msgstr "특이한 사람과의 기억에 남는 이상하거나 초현실적인 만남을 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:1144
 msgid "Changed Beliefs"
-msgstr ""
+msgstr "변화된 신념"
 
 #: coglex/dynamic/content/classes.py:1145
 msgid "The Day My Mind Changed"
-msgstr ""
+msgstr "내 마음이 변한 날"
 
 #: coglex/dynamic/content/classes.py:1146
 msgid ""
 "Describe the experience and moment that fundamentally shifted your "
 "worldview."
-msgstr ""
+msgstr "당신의 세계관을 근본적으로 변화시킨 경험과 순간을 설명하십시오."
 
 #: coglex/dynamic/content/classes.py:1147
 msgid "A Moment of Realization"
-msgstr ""
+msgstr "깨달음의 순간"
 
 #: coglex/dynamic/content/classes.py:1148
 msgid "Everything Clicked"
-msgstr ""
+msgstr "클릭한 모든 것"
 
 #: coglex/dynamic/content/classes.py:1149
 msgid "Narrate the moment something became deeply clear to you."
-msgstr ""
+msgstr "당신에게 무엇인가가 깊이 분명해진 순간을 이야기해 보세요."
 
 #: coglex/dynamic/content/classes.py:1150
 msgid "Childhood Nostalgia"
-msgstr ""
+msgstr "어린 시절의 향수"
 
 #: coglex/dynamic/content/classes.py:1151
 msgid "Remember When"
-msgstr ""
+msgstr "언제 기억하세요"
 
 #: coglex/dynamic/content/classes.py:1152
 msgid "Bring a specific childhood memory to life with rich sensory detail."
@@ -4665,15 +4700,16 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1154
 msgid "Did That Really Happen?"
-msgstr ""
+msgstr "정말 그런 일이 일어났나요?"
 
 #: coglex/dynamic/content/classes.py:1155
-msgid "Tell a gripping ghost story or local urban legend with dramatic effect."
+msgid ""
+"Tell a gripping ghost story or local urban legend with dramatic effect."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1156
 msgid "Comic Exaggeration"
-msgstr ""
+msgstr "코믹한 과장"
 
 #: coglex/dynamic/content/classes.py:1157
 msgid "Make the Boring Funny"
@@ -4681,8 +4717,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1158
 msgid ""
-"Take a completely ordinary event and retell it with hilarious "
-"exaggeration."
+"Take a completely ordinary event and retell it with hilarious exaggeration."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1159
@@ -4706,7 +4741,8 @@ msgid "Why Does That Law Exist?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1164
-msgid "Articulate the reasoning behind a law that many people find questionable."
+msgid ""
+"Articulate the reasoning behind a law that many people find questionable."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1165
@@ -4737,7 +4773,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1171
 msgid "Fight a Traffic Ticket"
-msgstr ""
+msgstr "교통 위반 딱지와 싸워라"
 
 #: coglex/dynamic/content/classes.py:1172
 msgid "Your Honor I Object"
@@ -4757,7 +4793,8 @@ msgid "Where's the Line?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1176
-msgid "Debate where the boundary between free expression and harmful speech lies."
+msgid ""
+"Debate where the boundary between free expression and harmful speech lies."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1177
@@ -4769,7 +4806,8 @@ msgid "Do You Really Own It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1179
-msgid "Question whether consumers truly own the digital content they purchase."
+msgid ""
+"Question whether consumers truly own the digital content they purchase."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1180
@@ -4796,98 +4834,99 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1185
 msgid "Explore how our emotions and psychology shape our financial decisions."
-msgstr ""
+msgstr "우리의 감정과 심리가 재무 결정에 어떻게 영향을 미치는지 알아보세요."
 
 #: coglex/dynamic/content/classes.py:1186
 msgid "Stock Market Basics"
-msgstr ""
+msgstr "주식시장의 기초"
 
 #: coglex/dynamic/content/classes.py:1187
 msgid "Stocks for Beginners"
-msgstr ""
+msgstr "초보자를 위한 주식"
 
 #: coglex/dynamic/content/classes.py:1188
 msgid "Explain how the stock market works to someone who has never invested."
-msgstr ""
+msgstr "투자를 해본 적이 없는 사람에게 주식 시장이 어떻게 돌아가는지 설명해보세요."
 
 #: coglex/dynamic/content/classes.py:1189
 msgid "Rent vs. Buy"
-msgstr ""
+msgstr "임대 vs 구매"
 
 #: coglex/dynamic/content/classes.py:1190
 msgid "Which Makes More Sense?"
-msgstr ""
+msgstr "어느 것이 더 합리적입니까?"
 
 #: coglex/dynamic/content/classes.py:1191
 msgid ""
-"Debate the long-term financial and lifestyle trade-offs of renting versus"
-" owning."
-msgstr ""
+"Debate the long-term financial and lifestyle trade-offs of renting versus "
+"owning."
+msgstr "임대와 소유의 장기적인 재정 및 라이프 스타일 균형에 대해 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:1192
 msgid "Ethics of Wealth"
-msgstr ""
+msgstr "부의 윤리"
 
 #: coglex/dynamic/content/classes.py:1193
 msgid "Is It Okay to Be Rich?"
-msgstr ""
+msgstr "부자가 되어도 괜찮을까?"
 
 #: coglex/dynamic/content/classes.py:1194
 msgid ""
-"Explore the moral questions around accumulation and use of personal "
-"wealth."
-msgstr ""
+"Explore the moral questions around accumulation and use of personal wealth."
+msgstr "개인 부의 축적과 사용에 관한 도덕적 질문을 탐구합니다."
 
 #: coglex/dynamic/content/classes.py:1195
 msgid "Financial Risk & Insurance"
-msgstr ""
+msgstr "금융 위험 및 보험"
 
 #: coglex/dynamic/content/classes.py:1196
 msgid "Protect Yourself"
-msgstr ""
+msgstr "자신을 보호하세요"
 
 #: coglex/dynamic/content/classes.py:1197
-msgid "Discuss how insurance and risk management protect your financial future."
-msgstr ""
+msgid ""
+"Discuss how insurance and risk management protect your financial future."
+msgstr "보험과 위험 관리가 귀하의 재정적 미래를 어떻게 보호하는지 논의하십시오."
 
 #: coglex/dynamic/content/classes.py:1198
 msgid "How Scams Work"
-msgstr ""
+msgstr "사기의 작동 방식"
 
 #: coglex/dynamic/content/classes.py:1199
 msgid "Don't Get Fooled"
-msgstr ""
+msgstr "속지 마세요"
 
 #: coglex/dynamic/content/classes.py:1200
 msgid ""
-"Explain the mechanics of a financial scam so others can recognize and "
-"avoid it."
-msgstr ""
+"Explain the mechanics of a financial scam so others can recognize and avoid "
+"it."
+msgstr "다른 사람들이 이를 인식하고 피할 수 있도록 금융 사기의 메커니즘을 설명합니다."
 
 #: coglex/dynamic/content/classes.py:1201
 msgid "Universal Basic Income"
-msgstr ""
+msgstr "보편적 기본소득"
 
 #: coglex/dynamic/content/classes.py:1202
 msgid "Free Money for Everyone?"
-msgstr ""
+msgstr "모두를 위한 무료 돈?"
 
 #: coglex/dynamic/content/classes.py:1203
 msgid ""
 "Debate the feasibility and ethics of giving every citizen a guaranteed "
 "income."
-msgstr ""
+msgstr "모든 시민에게 보장된 소득을 제공하는 것의 타당성과 윤리성에 대해 토론하십시오."
 
 #: coglex/dynamic/content/classes.py:1204
 msgid "Retirement Planning"
-msgstr ""
+msgstr "은퇴 계획"
 
 #: coglex/dynamic/content/classes.py:1205
 msgid "The Long Game"
-msgstr ""
+msgstr "긴 게임"
 
 #: coglex/dynamic/content/classes.py:1206
-msgid "Discuss strategies for building financial security for the distant future."
+msgid ""
+"Discuss strategies for building financial security for the distant future."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1207
@@ -4900,11 +4939,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1209
 msgid "Debate how much of success comes from personal effort versus fortune."
-msgstr ""
+msgstr "얼마나 많은 성공이 개인적인 노력과 행운에서 비롯되는지 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:1210
 msgid "Witness History"
-msgstr ""
+msgstr "증인의 역사"
 
 #: coglex/dynamic/content/classes.py:1211
 msgid "Which Moment?"
@@ -4930,7 +4969,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1216
 msgid "The Trolley Problem"
-msgstr ""
+msgstr "트롤리 문제"
 
 #: coglex/dynamic/content/classes.py:1217
 msgid "What Would You Do?"
@@ -4944,51 +4983,55 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1219
 msgid "What Makes Life Meaningful?"
-msgstr ""
+msgstr "인생을 의미있게 만드는 것은 무엇입니까?"
 
 #: coglex/dynamic/content/classes.py:1220
 msgid "What's the Point?"
-msgstr ""
+msgstr "요점은 무엇입니까?"
 
 #: coglex/dynamic/content/classes.py:1221
-msgid "Explore different philosophical answers to the question of life's purpose."
-msgstr ""
+msgid ""
+"Explore different philosophical answers to the question of life's purpose."
+msgstr "삶의 목적에 관한 질문에 대한 다양한 철학적 답변을 살펴보세요."
 
 #: coglex/dynamic/content/classes.py:1222
 msgid "Erase a Memory"
-msgstr ""
+msgstr "기억을 지우다"
 
 #: coglex/dynamic/content/classes.py:1223
 msgid "Would You Do It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1224
-msgid "Debate the ethical and personal consequences of removing a painful memory."
+msgid ""
+"Debate the ethical and personal consequences of removing a painful memory."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1225
 msgid "Subjective Truth"
-msgstr ""
+msgstr "주관적인 진실"
 
 #: coglex/dynamic/content/classes.py:1226
 msgid "Is Anything Objective?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1227
-msgid "Explore the idea that truth can differ meaningfully between individuals."
-msgstr ""
+msgid ""
+"Explore the idea that truth can differ meaningfully between individuals."
+msgstr "진실은 개인마다 의미 있게 다를 수 있다는 생각을 탐구해 보세요."
 
 #: coglex/dynamic/content/classes.py:1228
 msgid "The Butterfly Effect"
-msgstr ""
+msgstr "나비효과"
 
 #: coglex/dynamic/content/classes.py:1229
 msgid "One Small Choice"
-msgstr ""
+msgstr "하나의 작은 선택"
 
 #: coglex/dynamic/content/classes.py:1230
-msgid "Trace how a tiny past decision led to major unexpected life consequences."
-msgstr ""
+msgid ""
+"Trace how a tiny past decision led to major unexpected life consequences."
+msgstr "과거의 작은 결정이 어떻게 삶에 예상치 못한 큰 결과를 가져왔는지 추적해 보세요."
 
 #: coglex/dynamic/content/classes.py:1231
 msgid "Call Out a Friend"
@@ -4996,87 +5039,87 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1232
 msgid "Say the Hard Thing"
-msgstr ""
+msgstr "어려운 점을 말해보세요"
 
 #: coglex/dynamic/content/classes.py:1233
 msgid ""
-"Practice delivering direct honest feedback to a friend who has acted "
-"badly."
-msgstr ""
+"Practice delivering direct honest feedback to a friend who has acted badly."
+msgstr "나쁜 행동을 한 친구에게 직접적이고 솔직한 피드백을 전달하는 연습을 해보세요."
 
 #: coglex/dynamic/content/classes.py:1234
 msgid "Interrupt Politely"
-msgstr ""
+msgstr "정중하게 중단"
 
 #: coglex/dynamic/content/classes.py:1235
 msgid "Excuse Me But"
-msgstr ""
+msgstr "실례합니다만"
 
 #: coglex/dynamic/content/classes.py:1236
 msgid ""
 "Learn to gracefully cut into a conversation without being rude or "
 "dismissive."
-msgstr ""
+msgstr "무례하거나 무시하지 않고 우아하게 대화에 끼어드는 방법을 배우십시오."
 
 #: coglex/dynamic/content/classes.py:1237
 msgid "Handle Nosiness"
-msgstr ""
+msgstr "소음 처리"
 
 #: coglex/dynamic/content/classes.py:1238
 msgid "Mind Your Business"
-msgstr ""
+msgstr "귀하의 비즈니스에 주의하세요"
 
 #: coglex/dynamic/content/classes.py:1239
 msgid "Politely but firmly deflect intrusive and overly personal questions."
-msgstr ""
+msgstr "거슬리고 지나치게 개인적인 질문을 정중하지만 단호하게 피하십시오."
 
 #: coglex/dynamic/content/classes.py:1240
 msgid "Deliver Bad News"
-msgstr ""
+msgstr "나쁜 소식을 전하다"
 
 #: coglex/dynamic/content/classes.py:1241
 msgid "Breaking It Gently"
-msgstr ""
+msgstr "부드럽게 깨기"
 
 #: coglex/dynamic/content/classes.py:1242
 msgid "Share difficult news with compassion clarity and appropriate care."
-msgstr ""
+msgstr "연민의 명확성과 적절한 보살핌으로 어려운 소식을 공유하십시오."
 
 #: coglex/dynamic/content/classes.py:1243
 msgid "Respond to Accusation"
-msgstr ""
+msgstr "비난에 대응"
 
 #: coglex/dynamic/content/classes.py:1244
 msgid "I Didn't Do That"
-msgstr ""
+msgstr "나는 그런 일을 하지 않았다"
 
 #: coglex/dynamic/content/classes.py:1245
 msgid "Defend yourself calmly and clearly against an incorrect accusation."
-msgstr ""
+msgstr "잘못된 비난에 대해 침착하고 명확하게 자신을 방어하십시오."
 
 #: coglex/dynamic/content/classes.py:1246
 msgid "Exit a Toxic Space"
-msgstr ""
+msgstr "독성 공간에서 나가기"
 
 #: coglex/dynamic/content/classes.py:1248
-msgid "Gracefully remove yourself from a conversation or space that is harmful."
-msgstr ""
+msgid ""
+"Gracefully remove yourself from a conversation or space that is harmful."
+msgstr "해로운 대화나 공간에서 우아하게 벗어나세요."
 
 #: coglex/dynamic/content/classes.py:1249
 msgid "Question Authority"
-msgstr ""
+msgstr "질문 권한"
 
 #: coglex/dynamic/content/classes.py:1250
 msgid "Push Back Professionally"
-msgstr ""
+msgstr "전문적으로 푸시백"
 
 #: coglex/dynamic/content/classes.py:1251
 msgid "Challenge a directive without crossing into insubordination."
-msgstr ""
+msgstr "불복종하지 않고 지시에 도전하세요."
 
 #: coglex/dynamic/content/classes.py:1252
 msgid "Awkward Silence"
-msgstr ""
+msgstr "어색한 침묵"
 
 #: coglex/dynamic/content/classes.py:1253
 msgid "Now What?"
@@ -5084,7 +5127,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1254
 msgid "Handle and recover from a tense or unexpected silence in conversation."
-msgstr ""
+msgstr "대화 중 긴장되거나 예상치 못한 침묵을 처리하고 회복하십시오."
 
 #: coglex/dynamic/content/classes.py:1255
 msgid "Detect Sarcasm"
@@ -5092,11 +5135,12 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1256
 msgid "Are They Serious?"
-msgstr ""
+msgstr "심각한가요?"
 
 #: coglex/dynamic/content/classes.py:1257
-msgid "Learn to recognize and correctly interpret mild sarcasm in everyday talk."
-msgstr ""
+msgid ""
+"Learn to recognize and correctly interpret mild sarcasm in everyday talk."
+msgstr "일상 대화에서 가벼운 빈정거림을 인식하고 올바르게 해석하는 방법을 배우십시오."
 
 #: coglex/dynamic/content/classes.py:1258
 msgid "Self-Deprecating Humor"
@@ -5104,12 +5148,11 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1259
 msgid "Laugh at Yourself"
-msgstr ""
+msgstr "자신을 비웃다"
 
 #: coglex/dynamic/content/classes.py:1260
 msgid ""
-"Use humor about your own flaws in a way that's charming not self-"
-"defeating."
+"Use humor about your own flaws in a way that's charming not self-defeating."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1261
@@ -5121,7 +5164,8 @@ msgid "Why Did That Land?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1263
-msgid "Analyze the mechanics and cultural context that make a specific joke work."
+msgid ""
+"Analyze the mechanics and cultural context that make a specific joke work."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1264
@@ -5148,8 +5192,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1269
 msgid ""
-"Identify and discuss irony in situations that are simultaneously comic "
-"and tragic."
+"Identify and discuss irony in situations that are simultaneously comic and "
+"tragic."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1270
@@ -5176,8 +5220,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1275
 msgid ""
-"Deliver a joke or observation with a completely neutral tone and "
-"expression."
+"Deliver a joke or observation with a completely neutral tone and expression."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1276
@@ -5202,8 +5245,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1281
 msgid ""
-"Explain a culturally specific concept that has no direct English "
-"equivalent."
+"Explain a culturally specific concept that has no direct English equivalent."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1282
@@ -5224,8 +5266,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1287
 msgid ""
-"Debate when adopting elements of another culture crosses into "
-"appropriation."
+"Debate when adopting elements of another culture crosses into appropriation."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1288
@@ -5237,7 +5278,8 @@ msgid "Words Change How We Think"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1290
-msgid "Explore the Sapir-Whorf hypothesis and how language influences perception."
+msgid ""
+"Explore the Sapir-Whorf hypothesis and how language influences perception."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1291
@@ -5249,7 +5291,8 @@ msgid "What's Acceptable Here?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1293
-msgid "Discuss how norms around respectful language vary by region and culture."
+msgid ""
+"Discuss how norms around respectful language vary by region and culture."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1294
@@ -5288,7 +5331,8 @@ msgid "Lost in Translation"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1302
-msgid "Explore why perfect translation between languages is nearly impossible."
+msgid ""
+"Explore why perfect translation between languages is nearly impossible."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1303
@@ -5315,8 +5359,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1308
 msgid ""
-"Explore our cosmic position and the philosophical weight of a vast "
-"universe."
+"Explore our cosmic position and the philosophical weight of a vast universe."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1309
@@ -5355,8 +5398,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1317
 msgid ""
-"Explore how evolutionary history shapes modern human behavior and "
-"instincts."
+"Explore how evolutionary history shapes modern human behavior and instincts."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1318
@@ -5382,7 +5424,8 @@ msgid "How Do They Do It?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1323
-msgid "Discuss how humans and animals survive in deserts tundras or deep caves."
+msgid ""
+"Discuss how humans and animals survive in deserts tundras or deep caves."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1324
@@ -5409,8 +5452,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1329
 msgid ""
-"Take a widely rejected position and construct the most compelling case "
-"for it."
+"Take a widely rejected position and construct the most compelling case for "
+"it."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1330
@@ -5423,259 +5466,258 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1332
 msgid ""
-"Engage with a genuinely complex ethical situation that has no clear right"
-" answer."
+"Engage with a genuinely complex ethical situation that has no clear right "
+"answer."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1333
 msgid "Summarize Complexity"
-msgstr ""
+msgstr "복잡성 요약"
 
 #: coglex/dynamic/content/classes.py:1334
 msgid "Make the Mess Clear"
-msgstr ""
+msgstr "혼란을 없애라"
 
 #: coglex/dynamic/content/classes.py:1335
-msgid "Distill a multi-faceted issue into a clear and coherent spoken summary."
-msgstr ""
+msgid ""
+"Distill a multi-faceted issue into a clear and coherent spoken summary."
+msgstr "다양한 측면의 문제를 명확하고 일관적인 음성 요약으로 추출합니다."
 
 #: coglex/dynamic/content/classes.py:1336
 msgid "Design a Utopia"
-msgstr ""
+msgstr "유토피아를 디자인하다"
 
 #: coglex/dynamic/content/classes.py:1337
 msgid "Your Perfect Society"
-msgstr ""
+msgstr "당신의 완벽한 사회"
 
 #: coglex/dynamic/content/classes.py:1338
 msgid ""
 "Describe and defend your vision for an ideal society built from first "
 "principles."
-msgstr ""
+msgstr "첫 번째 원칙에 따라 구축된 이상적인 사회에 대한 비전을 설명하고 옹호하십시오."
 
 #: coglex/dynamic/content/classes.py:1339
 msgid "Rapid-Fire Questions"
-msgstr ""
+msgstr "신속한 질문"
 
 #: coglex/dynamic/content/classes.py:1340
 msgid "Think on Your Feet"
-msgstr ""
+msgstr "스스로 생각해 보세요"
 
 #: coglex/dynamic/content/classes.py:1341
 msgid "Respond confidently and fluently to a barrage of unexpected questions."
-msgstr ""
+msgstr "예상치 못한 질문에 자신감 있고 유창하게 대답하세요."
 
 #: coglex/dynamic/content/classes.py:1342
 msgid "Analyze a Famous Speech"
-msgstr ""
+msgstr "유명한 연설 분석"
 
 #: coglex/dynamic/content/classes.py:1343
 msgid "What Made It Great?"
-msgstr ""
+msgstr "무엇이 그것을 훌륭하게 만들었나요?"
 
 #: coglex/dynamic/content/classes.py:1344
 msgid ""
-"Examine the rhetoric structure and lasting impact of a landmark "
-"historical speech."
-msgstr ""
+"Examine the rhetoric structure and lasting impact of a landmark historical "
+"speech."
+msgstr "획기적인 역사적 연설의 수사적 구조와 지속적인 영향을 조사합니다."
 
 #: coglex/dynamic/content/classes.py:1345
 msgid "3-Minute Monologue"
-msgstr ""
+msgstr "3분 독백"
 
 #: coglex/dynamic/content/classes.py:1346
 msgid "Keep Talking!"
-msgstr ""
+msgstr "계속 이야기하세요!"
 
 #: coglex/dynamic/content/classes.py:1347
 msgid ""
-"Speak fluently and continuously for three full minutes on a randomly "
-"chosen topic."
-msgstr ""
+"Speak fluently and continuously for three full minutes on a randomly chosen "
+"topic."
+msgstr "무작위로 선택한 주제에 대해 3분 동안 유창하게 지속적으로 말하세요."
 
 #: coglex/dynamic/content/classes.py:1348
 msgid "The Hot Seat"
-msgstr ""
+msgstr "뜨거운 좌석"
 
 #: coglex/dynamic/content/classes.py:1349
 msgid "Hold Your Ground"
-msgstr ""
+msgstr "당신의 입장을 지켜라"
 
 #: coglex/dynamic/content/classes.py:1350
 msgid ""
 "Defend a controversial position under sustained polite but relentless "
 "questioning."
-msgstr ""
+msgstr "지속적으로 공손하지만 끈질긴 질문을 받으며 논쟁의 여지가 있는 입장을 옹호하십시오."
 
 #: coglex/dynamic/content/classes.py:1351
 msgid "Leadership Styles"
-msgstr ""
+msgstr "리더십 스타일"
 
 #: coglex/dynamic/content/classes.py:1352
 msgid "How Do You Lead?"
-msgstr ""
+msgstr "당신은 어떻게 리드합니까?"
 
 #: coglex/dynamic/content/classes.py:1353
 msgid ""
 "Analyze and debate contrasting leadership and management philosophies in "
 "depth."
-msgstr ""
+msgstr "서로 대조되는 리더십과 경영 철학을 심층적으로 분석하고 토론합니다."
 
 #: coglex/dynamic/content/classes.py:1354
 msgid "Sales Pitch"
-msgstr ""
+msgstr "판매 피치"
 
 #: coglex/dynamic/content/classes.py:1355
 msgid "Sell It Live"
-msgstr ""
+msgstr "실시간 판매"
 
 #: coglex/dynamic/content/classes.py:1356
-msgid "Deliver a live persuasive pitch or full professional presentation in L2."
-msgstr ""
+msgid ""
+"Deliver a live persuasive pitch or full professional presentation in L2."
+msgstr "L2에서 설득력 있는 라이브 프레젠테이션이나 완전한 전문 프레젠테이션을 제공하세요."
 
 #: coglex/dynamic/content/classes.py:1357
 msgid "High-Stakes Negotiation"
-msgstr ""
+msgstr "고위험 협상"
 
 #: coglex/dynamic/content/classes.py:1358
 msgid "Win the Deal"
-msgstr ""
+msgstr "거래에서 승리하세요"
 
 #: coglex/dynamic/content/classes.py:1359
 msgid ""
-"Practice advanced negotiation tactics in a high-pressure simulated "
-"scenario."
-msgstr ""
+"Practice advanced negotiation tactics in a high-pressure simulated scenario."
+msgstr "고압적인 시뮬레이션 시나리오에서 고급 협상 전술을 연습해 보세요."
 
 #: coglex/dynamic/content/classes.py:1360
 msgid "Interpret Data & Graphs"
-msgstr ""
+msgstr "데이터 및 그래프 해석"
 
 #: coglex/dynamic/content/classes.py:1361
 msgid "What Does This Tell Us?"
-msgstr ""
+msgstr "이것이 우리에게 무엇을 말해주는가?"
 
 #: coglex/dynamic/content/classes.py:1362
 msgid "Read and discuss charts data trends and statistics in real time."
-msgstr ""
+msgstr "차트 데이터 동향과 통계를 실시간으로 읽고 토론해 보세요."
 
 #: coglex/dynamic/content/classes.py:1363
 msgid "Corporate Strategy"
-msgstr ""
+msgstr "기업 전략"
 
 #: coglex/dynamic/content/classes.py:1364
 msgid "Where Is the Company Going?"
-msgstr ""
+msgstr "회사는 어디로 가고 있나요?"
 
 #: coglex/dynamic/content/classes.py:1365
 msgid ""
-"Discuss long-term strategic planning and how to communicate "
-"organizational vision."
-msgstr ""
+"Discuss long-term strategic planning and how to communicate organizational "
+"vision."
+msgstr "장기 전략 계획과 조직 비전을 전달하는 방법에 대해 논의합니다."
 
 #: coglex/dynamic/content/classes.py:1366
 msgid "Legal Terminology"
-msgstr ""
+msgstr "법적 용어"
 
 #: coglex/dynamic/content/classes.py:1367
 msgid "Know What You're Signing"
-msgstr ""
+msgstr "당신이 서명하는 내용을 알고"
 
 #: coglex/dynamic/content/classes.py:1368
 msgid ""
 "Navigate key legal terms found in professional contracts and liability "
 "documents."
-msgstr ""
+msgstr "전문 계약서 및 책임 문서에 있는 주요 법률 용어를 살펴보세요."
 
 #: coglex/dynamic/content/classes.py:1369
 msgid "Hiring & Firing"
-msgstr ""
+msgstr "채용 및 해고"
 
 #: coglex/dynamic/content/classes.py:1370
 msgid "The Toughest Calls"
-msgstr ""
+msgstr "가장 힘든 전화"
 
 #: coglex/dynamic/content/classes.py:1371
 msgid ""
 "Discuss the language and ethics of personnel decisions in professional "
 "contexts."
-msgstr ""
+msgstr "전문적인 맥락에서 인사 결정의 언어와 윤리에 대해 토론합니다."
 
 #: coglex/dynamic/content/classes.py:1372
 msgid "Workplace Ethics"
-msgstr ""
+msgstr "직장 윤리"
 
 #: coglex/dynamic/content/classes.py:1373
 msgid "Do the Right Thing"
-msgstr ""
+msgstr "옳은 일을 하세요"
 
 #: coglex/dynamic/content/classes.py:1374
 msgid ""
 "Debate ethical dilemmas that arise in corporate and professional "
 "environments."
-msgstr ""
+msgstr "기업 및 직업 환경에서 발생하는 윤리적 딜레마에 대해 토론합니다."
 
 #: coglex/dynamic/content/classes.py:1375
 msgid "Critique Education"
-msgstr ""
+msgstr "비평교육"
 
 #: coglex/dynamic/content/classes.py:1376
 msgid "Is School Working?"
-msgstr ""
+msgstr "학교는 작동하고 있나요?"
 
 #: coglex/dynamic/content/classes.py:1377
 msgid ""
-"Critically evaluate the strengths and failures of modern education "
-"systems."
-msgstr ""
+"Critically evaluate the strengths and failures of modern education systems."
+msgstr "현대 교육 시스템의 강점과 실패를 비판적으로 평가합니다."
 
 #: coglex/dynamic/content/classes.py:1378
 msgid "Global Healthcare"
-msgstr ""
+msgstr "글로벌 헬스케어"
 
 #: coglex/dynamic/content/classes.py:1379
 msgid "Who Pays and Who Benefits?"
-msgstr ""
+msgstr "누가 지불하고 누가 혜택을 받는가?"
 
 #: coglex/dynamic/content/classes.py:1380
 msgid "Compare and analyze national healthcare models from around the world."
-msgstr ""
+msgstr "전 세계의 국가 의료 모델을 비교하고 분석합니다."
 
 #: coglex/dynamic/content/classes.py:1381
 msgid "Democracy in Practice"
-msgstr ""
+msgstr "실제 민주주의"
 
 #: coglex/dynamic/content/classes.py:1382
 msgid "Does Your Vote Matter?"
-msgstr ""
+msgstr "당신의 투표가 중요합니까?"
 
 #: coglex/dynamic/content/classes.py:1383
 msgid ""
-"Examine how democratic theory holds up against real-world political "
-"systems."
-msgstr ""
+"Examine how democratic theory holds up against real-world political systems."
+msgstr "민주주의 이론이 실제 정치 체제에 어떻게 부합하는지 살펴보세요."
 
 #: coglex/dynamic/content/classes.py:1384
 msgid "Immigration & Borders"
-msgstr ""
+msgstr "이민 및 국경"
 
 #: coglex/dynamic/content/classes.py:1385
 msgid "Open or Closed?"
-msgstr ""
+msgstr "개방 또는 폐쇄?"
 
 #: coglex/dynamic/content/classes.py:1386
 msgid ""
 "Discuss immigration policy through economic cultural and geopolitical "
 "lenses."
-msgstr ""
+msgstr "경제, 문화, 지정학적 렌즈를 통해 이민 정책을 논의합니다."
 
 #: coglex/dynamic/content/classes.py:1387
 msgid "Crime & Punishment"
-msgstr ""
+msgstr "범죄와 처벌"
 
 #: coglex/dynamic/content/classes.py:1388
 msgid "What Is Justice?"
-msgstr ""
+msgstr "정의란 무엇인가?"
 
 #: coglex/dynamic/content/classes.py:1389
 msgid ""
@@ -5693,8 +5735,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1392
 msgid ""
-"Discuss how cities can be designed to be sustainable liveable and "
-"equitable."
+"Discuss how cities can be designed to be sustainable liveable and equitable."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1393
@@ -5706,8 +5747,9 @@ msgid "One World or Many?"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1395
-msgid "Analyze the economic and cultural consequences of global interconnection."
-msgstr ""
+msgid ""
+"Analyze the economic and cultural consequences of global interconnection."
+msgstr "글로벌 상호 연결의 경제적, 문화적 결과를 분석합니다."
 
 #: coglex/dynamic/content/classes.py:1396
 msgid "Human Rights & Int'l Law"
@@ -5719,8 +5761,8 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1398
 msgid ""
-"Discuss the principles and real-world limits of international human "
-"rights law."
+"Discuss the principles and real-world limits of international human rights "
+"law."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1399
@@ -5733,8 +5775,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1401
 msgid ""
-"Trace the history and debate the future of humanity's exploration of "
-"space."
+"Trace the history and debate the future of humanity's exploration of space."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1402
@@ -5760,7 +5801,8 @@ msgid "Everything Is Connected"
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1407
-msgid "Explore how IoT is transforming infrastructure industry and daily life."
+msgid ""
+"Explore how IoT is transforming infrastructure industry and daily life."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1408
@@ -5785,8 +5827,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1413
 msgid ""
-"Analyze the global stakes of cybersecurity in an era of information "
-"warfare."
+"Analyze the global stakes of cybersecurity in an era of information warfare."
 msgstr ""
 
 #: coglex/dynamic/content/classes.py:1414
@@ -5861,7 +5902,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:1430
 msgid "Think at the Deepest Level"
-msgstr ""
+msgstr "가장 깊은 수준에서 생각하십시오."
 
 #: coglex/dynamic/content/classes.py:1431
 msgid ""
@@ -5929,42 +5970,44 @@ msgstr ""
 
 #: coglex/dynamic/content/stages.py:15
 msgid "Master abstract thought, spontaneity, and fluency without translating."
-msgstr ""
+msgstr "번역하지 않고도 추상적 사고, 자발성, 유창함을 마스터할 수 있습니다."
 
 #: coglex/dynamic/content/stages.py:16
 msgid "C1"
-msgstr ""
+msgstr "C1"
 
 #: coglex/dynamic/content/stages.py:17
 msgid "the Professional Phase"
-msgstr ""
+msgstr "전문가 단계"
 
 #: coglex/dynamic/content/stages.py:18
-msgid "Achieve professional competence, academic debate, and high-level analysis."
-msgstr ""
+msgid ""
+"Achieve professional competence, academic debate, and high-level analysis."
+msgstr "전문적인 역량, 학문적 토론, 높은 수준의 분석을 달성합니다."
 
 #: coglex/dynamic/content/stages.py:19
 msgid "C2"
-msgstr ""
+msgstr "C2"
 
 #: coglex/dynamic/content/stages.py:20
 msgid "the Native Phase"
-msgstr ""
+msgstr "기본 단계"
 
 #: coglex/dynamic/content/stages.py:21
 msgid "Understand hidden meanings, dialects, sarcasm, and cultural depth."
-msgstr ""
+msgstr "숨겨진 의미, 방언, 풍자 및 문화적 깊이를 이해합니다."
 
 #: coglex/dynamic/content/units.py:1
 msgid "Unit 1"
-msgstr ""
+msgstr "1호기"
 
 #: coglex/dynamic/content/units.py:2
 msgid "First Sounds"
 msgstr ""
 
 #: coglex/dynamic/content/units.py:3
-msgid "Learn foundational letter sounds, pronunciation basics, and the alphabet."
+msgid ""
+"Learn foundational letter sounds, pronunciation basics, and the alphabet."
 msgstr ""
 
 #: coglex/dynamic/content/units.py:4
@@ -5979,169 +6022,170 @@ msgstr ""
 msgid ""
 "Introduce yourself, share personal information, and practice basic "
 "interactions."
-msgstr ""
+msgstr "자신을 소개하고 개인정보를 공유하며 기본적인 상호작용을 연습해 보세요."
 
 #: coglex/dynamic/content/units.py:7
 msgid "Unit 3"
-msgstr ""
+msgstr "3단원"
 
 #: coglex/dynamic/content/units.py:8
 msgid "Survival Nouns"
-msgstr ""
+msgstr "생존 명사"
 
 #: coglex/dynamic/content/units.py:9
 msgid ""
-"Master essential high-frequency vocabulary, key nouns, and basics for "
-"daily survival."
-msgstr ""
+"Master essential high-frequency vocabulary, key nouns, and basics for daily "
+"survival."
+msgstr "일상생활에 필요한 필수고빈도어휘, 주요명사, 기초를 마스터하세요."
 
 #: coglex/dynamic/content/units.py:10
 msgid "Unit 4"
-msgstr ""
+msgstr "4호기"
 
 #: coglex/dynamic/content/units.py:11
 msgid "Colors & Sizes"
-msgstr ""
+msgstr "색상 및 크기"
 
 #: coglex/dynamic/content/units.py:12
 msgid "Learn to describe everyday objects using basic colors and sizes."
-msgstr ""
+msgstr "기본 색상과 크기를 사용하여 일상적인 물건을 설명하는 방법을 알아보세요."
 
 #: coglex/dynamic/content/units.py:13
 msgid "Unit 5"
-msgstr ""
+msgstr "5호기"
 
 #: coglex/dynamic/content/units.py:14
 msgid "Family Basics"
-msgstr ""
+msgstr "가족 기본사항"
 
 #: coglex/dynamic/content/units.py:15
 msgid "Learn basic vocabulary for family members and talk about your family."
-msgstr ""
+msgstr "가족의 기본 어휘를 배우고 가족에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/units.py:16
 msgid "Unit 6"
-msgstr ""
+msgstr "6단원"
 
 #: coglex/dynamic/content/units.py:17
 msgid "The Café"
-msgstr ""
+msgstr "더 카페"
 
 #: coglex/dynamic/content/units.py:18
-msgid "Learn to order food and drinks and handle basic interactions in a café."
-msgstr ""
+msgid ""
+"Learn to order food and drinks and handle basic interactions in a café."
+msgstr "음식과 음료를 주문하고 카페에서 기본적인 상호 작용을 처리하는 방법을 배우십시오."
 
 #: coglex/dynamic/content/units.py:19
 msgid "Unit 7"
-msgstr ""
+msgstr "7단원"
 
 #: coglex/dynamic/content/units.py:20
 msgid "Navigation"
-msgstr ""
+msgstr "항해"
 
 #: coglex/dynamic/content/units.py:21
 msgid "Ask for directions and understand simple routes and locations."
-msgstr ""
+msgstr "길을 물어보고 간단한 경로와 위치를 이해하세요."
 
 #: coglex/dynamic/content/units.py:22
 msgid "Unit 8"
-msgstr ""
+msgstr "8단원"
 
 #: coglex/dynamic/content/units.py:23
 msgid "The Hotel"
-msgstr ""
+msgstr "더 호텔"
 
 #: coglex/dynamic/content/units.py:24
 msgid "Check in, request services, and solve common hotel issues."
-msgstr ""
+msgstr "체크인하고, 서비스를 요청하고, 일반적인 호텔 문제를 해결하세요."
 
 #: coglex/dynamic/content/units.py:25
 msgid "Unit 9"
-msgstr ""
+msgstr "9호기"
 
 #: coglex/dynamic/content/units.py:26
 msgid "Basic Socializing"
-msgstr ""
+msgstr "기본 사교"
 
 #: coglex/dynamic/content/units.py:27
 msgid "Make small talk and build confidence in everyday conversations."
-msgstr ""
+msgstr "일상 대화에서 작은 대화를 나누고 자신감을 키워보세요."
 
 #: coglex/dynamic/content/units.py:28
 msgid "Unit 10"
-msgstr ""
+msgstr "10호기"
 
 #: coglex/dynamic/content/units.py:29 coglex/templates/settings.html:309
 msgid "Shopping"
-msgstr ""
+msgstr "쇼핑"
 
 #: coglex/dynamic/content/units.py:30
 msgid "Buy everyday items, ask prices, and compare products."
-msgstr ""
+msgstr "일상용품을 구매하고, 가격을 물어보고, 제품을 비교해 보세요."
 
 #: coglex/dynamic/content/units.py:31
 msgid "Unit 11"
-msgstr ""
+msgstr "11호"
 
 #: coglex/dynamic/content/units.py:32
 msgid "Time & Scheduling"
-msgstr ""
+msgstr "시간 및 일정"
 
 #: coglex/dynamic/content/units.py:33
 msgid "Tell time, discuss dates, and arrange appointments."
-msgstr ""
+msgstr "시간을 말하고, 날짜를 논의하고, 약속을 정하세요."
 
 #: coglex/dynamic/content/units.py:34
 msgid "Unit 12"
-msgstr ""
+msgstr "12단원"
 
 #: coglex/dynamic/content/units.py:35
 msgid "Public Transit"
-msgstr ""
+msgstr "대중교통"
 
 #: coglex/dynamic/content/units.py:36
 msgid "Use buses, trains, and taxis while asking about routes and fares."
-msgstr ""
+msgstr "노선과 요금을 문의하면서 버스, 기차, 택시를 이용하세요."
 
 #: coglex/dynamic/content/units.py:37
 msgid "Unit 13"
-msgstr ""
+msgstr "13단원"
 
 #: coglex/dynamic/content/units.py:38
 msgid "Supermarket & Groceries"
-msgstr ""
+msgstr "슈퍼마켓 및 식료품점"
 
 #: coglex/dynamic/content/units.py:39
 msgid "Shop for groceries and discuss common food items."
-msgstr ""
+msgstr "식료품을 쇼핑하고 일반적인 식품에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/units.py:40
 msgid "Unit 14"
-msgstr ""
+msgstr "14단원"
 
 #: coglex/dynamic/content/units.py:41
 msgid "Sightseeing & Tourism"
-msgstr ""
+msgstr "관광 및 관광"
 
 #: coglex/dynamic/content/units.py:42
 msgid "Visit attractions, ask questions, and enjoy local experiences."
-msgstr ""
+msgstr "명소를 방문하고, 질문하고, 현지 체험을 즐겨보세요."
 
 #: coglex/dynamic/content/units.py:43
 msgid "Unit 15"
-msgstr ""
+msgstr "15호"
 
 #: coglex/dynamic/content/units.py:44
 msgid "Tech & Connectivity"
-msgstr ""
+msgstr "기술 및 연결성"
 
 #: coglex/dynamic/content/units.py:45
 msgid "Use phones, Wi-Fi, apps, and basic digital vocabulary."
-msgstr ""
+msgstr "전화, Wi-Fi, 앱 및 기본 디지털 어휘를 사용하세요."
 
 #: coglex/dynamic/content/units.py:46
 msgid "Unit 16"
-msgstr ""
+msgstr "16단원"
 
 #: coglex/dynamic/content/units.py:47
 msgid "Weather & Environment"
@@ -6149,15 +6193,15 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:48
 msgid "Talk about weather, seasons, and everyday surroundings."
-msgstr ""
+msgstr "날씨, 계절, 일상 환경에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/units.py:49
 msgid "Unit 17"
-msgstr ""
+msgstr "17단원"
 
 #: coglex/dynamic/content/units.py:50
 msgid "Money & Exchange"
-msgstr ""
+msgstr "화폐 및 환전"
 
 #: coglex/dynamic/content/units.py:51
 msgid "Handle payments, exchange currency, and discuss costs."
@@ -6173,7 +6217,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:54
 msgid "Describe daily habits, routines, and common activities."
-msgstr ""
+msgstr "일상적인 습관, 일과, 일반적인 활동을 설명합니다."
 
 #: coglex/dynamic/content/units.py:55
 msgid "Unit 19"
@@ -6401,7 +6445,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:111
 msgid "Share memorable journeys and adventurous experiences."
-msgstr ""
+msgstr "기억에 남는 여행과 모험적인 경험을 공유하세요."
 
 #: coglex/dynamic/content/units.py:112
 msgid "Unit 38"
@@ -6445,19 +6489,19 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:122
 msgid "Health & Wellness"
-msgstr ""
+msgstr "건강 및 웰니스"
 
 #: coglex/dynamic/content/units.py:123
 msgid "Discuss healthy habits, fitness, and personal wellbeing."
-msgstr ""
+msgstr "건강한 습관, 건강 및 개인 웰빙에 대해 토론하십시오."
 
 #: coglex/dynamic/content/units.py:124
 msgid "Unit 42"
-msgstr ""
+msgstr "42호"
 
 #: coglex/dynamic/content/units.py:125
 msgid "Cultural Differences"
-msgstr ""
+msgstr "문화적 차이"
 
 #: coglex/dynamic/content/units.py:126
 msgid "Explore customs, traditions, and cultural perspectives."
@@ -6469,7 +6513,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:128
 msgid "Food & Culinary Experiences"
-msgstr ""
+msgstr "음식 및 요리 체험"
 
 #: coglex/dynamic/content/units.py:129
 msgid "Describe meals, cooking, and dining experiences."
@@ -6489,11 +6533,11 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:133
 msgid "Unit 45"
-msgstr ""
+msgstr "45호"
 
 #: coglex/dynamic/content/units.py:134
 msgid "Housing & Real Estate"
-msgstr ""
+msgstr "주택 및 부동산"
 
 #: coglex/dynamic/content/units.py:135
 msgid "Discuss renting, buying, and property-related topics."
@@ -6501,7 +6545,7 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:136
 msgid "Unit 46"
-msgstr ""
+msgstr "46호"
 
 #: coglex/dynamic/content/units.py:137
 msgid "Personal Milestones"
@@ -6521,107 +6565,107 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:141
 msgid "Discuss sustainability and local community challenges."
-msgstr ""
+msgstr "지속가능성과 지역사회의 과제에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/units.py:142
 msgid "Unit 48"
-msgstr ""
+msgstr "48호"
 
 #: coglex/dynamic/content/units.py:143
 msgid "Social Media & Digital Life"
-msgstr ""
+msgstr "소셜 미디어 및 디지털 라이프"
 
 #: coglex/dynamic/content/units.py:144
 msgid "Talk about online life, content, and digital communication."
-msgstr ""
+msgstr "온라인 생활, 콘텐츠, 디지털 커뮤니케이션에 대해 이야기해 보세요."
 
 #: coglex/dynamic/content/units.py:145
 msgid "Unit 49"
-msgstr ""
+msgstr "49호기"
 
 #: coglex/dynamic/content/units.py:146
 msgid "Planning Events & Logistics"
-msgstr ""
+msgstr "이벤트 및 물류 기획"
 
 #: coglex/dynamic/content/units.py:147
 msgid "Organize events, schedules, and practical arrangements."
-msgstr ""
+msgstr "행사, 일정, 실질적인 준비를 조직합니다."
 
 #: coglex/dynamic/content/units.py:148
 msgid "Unit 50"
-msgstr ""
+msgstr "유닛 50"
 
 #: coglex/dynamic/content/units.py:149
 msgid "Authority & Bureaucracy"
-msgstr ""
+msgstr "권위와 관료주의"
 
 #: coglex/dynamic/content/units.py:150
 msgid "Communicate with officials and understand formal procedures."
-msgstr ""
+msgstr "공무원과 소통하고 공식적인 절차를 이해합니다."
 
 #: coglex/dynamic/content/units.py:151
 msgid "Unit 51"
-msgstr ""
+msgstr "유닛 51"
 
 #: coglex/dynamic/content/units.py:152
 msgid "Hypotheticals & What Ifs"
-msgstr ""
+msgstr "가설 및 가정"
 
 #: coglex/dynamic/content/units.py:153
 msgid "Explore imaginary situations and possible outcomes."
-msgstr ""
+msgstr "상상의 상황과 가능한 결과를 탐색해 보세요."
 
 #: coglex/dynamic/content/units.py:154
 msgid "Unit 52"
-msgstr ""
+msgstr "52호기"
 
 #: coglex/dynamic/content/units.py:155
 msgid "Giving & Receiving Advice"
-msgstr ""
+msgstr "조언 주고받기"
 
 #: coglex/dynamic/content/units.py:156
 msgid "Give recommendations and respond to advice naturally."
-msgstr ""
+msgstr "추천을 하고 조언에 자연스럽게 반응하세요."
 
 #: coglex/dynamic/content/units.py:157
 msgid "Unit 53"
-msgstr ""
+msgstr "53호기"
 
 #: coglex/dynamic/content/units.py:158 coglex/templates/settings.html:269
 msgid "Current Events"
-msgstr ""
+msgstr "시사"
 
 #: coglex/dynamic/content/units.py:159
 msgid "Discuss recent events and their impact."
-msgstr ""
+msgstr "최근 사건과 그 영향에 대해 토론하십시오."
 
 #: coglex/dynamic/content/units.py:160
 msgid "Unit 54"
-msgstr ""
+msgstr "54호기"
 
 #: coglex/dynamic/content/units.py:161
 msgid "Emotions & Psychology"
-msgstr ""
+msgstr "감정과 심리학"
 
 #: coglex/dynamic/content/units.py:162
 msgid "Express emotions, motivations, and mental states."
-msgstr ""
+msgstr "감정, 동기, 정신 상태를 표현합니다."
 
 #: coglex/dynamic/content/units.py:163
 msgid "Unit 55"
-msgstr ""
+msgstr "55호"
 
 #: coglex/dynamic/content/units.py:164
 msgid "Culture & Arts"
-msgstr ""
+msgstr "문화예술"
 
 #: coglex/dynamic/content/units.py:165
 msgid "Discuss music, films, books, and artistic expression."
-msgstr ""
+msgstr "음악, 영화, 책 및 예술적 표현에 대해 토론하십시오."
 
 #: coglex/dynamic/content/units.py:166
 msgid "Unit 56"
-msgstr ""
+msgstr "56호기"
 
 #: coglex/dynamic/content/units.py:167
 msgid "Advanced Professional Dynamics"
@@ -6845,39 +6889,39 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:222
 msgid "Explore political systems and major social issues."
-msgstr ""
+msgstr "정치 시스템과 주요 사회 문제를 살펴보세요."
 
 #: coglex/dynamic/content/units.py:223
 msgid "Unit 75"
-msgstr ""
+msgstr "75호"
 
 #: coglex/dynamic/content/units.py:224
 msgid "Science & Technology"
-msgstr ""
+msgstr "과학기술"
 
 #: coglex/dynamic/content/units.py:225
 msgid "Discuss scientific discoveries and technological developments."
-msgstr ""
+msgstr "과학적 발견과 기술 발전에 대해 토론해 보세요."
 
 #: coglex/dynamic/content/units.py:226
 msgid "Unit 76"
-msgstr ""
+msgstr "76호"
 
 #: coglex/dynamic/content/units.py:227
 msgid "Linguistic Nuance (Tone & Intent)"
-msgstr ""
+msgstr "언어적 뉘앙스(어조 및 의도)"
 
 #: coglex/dynamic/content/units.py:228
 msgid "Master tone, implication, and subtle communication."
-msgstr ""
+msgstr "마스터 톤, 암시, 그리고 미묘한 소통."
 
 #: coglex/dynamic/content/units.py:229
 msgid "Unit 77"
-msgstr ""
+msgstr "77호"
 
 #: coglex/dynamic/content/units.py:230
 msgid "Dialects & Accents (Code-Switching)"
-msgstr ""
+msgstr "방언 및 악센트(코드 전환)"
 
 #: coglex/dynamic/content/units.py:231
 msgid "Understand accents, dialects, and adapt communication styles."
@@ -6885,84 +6929,84 @@ msgstr ""
 
 #: coglex/dynamic/content/units.py:232
 msgid "Unit 78"
-msgstr ""
+msgstr "78호"
 
 #: coglex/dynamic/content/units.py:233
 msgid "Literature & Philosophy (Abstract Mastery)"
-msgstr ""
+msgstr "문학 및 철학(추상적 숙달)"
 
 #: coglex/dynamic/content/units.py:234
 msgid "Discuss literature, philosophy, and complex abstract ideas."
-msgstr ""
+msgstr "문학, 철학, 복잡하고 추상적인 아이디어에 대해 토론해 보세요."
 
 #: coglex/gateway/platform/routes.py:683
 msgid "Triolingo Minutes"
-msgstr ""
+msgstr "트리오링고 분"
 
 #: coglex/gateway/platform/routes.py:684
 msgid "Purchase Triolingo realtime voice language practice minutes."
-msgstr ""
+msgstr "Triolingo 실시간 음성 언어 연습 시간을 구매하세요."
 
 #: coglex/gateway/platform/routes.py:685
 msgid "Minutes"
-msgstr ""
+msgstr "분"
 
 #: coglex/templates/account.html:59 coglex/templates/curriculum.html:59
 #: coglex/templates/ongoing.html:60 coglex/templates/platform.html:60
 #: coglex/templates/settings.html:59 coglex/templates/syllabus.html:59
 msgid "Learn Languages"
-msgstr ""
+msgstr "언어 배우기"
 
 #: coglex/templates/account.html:74 coglex/templates/curriculum.html:82
 #: coglex/templates/ongoing.html:120 coglex/templates/platform.html:83
 #: coglex/templates/syllabus.html:82
 msgid "Experience"
-msgstr ""
+msgstr "경험"
 
 #: coglex/templates/account.html:78 coglex/templates/curriculum.html:86
 #: coglex/templates/platform.html:87 coglex/templates/syllabus.html:86
 msgid "Earned experience from lessons."
-msgstr ""
+msgstr "수업을 통해 경험치를 얻었습니다."
 
 #: coglex/templates/account.html:81 coglex/templates/ongoing.html:127
 msgid "Completion"
-msgstr ""
+msgstr "완성"
 
 #: coglex/templates/account.html:86
 msgid "Average lesson completion rate."
-msgstr ""
+msgstr "평균 수업 완료율."
 
 #: coglex/templates/account.html:91
 msgid "Profile Settings"
-msgstr ""
+msgstr "프로필 설정"
 
 #: coglex/templates/account.html:91
 msgid "Your name helps personalize lessons and teacher interactions."
-msgstr ""
+msgstr "귀하의 이름은 수업과 교사 상호 작용을 개인화하는 데 도움이 됩니다."
 
 #: coglex/templates/account.html:92
 msgid "Name"
-msgstr ""
+msgstr "이름"
 
 #: coglex/templates/account.html:94
 msgid "Maturity Settings"
-msgstr ""
+msgstr "성숙도 설정"
 
 #: coglex/templates/account.html:94
 msgid "Adjust content preferences based on age appropriateness."
-msgstr ""
+msgstr "연령 적합성에 따라 콘텐츠 선호도를 조정하세요."
 
 #: coglex/templates/account.html:95
 msgid "Age"
-msgstr ""
+msgstr "나이"
 
 #: coglex/templates/account.html:97
 msgid "Region Settings"
-msgstr ""
+msgstr "지역 설정"
 
 #: coglex/templates/account.html:97
 msgid "Choose your region for global achievements and leaderboards."
-msgstr ""
+msgstr "글로벌 성과와 순위표를 보려면 지역을 선택하세요."
 
 #: coglex/templates/account.html:99
 msgid "Afghanistan"
@@ -6974,881 +7018,881 @@ msgstr ""
 
 #: coglex/templates/account.html:101
 msgid "Algeria"
-msgstr ""
+msgstr "알제리"
 
 #: coglex/templates/account.html:102
 msgid "Andorra"
-msgstr ""
+msgstr "안도라"
 
 #: coglex/templates/account.html:103
 msgid "Angola"
-msgstr ""
+msgstr "앙골라"
 
 #: coglex/templates/account.html:104
 msgid "Antigua and Barbuda"
-msgstr ""
+msgstr "앤티가 바부다"
 
 #: coglex/templates/account.html:105
 msgid "Argentina"
-msgstr ""
+msgstr "아르헨티나"
 
 #: coglex/templates/account.html:106
 msgid "Armenia"
-msgstr ""
+msgstr "아르메니아"
 
 #: coglex/templates/account.html:107
 msgid "Australia"
-msgstr ""
+msgstr "호주"
 
 #: coglex/templates/account.html:108
 msgid "Austria"
-msgstr ""
+msgstr "오스트리아"
 
 #: coglex/templates/account.html:109
 msgid "Azerbaijan"
-msgstr ""
+msgstr "아제르바이잔"
 
 #: coglex/templates/account.html:110
 msgid "Bahamas"
-msgstr ""
+msgstr "바하마"
 
 #: coglex/templates/account.html:111
 msgid "Bahrain"
-msgstr ""
+msgstr "바레인"
 
 #: coglex/templates/account.html:112
 msgid "Bangladesh"
-msgstr ""
+msgstr "방글라데시"
 
 #: coglex/templates/account.html:113
 msgid "Barbados"
-msgstr ""
+msgstr "바베이도스"
 
 #: coglex/templates/account.html:114
 msgid "Belarus"
-msgstr ""
+msgstr "벨라루스"
 
 #: coglex/templates/account.html:115
 msgid "Belgium"
-msgstr ""
+msgstr "벨기에"
 
 #: coglex/templates/account.html:116
 msgid "Belize"
-msgstr ""
+msgstr "벨리즈"
 
 #: coglex/templates/account.html:117
 msgid "Benin"
-msgstr ""
+msgstr "베냉"
 
 #: coglex/templates/account.html:118
 msgid "Bhutan"
-msgstr ""
+msgstr "부탄"
 
 #: coglex/templates/account.html:119
 msgid "Bolivia"
-msgstr ""
+msgstr "볼리비아"
 
 #: coglex/templates/account.html:120
 msgid "Bosnia and Herzegovina"
-msgstr ""
+msgstr "보스니아 헤르체고비나"
 
 #: coglex/templates/account.html:121
 msgid "Botswana"
-msgstr ""
+msgstr "보츠와나"
 
 #: coglex/templates/account.html:122
 msgid "Brazil"
-msgstr ""
+msgstr "브라질"
 
 #: coglex/templates/account.html:123
 msgid "Brunei"
-msgstr ""
+msgstr "브루나이"
 
 #: coglex/templates/account.html:124
 msgid "Bulgaria"
-msgstr ""
+msgstr "불가리아"
 
 #: coglex/templates/account.html:125
 msgid "Burkina Faso"
-msgstr ""
+msgstr "부르키나파소"
 
 #: coglex/templates/account.html:126
 msgid "Burundi"
-msgstr ""
+msgstr "부룬디"
 
 #: coglex/templates/account.html:127
 msgid "Cabo Verde"
-msgstr ""
+msgstr "카보 베르데"
 
 #: coglex/templates/account.html:128
 msgid "Cambodia"
-msgstr ""
+msgstr "캄보디아"
 
 #: coglex/templates/account.html:129
 msgid "Cameroon"
-msgstr ""
+msgstr "카메룬"
 
 #: coglex/templates/account.html:130
 msgid "Canada"
-msgstr ""
+msgstr "캐나다"
 
 #: coglex/templates/account.html:131
 msgid "Central African Republic"
-msgstr ""
+msgstr "중앙아프리카공화국"
 
 #: coglex/templates/account.html:132
 msgid "Chad"
-msgstr ""
+msgstr "차드"
 
 #: coglex/templates/account.html:133
 msgid "Chile"
-msgstr ""
+msgstr "칠레"
 
 #: coglex/templates/account.html:134
 msgid "China"
-msgstr ""
+msgstr "중국"
 
 #: coglex/templates/account.html:135
 msgid "Colombia"
-msgstr ""
+msgstr "콜롬비아"
 
 #: coglex/templates/account.html:136
 msgid "Comoros"
-msgstr ""
+msgstr "코모로"
 
 #: coglex/templates/account.html:137
 msgid "Congo (Congo-Brazzaville)"
-msgstr ""
+msgstr "콩고(콩고-브라자빌)"
 
 #: coglex/templates/account.html:138
 msgid "Congo (DRC)"
-msgstr ""
+msgstr "콩고(DRC)"
 
 #: coglex/templates/account.html:139
 msgid "Costa Rica"
-msgstr ""
+msgstr "코스타리카"
 
 #: coglex/templates/account.html:140
 msgid "Croatia"
-msgstr ""
+msgstr "크로아티아"
 
 #: coglex/templates/account.html:141
 msgid "Cuba"
-msgstr ""
+msgstr "쿠바"
 
 #: coglex/templates/account.html:142
 msgid "Cyprus"
-msgstr ""
+msgstr "키프로스"
 
 #: coglex/templates/account.html:143
 msgid "Czechia (Czech Republic)"
-msgstr ""
+msgstr "체코(체코)"
 
 #: coglex/templates/account.html:144
 msgid "Denmark"
-msgstr ""
+msgstr "덴마크"
 
 #: coglex/templates/account.html:145
 msgid "Djibouti"
-msgstr ""
+msgstr "지부티"
 
 #: coglex/templates/account.html:146
 msgid "Dominica"
-msgstr ""
+msgstr "도미니카"
 
 #: coglex/templates/account.html:147
 msgid "Dominican Republic"
-msgstr ""
+msgstr "도미니카 공화국"
 
 #: coglex/templates/account.html:148
 msgid "Ecuador"
-msgstr ""
+msgstr "에콰도르"
 
 #: coglex/templates/account.html:149
 msgid "Egypt"
-msgstr ""
+msgstr "이집트"
 
 #: coglex/templates/account.html:150
 msgid "El Salvador"
-msgstr ""
+msgstr "엘살바도르"
 
 #: coglex/templates/account.html:151
 msgid "Equatorial Guinea"
-msgstr ""
+msgstr "적도기니"
 
 #: coglex/templates/account.html:152
 msgid "Eritrea"
-msgstr ""
+msgstr "에리트레아"
 
 #: coglex/templates/account.html:153
 msgid "Estonia"
-msgstr ""
+msgstr "에스토니아"
 
 #: coglex/templates/account.html:154
 msgid "Eswatini (Swaziland)"
-msgstr ""
+msgstr "에스와티니어(스와질란드)"
 
 #: coglex/templates/account.html:155
 msgid "Ethiopia"
-msgstr ""
+msgstr "에티오피아"
 
 #: coglex/templates/account.html:156
 msgid "Fiji"
-msgstr ""
+msgstr "피지"
 
 #: coglex/templates/account.html:157
 msgid "Finland"
-msgstr ""
+msgstr "핀란드"
 
 #: coglex/templates/account.html:158
 msgid "France"
-msgstr ""
+msgstr "프랑스"
 
 #: coglex/templates/account.html:159
 msgid "Gabon"
-msgstr ""
+msgstr "가봉"
 
 #: coglex/templates/account.html:160
 msgid "Gambia"
-msgstr ""
+msgstr "감비아"
 
 #: coglex/templates/account.html:161
 msgid "Georgia"
-msgstr ""
+msgstr "그루지야"
 
 #: coglex/templates/account.html:162
 msgid "Germany"
-msgstr ""
+msgstr "독일"
 
 #: coglex/templates/account.html:163
 msgid "Ghana"
-msgstr ""
+msgstr "가나"
 
 #: coglex/templates/account.html:164
 msgid "Greece"
-msgstr ""
+msgstr "그리스"
 
 #: coglex/templates/account.html:165
 msgid "Grenada"
-msgstr ""
+msgstr "그레나다"
 
 #: coglex/templates/account.html:166
 msgid "Guatemala"
-msgstr ""
+msgstr "과테말라"
 
 #: coglex/templates/account.html:167
 msgid "Guinea"
-msgstr ""
+msgstr "기니"
 
 #: coglex/templates/account.html:168
 msgid "Guinea-Bissau"
-msgstr ""
+msgstr "기니비사우"
 
 #: coglex/templates/account.html:169
 msgid "Guyana"
-msgstr ""
+msgstr "가이아나"
 
 #: coglex/templates/account.html:170
 msgid "Haiti"
-msgstr ""
+msgstr "아이티"
 
 #: coglex/templates/account.html:171
 msgid "Honduras"
-msgstr ""
+msgstr "온두라스"
 
 #: coglex/templates/account.html:172
 msgid "Hungary"
-msgstr ""
+msgstr "헝가리"
 
 #: coglex/templates/account.html:173
 msgid "Iceland"
-msgstr ""
+msgstr "아이슬란드"
 
 #: coglex/templates/account.html:174
 msgid "India"
-msgstr ""
+msgstr "인도"
 
 #: coglex/templates/account.html:175
 msgid "Indonesia"
-msgstr ""
+msgstr "인도네시아 공화국"
 
 #: coglex/templates/account.html:176
 msgid "Iran"
-msgstr ""
+msgstr "이란"
 
 #: coglex/templates/account.html:177
 msgid "Iraq"
-msgstr ""
+msgstr "이라크"
 
 #: coglex/templates/account.html:178
 msgid "Ireland"
-msgstr ""
+msgstr "아일랜드"
 
 #: coglex/templates/account.html:179
 msgid "Italy"
-msgstr ""
+msgstr "이탈리아"
 
 #: coglex/templates/account.html:180
 msgid "Ivory Coast (Côte d'Ivoire)"
-msgstr ""
+msgstr "코트디부아르(코트디부아르)"
 
 #: coglex/templates/account.html:181
 msgid "Jamaica"
-msgstr ""
+msgstr "자메이카"
 
 #: coglex/templates/account.html:182
 msgid "Japan"
-msgstr ""
+msgstr "일본"
 
 #: coglex/templates/account.html:183
 msgid "Jordan"
-msgstr ""
+msgstr "요르단"
 
 #: coglex/templates/account.html:184
 msgid "Kazakhstan"
-msgstr ""
+msgstr "카자흐스탄"
 
 #: coglex/templates/account.html:185
 msgid "Kenya"
-msgstr ""
+msgstr "케냐"
 
 #: coglex/templates/account.html:186
 msgid "Kiribati"
-msgstr ""
+msgstr "키리바시"
 
 #: coglex/templates/account.html:187
 msgid "Kuwait"
-msgstr ""
+msgstr "쿠웨이트"
 
 #: coglex/templates/account.html:188
 msgid "Kyrgyzstan"
-msgstr ""
+msgstr "키르기스스탄"
 
 #: coglex/templates/account.html:189
 msgid "Laos"
-msgstr ""
+msgstr "라오스"
 
 #: coglex/templates/account.html:190
 msgid "Latvia"
-msgstr ""
+msgstr "라트비아"
 
 #: coglex/templates/account.html:191
 msgid "Lebanon"
-msgstr ""
+msgstr "레바논"
 
 #: coglex/templates/account.html:192
 msgid "Lesotho"
-msgstr ""
+msgstr "레소토"
 
 #: coglex/templates/account.html:193
 msgid "Liberia"
-msgstr ""
+msgstr "라이베리아"
 
 #: coglex/templates/account.html:194
 msgid "Libya"
-msgstr ""
+msgstr "리비아"
 
 #: coglex/templates/account.html:195
 msgid "Liechtenstein"
-msgstr ""
+msgstr "리히텐슈타인"
 
 #: coglex/templates/account.html:196
 msgid "Lithuania"
-msgstr ""
+msgstr "리투아니아"
 
 #: coglex/templates/account.html:197
 msgid "Luxembourg"
-msgstr ""
+msgstr "룩셈부르크"
 
 #: coglex/templates/account.html:198
 msgid "Madagascar"
-msgstr ""
+msgstr "마다가스카르"
 
 #: coglex/templates/account.html:199
 msgid "Malawi"
-msgstr ""
+msgstr "말라위"
 
 #: coglex/templates/account.html:200
 msgid "Malaysia"
-msgstr ""
+msgstr "말레이시아"
 
 #: coglex/templates/account.html:201
 msgid "Maldives"
-msgstr ""
+msgstr "몰디브"
 
 #: coglex/templates/account.html:202
 msgid "Mali"
-msgstr ""
+msgstr "말리"
 
 #: coglex/templates/account.html:203
 msgid "Malta"
-msgstr ""
+msgstr "몰타"
 
 #: coglex/templates/account.html:204
 msgid "Marshall Islands"
-msgstr ""
+msgstr "마샬 군도"
 
 #: coglex/templates/account.html:205
 msgid "Mauritania"
-msgstr ""
+msgstr "모리타니"
 
 #: coglex/templates/account.html:206
 msgid "Mauritius"
-msgstr ""
+msgstr "모리셔스"
 
 #: coglex/templates/account.html:207
 msgid "Mexico"
-msgstr ""
+msgstr "멕시코"
 
 #: coglex/templates/account.html:208
 msgid "Micronesia"
-msgstr ""
+msgstr "미크로네시아"
 
 #: coglex/templates/account.html:209
 msgid "Moldova"
-msgstr ""
+msgstr "몰도바"
 
 #: coglex/templates/account.html:210
 msgid "Monaco"
-msgstr ""
+msgstr "모나코"
 
 #: coglex/templates/account.html:211
 msgid "Mongolia"
-msgstr ""
+msgstr "몽골리아"
 
 #: coglex/templates/account.html:212
 msgid "Montenegro"
-msgstr ""
+msgstr "몬테네그로"
 
 #: coglex/templates/account.html:213
 msgid "Morocco"
-msgstr ""
+msgstr "모로코 가죽"
 
 #: coglex/templates/account.html:214
 msgid "Mozambique"
-msgstr ""
+msgstr "모잠비크"
 
 #: coglex/templates/account.html:215
 msgid "Myanmar (Burma)"
-msgstr ""
+msgstr "미얀마(버마)"
 
 #: coglex/templates/account.html:216
 msgid "Namibia"
-msgstr ""
+msgstr "나미비아"
 
 #: coglex/templates/account.html:217
 msgid "Nauru"
-msgstr ""
+msgstr "나우루"
 
 #: coglex/templates/account.html:218
 msgid "Nepal"
-msgstr ""
+msgstr "네팔"
 
 #: coglex/templates/account.html:219
 msgid "Netherlands"
-msgstr ""
+msgstr "네덜란드"
 
 #: coglex/templates/account.html:220
 msgid "New Zealand"
-msgstr ""
+msgstr "뉴질랜드"
 
 #: coglex/templates/account.html:221
 msgid "Nicaragua"
-msgstr ""
+msgstr "니카라과"
 
 #: coglex/templates/account.html:222
 msgid "Niger"
-msgstr ""
+msgstr "니제르"
 
 #: coglex/templates/account.html:223
 msgid "Nigeria"
-msgstr ""
+msgstr "나이지리아"
 
 #: coglex/templates/account.html:224
 msgid "North Korea"
-msgstr ""
+msgstr "북한"
 
 #: coglex/templates/account.html:225
 msgid "North Macedonia"
-msgstr ""
+msgstr "북마케도니아"
 
 #: coglex/templates/account.html:226
 msgid "Norway"
-msgstr ""
+msgstr "노르웨이"
 
 #: coglex/templates/account.html:227
 msgid "Oman"
-msgstr ""
+msgstr "오만"
 
 #: coglex/templates/account.html:228
 msgid "Pakistan"
-msgstr ""
+msgstr "파키스탄"
 
 #: coglex/templates/account.html:229
 msgid "Palau"
-msgstr ""
+msgstr "팔라우"
 
 #: coglex/templates/account.html:230
 msgid "Palestine"
-msgstr ""
+msgstr "팔레스타인"
 
 #: coglex/templates/account.html:231
 msgid "Panama"
-msgstr ""
+msgstr "파나마"
 
 #: coglex/templates/account.html:232
 msgid "Papua New Guinea"
-msgstr ""
+msgstr "파푸아뉴기니"
 
 #: coglex/templates/account.html:233
 msgid "Paraguay"
-msgstr ""
+msgstr "파라과이"
 
 #: coglex/templates/account.html:234
 msgid "Peru"
-msgstr ""
+msgstr "페루"
 
 #: coglex/templates/account.html:235
 msgid "Philippines"
-msgstr ""
+msgstr "필리핀 제도"
 
 #: coglex/templates/account.html:236
 msgid "Poland"
-msgstr ""
+msgstr "폴란드"
 
 #: coglex/templates/account.html:237
 msgid "Portugal"
-msgstr ""
+msgstr "포르투갈"
 
 #: coglex/templates/account.html:238
 msgid "Qatar"
-msgstr ""
+msgstr "카타르"
 
 #: coglex/templates/account.html:239
 msgid "Romania"
-msgstr ""
+msgstr "루마니아"
 
 #: coglex/templates/account.html:240
 msgid "Russia"
-msgstr ""
+msgstr "러시아 제국"
 
 #: coglex/templates/account.html:241
 msgid "Rwanda"
-msgstr ""
+msgstr "르완다"
 
 #: coglex/templates/account.html:242
 msgid "Saint Kitts and Nevis"
-msgstr ""
+msgstr "세인트키츠네비스"
 
 #: coglex/templates/account.html:243
 msgid "Saint Lucia"
-msgstr ""
+msgstr "세인트 루시아"
 
 #: coglex/templates/account.html:244
 msgid "Saint Vincent and the Grenadines"
-msgstr ""
+msgstr "세인트 빈센트 그레나딘"
 
 #: coglex/templates/account.html:245
 msgid "Samoa"
-msgstr ""
+msgstr "사모아"
 
 #: coglex/templates/account.html:246
 msgid "San Marino"
-msgstr ""
+msgstr "산마리노"
 
 #: coglex/templates/account.html:247
 msgid "Sao Tome and Principe"
-msgstr ""
+msgstr "상투메 프린시페"
 
 #: coglex/templates/account.html:248
 msgid "Saudi Arabia"
-msgstr ""
+msgstr "사우디아라비아"
 
 #: coglex/templates/account.html:249
 msgid "Senegal"
-msgstr ""
+msgstr "세네갈"
 
 #: coglex/templates/account.html:250
 msgid "Serbia"
-msgstr ""
+msgstr "세르비아"
 
 #: coglex/templates/account.html:251
 msgid "Seychelles"
-msgstr ""
+msgstr "세이셸"
 
 #: coglex/templates/account.html:252
 msgid "Sierra Leone"
-msgstr ""
+msgstr "시에라리온"
 
 #: coglex/templates/account.html:253
 msgid "Singapore"
-msgstr ""
+msgstr "싱가포르"
 
 #: coglex/templates/account.html:254
 msgid "Slovakia"
-msgstr ""
+msgstr "슬로바키아"
 
 #: coglex/templates/account.html:255
 msgid "Slovenia"
-msgstr ""
+msgstr "슬로베니아"
 
 #: coglex/templates/account.html:256
 msgid "Solomon Islands"
-msgstr ""
+msgstr "솔로몬 제도"
 
 #: coglex/templates/account.html:257
 msgid "Somalia"
-msgstr ""
+msgstr "소말리아"
 
 #: coglex/templates/account.html:258
 msgid "South Africa"
-msgstr ""
+msgstr "남아프리카"
 
 #: coglex/templates/account.html:259
 msgid "South Korea"
-msgstr ""
+msgstr "대한민국"
 
 #: coglex/templates/account.html:260
 msgid "South Sudan"
-msgstr ""
+msgstr "남수단"
 
 #: coglex/templates/account.html:261
 msgid "Spain"
-msgstr ""
+msgstr "스페인"
 
 #: coglex/templates/account.html:262
 msgid "Sri Lanka"
-msgstr ""
+msgstr "스리랑카"
 
 #: coglex/templates/account.html:263
 msgid "Sudan"
-msgstr ""
+msgstr "수단"
 
 #: coglex/templates/account.html:264
 msgid "Suriname"
-msgstr ""
+msgstr "수리남"
 
 #: coglex/templates/account.html:265
 msgid "Sweden"
-msgstr ""
+msgstr "스웨덴"
 
 #: coglex/templates/account.html:266
 msgid "Switzerland"
-msgstr ""
+msgstr "스위스"
 
 #: coglex/templates/account.html:267
 msgid "Syria"
-msgstr ""
+msgstr "시리아"
 
 #: coglex/templates/account.html:268
 msgid "Taiwan"
-msgstr ""
+msgstr "대만"
 
 #: coglex/templates/account.html:269
 msgid "Tajikistan"
-msgstr ""
+msgstr "타지키스탄"
 
 #: coglex/templates/account.html:270
 msgid "Tanzania"
-msgstr ""
+msgstr "탄자니아"
 
 #: coglex/templates/account.html:271
 msgid "Thailand"
-msgstr ""
+msgstr "태국"
 
 #: coglex/templates/account.html:272
 msgid "Timor-Leste"
-msgstr ""
+msgstr "동티모르"
 
 #: coglex/templates/account.html:273
 msgid "Togo"
-msgstr ""
+msgstr "토고"
 
 #: coglex/templates/account.html:274
 msgid "Tonga"
-msgstr ""
+msgstr "통가"
 
 #: coglex/templates/account.html:275
 msgid "Trinidad and Tobago"
-msgstr ""
+msgstr "트리니다드 토바고"
 
 #: coglex/templates/account.html:276
 msgid "Tunisia"
-msgstr ""
+msgstr "튀니지"
 
 #: coglex/templates/account.html:277
 msgid "Turkey (Türkiye)"
-msgstr ""
+msgstr "터키(터키)"
 
 #: coglex/templates/account.html:278
 msgid "Turkmenistan"
-msgstr ""
+msgstr "투르크메니스탄"
 
 #: coglex/templates/account.html:279
 msgid "Tuvalu"
-msgstr ""
+msgstr "투발루"
 
 #: coglex/templates/account.html:280
 msgid "Uganda"
-msgstr ""
+msgstr "우간다"
 
 #: coglex/templates/account.html:281
 msgid "Ukraine"
-msgstr ""
+msgstr "우크라이나"
 
 #: coglex/templates/account.html:282
 msgid "United Arab Emirates"
-msgstr ""
+msgstr "아랍에미리트"
 
 #: coglex/templates/account.html:283
 msgid "United Kingdom"
-msgstr ""
+msgstr "영국"
 
 #: coglex/templates/account.html:284
 msgid "United States of America"
-msgstr ""
+msgstr "미국"
 
 #: coglex/templates/account.html:285
 msgid "Uruguay"
-msgstr ""
+msgstr "우루과이"
 
 #: coglex/templates/account.html:286
 msgid "Uzbekistan"
-msgstr ""
+msgstr "우즈베키스탄"
 
 #: coglex/templates/account.html:287
 msgid "Vanuatu"
-msgstr ""
+msgstr "바누아투"
 
 #: coglex/templates/account.html:288
 msgid "Vatican City"
-msgstr ""
+msgstr "바티칸 시국"
 
 #: coglex/templates/account.html:289
 msgid "Venezuela"
-msgstr ""
+msgstr "베네수엘라"
 
 #: coglex/templates/account.html:290
 msgid "Vietnam"
-msgstr ""
+msgstr "베트남"
 
 #: coglex/templates/account.html:291
 msgid "Yemen"
-msgstr ""
+msgstr "예멘 아랍 공화국"
 
 #: coglex/templates/account.html:292
 msgid "Zambia"
-msgstr ""
+msgstr "잠비아"
 
 #: coglex/templates/account.html:293
 msgid "Zimbabwe"
-msgstr ""
+msgstr "짐바브웨"
 
 #: coglex/templates/account.html:294
 msgid "Country"
-msgstr ""
+msgstr "국가"
 
 #: coglex/templates/account.html:303 coglex/templates/settings.html:364
 msgid "Confirm"
-msgstr ""
+msgstr "확인하다"
 
 #: coglex/templates/account.html:316 coglex/templates/curriculum.html:209
 #: coglex/templates/ongoing.html:161 coglex/templates/platform.html:174
 #: coglex/templates/registration.html:92 coglex/templates/settings.html:376
 #: coglex/templates/syllabus.html:193
 msgid "Triolingo"
-msgstr ""
+msgstr "트리오링고"
 
 #: coglex/templates/account.html:317 coglex/templates/curriculum.html:210
 #: coglex/templates/ongoing.html:162 coglex/templates/platform.html:175
 #: coglex/templates/registration.html:93 coglex/templates/settings.html:377
 #: coglex/templates/syllabus.html:194
 msgid "Practice languages, speak, learn, and repeat."
-msgstr ""
+msgstr "언어를 연습하고, 말하고, 배우고, 반복하세요."
 
 #: coglex/templates/account.html:318 coglex/templates/curriculum.html:211
 #: coglex/templates/ongoing.html:163 coglex/templates/platform.html:176
 #: coglex/templates/registration.html:94 coglex/templates/settings.html:378
 #: coglex/templates/syllabus.html:195
 msgid "Install for a faster, native experience."
-msgstr ""
+msgstr "더 빠른 기본 경험을 위해 설치하세요."
 
 #: coglex/templates/curriculum.html:72 coglex/templates/platform.html:73
 #: coglex/templates/syllabus.html:72
 msgid "Credits"
-msgstr ""
+msgstr "크레딧"
 
 #: coglex/templates/curriculum.html:76 coglex/templates/platform.html:77
 #: coglex/templates/syllabus.html:76
 msgid "h"
-msgstr ""
+msgstr "시간"
 
 #: coglex/templates/curriculum.html:76 coglex/templates/platform.html:77
 #: coglex/templates/syllabus.html:76
 msgid "m"
-msgstr ""
+msgstr "중"
 
 #: coglex/templates/curriculum.html:79 coglex/templates/platform.html:80
 #: coglex/templates/syllabus.html:79
 msgid "Estimated remaining time balance."
-msgstr ""
+msgstr "예상 남은 시간 잔액입니다."
 
 #: coglex/templates/curriculum.html:108 coglex/templates/platform.html:112
 msgid "Stage"
-msgstr ""
+msgstr "단계"
 
 #: coglex/templates/curriculum.html:151
 msgid "Classes"
-msgstr ""
+msgstr "수업"
 
 #: coglex/templates/curriculum.html:182
 msgid "Explore Unit"
-msgstr ""
+msgstr "탐색 단위"
 
 #: coglex/templates/curriculum.html:197 coglex/templates/platform.html:162
 #: coglex/templates/syllabus.html:181
 msgid "Pay using Stripe"
-msgstr ""
+msgstr "스트라이프를 사용하여 결제"
 
 #: coglex/templates/ongoing.html:68
 msgid "Connecting"
-msgstr ""
+msgstr "연결 중"
 
 #: coglex/templates/ongoing.html:68
 msgid "Connected"
-msgstr ""
+msgstr "연결됨"
 
 #: coglex/templates/ongoing.html:68
 msgid "Disconnected"
-msgstr ""
+msgstr "연결이 끊김"
 
 #: coglex/templates/ongoing.html:69
 msgid "Discussing on:"
-msgstr ""
+msgstr "토론 내용:"
 
 #: coglex/templates/ongoing.html:73
 msgid "Sarah"
-msgstr ""
+msgstr "사라"
 
 #: coglex/templates/ongoing.html:98
 msgid "Tap the microphone to begin"
-msgstr ""
+msgstr "시작하려면 마이크를 탭하세요."
 
 #: coglex/templates/ongoing.html:110
 msgid ""
-"I am not satisfied with your performance today, but mistakes are just "
-"data after all."
-msgstr ""
+"I am not satisfied with your performance today, but mistakes are just data "
+"after all."
+msgstr "오늘 당신의 성과는 만족스럽지 않습니다. 하지만 실수는 결국 데이터일 뿐입니다."
 
 #: coglex/templates/ongoing.html:115
 msgid ""
 "Oh my gosh, you are literally a language genius, your brain muscles are "
 "flexing."
-msgstr ""
+msgstr "맙소사, 당신은 말 그대로 언어 천재입니다. 당신의 뇌 근육은 유연합니다."
 
 #: coglex/templates/ongoing.html:124
 msgid "Experience earned from this lesson."
-msgstr ""
+msgstr "이번 수업을 통해 얻은 경험치입니다."
 
 #: coglex/templates/ongoing.html:131
 msgid "Lesson percentage performance score."
@@ -7878,7 +7922,7 @@ msgstr ""
 
 #: coglex/templates/registration.html:58
 msgid "Say Hello to "
-msgstr ""
+msgstr "인사하기"
 
 #: coglex/templates/registration.html:67
 msgid "Students love"
@@ -7898,7 +7942,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:69
 msgid "Personalizes your lessons, early tutors speak your native language."
-msgstr ""
+msgstr "귀하의 수업을 개인화하고 초기 교사는 귀하의 모국어로 말합니다."
 
 #: coglex/templates/settings.html:71 coglex/templates/settings.html:117
 msgid "English (United States)"
@@ -7998,7 +8042,7 @@ msgstr ""
 
 #: coglex/templates/settings.html:95 coglex/templates/settings.html:141
 msgid "Urdu (Pakistan)"
-msgstr ""
+msgstr "우르두어(파키스탄)"
 
 #: coglex/templates/settings.html:96 coglex/templates/settings.html:142
 msgid "Urdu (India)"
@@ -8010,11 +8054,11 @@ msgstr ""
 
 #: coglex/templates/settings.html:98 coglex/templates/settings.html:144
 msgid "Tamil (Sri Lanka)"
-msgstr ""
+msgstr "타밀어(스리랑카)"
 
 #: coglex/templates/settings.html:99 coglex/templates/settings.html:145
 msgid "Telugu (India)"
-msgstr ""
+msgstr "텔루구어(인도)"
 
 #: coglex/templates/settings.html:100 coglex/templates/settings.html:146
 msgid "Chinese (Simplified (China))"
@@ -8026,231 +8070,231 @@ msgstr ""
 
 #: coglex/templates/settings.html:102 coglex/templates/settings.html:148
 msgid "Chinese (Hong Kong)"
-msgstr ""
+msgstr "중국어(홍콩)"
 
 #: coglex/templates/settings.html:103 coglex/templates/settings.html:149
 msgid "Japanese (Japan)"
-msgstr ""
+msgstr "일본어(일본)"
 
 #: coglex/templates/settings.html:104 coglex/templates/settings.html:150
 msgid "Korean (South Korea)"
-msgstr ""
+msgstr "한국어(대한민국)"
 
 #: coglex/templates/settings.html:105 coglex/templates/settings.html:151
 msgid "Indonesian (Indonesia)"
-msgstr ""
+msgstr "인도네시아어(인도네시아)"
 
 #: coglex/templates/settings.html:106 coglex/templates/settings.html:152
 msgid "Vietnamese (Vietnam)"
-msgstr ""
+msgstr "베트남어(베트남)"
 
 #: coglex/templates/settings.html:107 coglex/templates/settings.html:153
 msgid "Thai (Thailand)"
-msgstr ""
+msgstr "태국어(태국)"
 
 #: coglex/templates/settings.html:108 coglex/templates/settings.html:154
 msgid "Malay (Malaysia)"
-msgstr ""
+msgstr "말레이어(말레이시아)"
 
 #: coglex/templates/settings.html:109 coglex/templates/settings.html:155
 msgid "Malay (Singapore)"
-msgstr ""
+msgstr "말레이어(싱가포르)"
 
 #: coglex/templates/settings.html:110 coglex/templates/settings.html:156
 msgid "Polish (Poland)"
-msgstr ""
+msgstr "폴란드어(폴란드)"
 
 #: coglex/templates/settings.html:111 coglex/templates/settings.html:157
 msgid "Ukrainian (Ukraine)"
-msgstr ""
+msgstr "우크라이나어(우크라이나)"
 
 #: coglex/templates/settings.html:112 coglex/templates/settings.html:158
 msgid "Filipino (Philippines)"
-msgstr ""
+msgstr "필리핀어(필리핀)"
 
 #: coglex/templates/settings.html:113
 msgid "Native"
-msgstr ""
+msgstr "토종의"
 
 #: coglex/templates/settings.html:115
 msgid "Learning Settings"
-msgstr ""
+msgstr "학습 설정"
 
 #: coglex/templates/settings.html:115
 msgid "Your active target language for lessons, tutors, and progress."
-msgstr ""
+msgstr "수업, 교사 및 진행을 위한 활성 대상 언어입니다."
 
 #: coglex/templates/settings.html:159
 msgid "Target"
-msgstr ""
+msgstr "목표"
 
 #: coglex/templates/settings.html:161
 msgid "Personalisation Settings"
-msgstr ""
+msgstr "개인화 설정"
 
 #: coglex/templates/settings.html:161
 msgid "Used to personalize lessons around your interests and preferences."
-msgstr ""
+msgstr "귀하의 관심사와 선호도에 맞춰 수업을 맞춤화하는 데 사용됩니다."
 
 #: coglex/templates/settings.html:165
 msgid "Travel"
-msgstr ""
+msgstr "여행하다"
 
 #: coglex/templates/settings.html:169
 msgid "Food & Cooking"
-msgstr ""
+msgstr "음식과 요리"
 
 #: coglex/templates/settings.html:173
 msgid "Coffee"
-msgstr ""
+msgstr "커피"
 
 #: coglex/templates/settings.html:177
 msgid "Movies"
-msgstr ""
+msgstr "영화 산업"
 
 #: coglex/templates/settings.html:181
 msgid "TV Shows"
-msgstr ""
+msgstr "TV 프로그램"
 
 #: coglex/templates/settings.html:185
 msgid "Anime"
-msgstr ""
+msgstr "일본 만화 영화"
 
 #: coglex/templates/settings.html:189
 msgid "Music"
-msgstr ""
+msgstr "음악"
 
 #: coglex/templates/settings.html:193
 msgid "Podcasts"
-msgstr ""
+msgstr "팟캐스트"
 
 #: coglex/templates/settings.html:197
 msgid "Books"
-msgstr ""
+msgstr "서적"
 
 #: coglex/templates/settings.html:201
 msgid "Photography"
-msgstr ""
+msgstr "사진술"
 
 #: coglex/templates/settings.html:205
 msgid "Video Games"
-msgstr ""
+msgstr "비디오 게임"
 
 #: coglex/templates/settings.html:209
 msgid "Technology"
-msgstr ""
+msgstr "기술"
 
 #: coglex/templates/settings.html:213
 msgid "Artificial Intelligence"
-msgstr ""
+msgstr "인공지능"
 
 #: coglex/templates/settings.html:217
 msgid "Programming"
-msgstr ""
+msgstr "프로그램 작성"
 
 #: coglex/templates/settings.html:221
 msgid "Startups"
-msgstr ""
+msgstr "스타트업"
 
 #: coglex/templates/settings.html:225
 msgid "Business"
-msgstr ""
+msgstr "사업"
 
 #: coglex/templates/settings.html:229
 msgid "Entrepreneurship"
-msgstr ""
+msgstr "기업가 정신"
 
 #: coglex/templates/settings.html:233
 msgid "Personal Finance"
-msgstr ""
+msgstr "개인 금융"
 
 #: coglex/templates/settings.html:237
 msgid "Investing"
-msgstr ""
+msgstr "투자"
 
 #: coglex/templates/settings.html:241
 msgid "Psychology"
-msgstr ""
+msgstr "심리학"
 
 #: coglex/templates/settings.html:245
 msgid "History"
-msgstr ""
+msgstr "역사"
 
 #: coglex/templates/settings.html:249
 msgid "Science"
-msgstr ""
+msgstr "과학"
 
 #: coglex/templates/settings.html:253
 msgid "Space"
-msgstr ""
+msgstr "공간"
 
 #: coglex/templates/settings.html:257
 msgid "Politics"
-msgstr ""
+msgstr "정치"
 
 #: coglex/templates/settings.html:261
 msgid "Languages"
-msgstr ""
+msgstr "언어"
 
 #: coglex/templates/settings.html:265
 msgid "Different Cultures"
-msgstr ""
+msgstr "다양한 문화"
 
 #: coglex/templates/settings.html:273
 msgid "Fitness"
-msgstr ""
+msgstr "적합"
 
 #: coglex/templates/settings.html:277
 msgid "Running"
-msgstr ""
+msgstr "달리기"
 
 #: coglex/templates/settings.html:281
 msgid "Yoga"
-msgstr ""
+msgstr "요가"
 
 #: coglex/templates/settings.html:289
 msgid "Football (Soccer)"
-msgstr ""
+msgstr "축구 (축구)"
 
 #: coglex/templates/settings.html:293
 msgid "Basketball"
-msgstr ""
+msgstr "농구"
 
 #: coglex/templates/settings.html:297
 msgid "Tennis"
-msgstr ""
+msgstr "테니스"
 
 #: coglex/templates/settings.html:301
 msgid "Hiking"
-msgstr ""
+msgstr "하이킹"
 
 #: coglex/templates/settings.html:305
 msgid "Fashion"
-msgstr ""
+msgstr "패션"
 
 #: coglex/templates/settings.html:313
 msgid "Home & Interior Design"
-msgstr ""
+msgstr "홈 & 인테리어 디자인"
 
 #: coglex/templates/settings.html:317
 msgid "Cars"
-msgstr ""
+msgstr "자동차"
 
 #: coglex/templates/settings.html:325
 msgid "Gardening"
-msgstr ""
+msgstr "원예"
 
 #: coglex/templates/settings.html:329
 msgid "Art & Design"
-msgstr ""
+msgstr "예술과 디자인"
 
 #: coglex/templates/settings.html:333
 msgid "Writing"
-msgstr ""
+msgstr "글쓰기"
 
 #: coglex/templates/settings.html:337
 msgid "Productivity"
-msgstr ""
+msgstr "생산력"
 
 #: coglex/templates/settings.html:341
 msgid "Self Improvement"
@@ -8258,11 +8302,11 @@ msgstr ""
 
 #: coglex/templates/settings.html:349
 msgid "Parenting"
-msgstr ""
+msgstr "육아"
 
 #: coglex/templates/settings.html:353
 msgid "Sustainability"
-msgstr ""
+msgstr "지속 가능성"
 
 #: coglex/templates/syllabus.html:150
 msgid "min"
@@ -8271,4 +8315,3 @@ msgstr ""
 #: coglex/templates/syllabus.html:166
 msgid "Start Lesson"
 msgstr ""
-

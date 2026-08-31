@@ -3240,7 +3240,7 @@ msgstr "Ne Zaman Neredeydin?"
 
 #: coglex/dynamic/content/classes.py:755
 msgid "A Shared Moment"
-msgstr ""
+msgstr "Paylaşılan Bir An"
 
 #: coglex/dynamic/content/classes.py:756
 msgid "Describe your memory of a widely-known cultural or historical moment."
@@ -4148,7 +4148,7 @@ msgstr ""
 
 #: coglex/dynamic/content/classes.py:958
 msgid "Burnout & Balance"
-msgstr ""
+msgstr "Tükenmişlik ve Denge"
 
 #: coglex/dynamic/content/classes.py:959
 msgid "Are You Okay at Work?"
@@ -6434,7 +6434,7 @@ msgstr "Expat Aşaması"
 
 #: coglex/dynamic/content/stages.py:9
 msgid "Describe routines, past events, and future plans."
-msgstr ""
+msgstr "Rutinleri, geçmiş olayları ve gelecek planlarını açıklayın."
 
 #: coglex/dynamic/content/stages.py:10
 msgid "B1"
@@ -8346,7 +8346,7 @@ msgstr "Kredi"
 #: coglex/templates/curriculum.html:76 coglex/templates/platform.html:77
 #: coglex/templates/syllabus.html:76
 msgid "h"
-msgstr ""
+msgstr "H"
 
 #: coglex/templates/curriculum.html:76 coglex/templates/platform.html:77
 #: coglex/templates/syllabus.html:76
@@ -8381,7 +8381,7 @@ msgstr "Bağlanıyor"
 
 #: coglex/templates/ongoing.html:68
 msgid "Connected"
-msgstr ""
+msgstr "Bağlı"
 
 #: coglex/templates/ongoing.html:68
 msgid "Disconnected"
@@ -8389,7 +8389,7 @@ msgstr "Bağlantı kesildi"
 
 #: coglex/templates/ongoing.html:69
 msgid "Discussing on:"
-msgstr ""
+msgstr "Tartışılıyor:"
 
 #: coglex/templates/ongoing.html:73
 msgid "Sarah"
@@ -8397,7 +8397,7 @@ msgstr "Sara"
 
 #: coglex/templates/ongoing.html:98
 msgid "Tap the microphone to begin"
-msgstr ""
+msgstr "Başlamak için mikrofona dokunun"
 
 #: coglex/templates/ongoing.html:110
 msgid ""
@@ -8467,7 +8467,7 @@ msgstr "Baz Ayarları"
 
 #: coglex/templates/settings.html:69
 msgid "Personalizes your lessons, early tutors speak your native language."
-msgstr ""
+msgstr "Derslerinizi kişiselleştirir, ilk öğretmenler ana dilinizi konuşur."
 
 #: coglex/templates/settings.html:71 coglex/templates/settings.html:117
 msgid "English (United States)"
@@ -8515,7 +8515,7 @@ msgstr "Portekizce (Portekiz)"
 
 #: coglex/templates/settings.html:82 coglex/templates/settings.html:128
 msgid "Portuguese (Brazil)"
-msgstr ""
+msgstr "Portekizce (Brezilya)"
 
 #: coglex/templates/settings.html:83 coglex/templates/settings.html:129
 msgid "Italian (Italy)"
@@ -8535,7 +8535,7 @@ msgstr "Rusça (Rusya)"
 
 #: coglex/templates/settings.html:87 coglex/templates/settings.html:133
 msgid "Arabic (Saudi Arabia)"
-msgstr ""
+msgstr "Arapça (Suudi Arabistan)"
 
 #: coglex/templates/settings.html:88 coglex/templates/settings.html:134
 msgid "Arabic (United Arab Emirates)"
@@ -8543,7 +8543,7 @@ msgstr "Arapça (Birleşik Arap Emirlikleri)"
 
 #: coglex/templates/settings.html:89 coglex/templates/settings.html:135
 msgid "Arabic (Egypt)"
-msgstr ""
+msgstr "Arapça (Mısır)"
 
 #: coglex/templates/settings.html:90 coglex/templates/settings.html:136
 msgid "Arabic (Morocco)"
@@ -8813,7 +8813,7 @@ msgstr "Bahçıvanlık"
 
 #: coglex/templates/settings.html:329
 msgid "Art & Design"
-msgstr ""
+msgstr "Sanat ve Tasarım"
 
 #: coglex/templates/settings.html:333
 msgid "Writing"
