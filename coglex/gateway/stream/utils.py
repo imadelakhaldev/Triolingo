@@ -175,10 +175,12 @@ async def phase_call(client: Any, system: str, init: str, uid: str, limit: float
                             }
                         }))
                     except websockets.exceptions.ConnectionClosed as ex:
+                        print(f"DEBUG: {uid} Gemini closed: code={ex.code} reason={ex.reason}")
                         try:
                             # propagate gemini error to client
                             await client.close(ex.code, ex.reason)
-                        except Exception:
+                        except Exception as close_ex:
+                            print(f"DEBUG: {uid} Client close error: {close_ex}")
                             pass
 
                         # terminating function, deliberately with no handle
@@ -194,10 +196,12 @@ async def phase_call(client: Any, system: str, init: str, uid: str, limit: float
                             }
                         }))
                     except websockets.exceptions.ConnectionClosed as ex:
+                        print(f"DEBUG: {uid} Gemini closed: code={ex.code} reason={ex.reason}")
                         try:
                             # propagate gemini error to client
                             await client.close(ex.code, ex.reason)
-                        except Exception:
+                        except Exception as close_ex:
+                            print(f"DEBUG: {uid} Client close error: {close_ex}")
                             pass
 
                         # terminating function, deliberately with handle
@@ -289,10 +293,12 @@ async def phase_call(client: Any, system: str, init: str, uid: str, limit: float
 
                     # catching pure websocket communication errors from gemini
                     except websockets.exceptions.ConnectionClosed as ex:
+                        print(f"DEBUG: {uid} Gemini closed: code={ex.code} reason={ex.reason}")
                         try:
                             # propagate gemini error to client
                             await client.close(ex.code, ex.reason)
-                        except Exception:
+                        except Exception as close_ex:
+                            print(f"DEBUG: {uid} Client close error: {close_ex}")
                             pass
 
 
@@ -330,7 +336,10 @@ async def phase_call(client: Any, system: str, init: str, uid: str, limit: float
                         try:
                             # waiting for the task to complete cancellation
                             await task
-                        except (asyncio.CancelledError, Exception):
+                        except asyncio.CancelledError:
+                            pass
+                        except Exception as ex:
+                            print(f"DEBUG: {uid} Task error: {ex}")
                             pass
 
                     # raise exception if a finished task caught one
@@ -411,10 +420,12 @@ async def phase_tool(client: Any, system: str, handle: str, tool: str, uid: str,
 
             # catching pure websocket communication errors from gemini
             except websockets.exceptions.ConnectionClosed as ex:
+                print(f"DEBUG: {uid} Gemini closed: code={ex.code} reason={ex.reason}")
                 try:
                     # propagate gemini error to client
                     await client.close(ex.code, ex.reason)
-                except Exception:
+                except Exception as close_ex:
+                    print(f"DEBUG: {uid} Client close error: {close_ex}")
                     pass
 
                 # terminating function
@@ -491,18 +502,22 @@ async def phase_tool(client: Any, system: str, handle: str, tool: str, uid: str,
 
             # catching pure websocket communication errors from gemini
             except websockets.exceptions.ConnectionClosed as ex:
+                print(f"DEBUG: {uid} Gemini closed: code={ex.code} reason={ex.reason}")
                 try:
                     # propagate gemini error to client
                     await client.close(ex.code, ex.reason)
-                except Exception:
+                except Exception as close_ex:
+                    print(f"DEBUG: {uid} Client close error: {close_ex}")
                     pass
 
     # catching pure websocket connection errors from gemini
     except websockets.exceptions.WebSocketException as ex:
+        print(f"DEBUG: {uid} Gemini websocket error: {ex}")
         try:
             # propagate gemini error to client
             await client.close(1011, str(ex))
-        except Exception:
+        except Exception as close_ex:
+            print(f"DEBUG: {uid} Client close error: {close_ex}")
             pass
 
 
@@ -557,10 +572,12 @@ async def phase_exit(client: Any, system: str, handle: str, exit: str, uid: str)
 
             # catching pure websocket communication errors from gemini
             except websockets.exceptions.ConnectionClosed as ex:
+                print(f"DEBUG: {uid} Gemini closed: code={ex.code} reason={ex.reason}")
                 try:
                     # propagate gemini error to client
                     await client.close(ex.code, ex.reason)
-                except Exception:
+                except Exception as close_ex:
+                    print(f"DEBUG: {uid} Client close error: {close_ex}")
                     pass
 
                 # terminating function
@@ -624,18 +641,22 @@ async def phase_exit(client: Any, system: str, handle: str, exit: str, uid: str)
 
             # catching pure websocket communication errors from gemini
             except websockets.exceptions.ConnectionClosed as ex:
+                print(f"DEBUG: {uid} Gemini closed: code={ex.code} reason={ex.reason}")
                 try:
                     # propagate gemini error to client
                     await client.close(ex.code, ex.reason)
-                except Exception:
+                except Exception as close_ex:
+                    print(f"DEBUG: {uid} Client close error: {close_ex}")
                     pass
 
     # catching pure websocket connection errors from gemini
     except websockets.exceptions.WebSocketException as ex:
+        print(f"DEBUG: {uid} Gemini websocket error: {ex}")
         try:
             # propagate gemini error to client
             await client.close(1011, str(ex))
-        except Exception:
+        except Exception as close_ex:
+            print(f"DEBUG: {uid} Client close error: {close_ex}")
             pass
 
 
@@ -684,7 +705,8 @@ async def relay(client: Any, system: str, uid: str, target: str, level: str, uni
             await phase_exit(client, system, handle, EXIT, uid)
 
     # catch any cancellation error (quart's client websocket diconnection)
-    except asyncio.CancelledError:
+    except asyncio.CancelledError as ex:
+        print(f"DEBUG: {uid} Cancelled by client: {ex}")
         # re-raise so quart can cleanly tear down the route
         # we are using the "unnecessary" try-except block for later debugging and proper error handling
         raise
@@ -692,7 +714,8 @@ async def relay(client: Any, system: str, uid: str, target: str, level: str, uni
         # always close the client connection cleanly when relay is done
         try:
             await client.close(1000)
-        except Exception:
+        except Exception as ex:
+            print(f"DEBUG: {uid} Client close error: {ex}")
             pass
 
     # if everything went well, at this point the relay is terminated normally
