@@ -2,7 +2,7 @@
 
 An AI-powered real-time voice language learning platform built with **Quart**, **Google Gemini Live API**, **PocketBase**, **Firebase Authentication**, and **Stripe**.
 
-Triolingo connects learners to an interactive, low-latency voice tutor over WebSockets, guiding them through a structured curriculum (`Stages` → `Units` → `Classes`) tailored to their native language, target language, and personal interests.
+Triolingo connects learners to an interactive, low-latency voice tutor over WebSockets, guiding them through a structured large curriculum (`Stages` → `Units` → `Classes`) tailored to their native language, target language, and personal interests.
 
 ---
 
